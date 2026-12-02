@@ -9198,6 +9198,10 @@
     "handle": "goddohando fukutomi"
   },
   {
+    "id": "godhand-tomizawa",
+    "handle": "GodHand Tomizawa/ゴッドハンド富沢"
+  },
+  {
     "id": "godsibb",
     "handle": "Godsibb"
   },
@@ -18336,6 +18340,10 @@
   {
     "id": "nbnmhr",
     "handle": "NBNMHR"
+  },
+  {
+    "id": "nbp",
+    "handle": "NBP"
   },
   {
     "id": "ncfgc-gummie",
@@ -27652,7 +27660,8 @@
         "tights",
         "tights/タイツ",
         "Tights/タイツ",
-        "Tights タイツ"
+        "Tights タイツ",
+        "TIGHTS"
       ]
     }
   },
@@ -32097,6 +32106,10 @@
   {
     "id": "のみやまフレミアム",
     "handle": "のみやまプレミアム"
+  },
+  {
+    "id": "のら-たぬき",
+    "handle": "のら★たぬき"
   },
   {
     "id": "のらたぬき",
