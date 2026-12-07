@@ -9,7 +9,7 @@ fighter filed as a person: a `sides` override in data/overrides.json (resolvedBy
 
 # GGST pipeline report
 
-- **26214** published records · **6732** players · **34** fighters
+- **26234** published records · **6733** players · **34** fighters
 - **827** mirror match(es) (3.2%) — the stat unit is side appearances, so each adds 2 to one character (scripts/stats.ts)
 - **221** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -27,12 +27,12 @@ is only ever visible as a smaller `raw` count — which is what the collapse gua
 
 | intake | source | raw | Strive-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | ggHighLevel | 6214 | 6156 | 6067 | 6067 | 3 (120s) | 0 | 86 |
-| guiltyGearReplays | guiltyGearReplays | 3857 | 3629 | 3405 | 3405 | 35 (120s) | 0 | 188 |
-| ggstBattleCollection | ggstBattleCollection | 3659 | 2782 | 2462 | 2460 | 122 (120s) | 0 | 76 |
-| ggstHq | ggstHq | 3197 | 3191 | 2853 | 2853 | 3 (30s) | 1 | 215 |
-| ggstHighRank | ggstHighRank | 1978 | 1974 | 1934 | 1934 | 0 (120s) | 0 | 40 |
-| yumegiwa | yumegiwa | 3757 | 1445 | 1022 | 1022 | 28 (120s) | 0 | 14 |
+| ggHighLevel | ggHighLevel | 6219 | 6161 | 6072 | 6072 | 3 (120s) | 0 | 86 |
+| guiltyGearReplays | guiltyGearReplays | 3860 | 3632 | 3408 | 3408 | 35 (120s) | 0 | 188 |
+| ggstBattleCollection | ggstBattleCollection | 3661 | 2784 | 2464 | 2462 | 122 (120s) | 0 | 76 |
+| ggstHq | ggstHq | 3200 | 3194 | 2856 | 2856 | 3 (30s) | 1 | 215 |
+| ggstHighRank | ggstHighRank | 1985 | 1981 | 1941 | 1941 | 0 (120s) | 0 | 40 |
+| yumegiwa | yumegiwa | 3762 | 1445 | 1022 | 1022 | 28 (120s) | 0 | 14 |
 | guiltyGearVods | guiltyGearVods | 180 | 180 | 173 | 173 | 0 (120s) | 0 | 6 |
 | ggstLowLevel _(frozen)_ | ggstLowLevel | — | — | — | 19 | — | — | — |
 | replayTheater _(index, cursor)_ | replayTheater | — | — | — | 8281 | — | — | — |
@@ -61,7 +61,7 @@ that name a parser problem are `no-char`, `no-handle` and `slot-ambiguous`.
 | ggstBattleCollection | 877 | 0 | 0 | 122 | 136 | 0 | 0 | 62 | 0 | 0 |
 | ggstHq | 6 | 0 | 1 | 3 | 129 | 0 | 103 | 100 | 2 | 0 |
 | ggstHighRank | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 39 | 0 | 0 |
-| yumegiwa | 2312 | 0 | 0 | 28 | 355 | 0 | 37 | 3 | 0 | 0 |
+| yumegiwa | 2317 | 0 | 0 | 28 | 355 | 0 | 37 | 3 | 0 | 0 |
 | guiltyGearVods | 0 | 0 | 0 | 0 | 2 | 0 | 5 | 0 | 0 | 0 |
 
 ## Slot order, per intake — both sides tallied
@@ -74,11 +74,11 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | chars-only | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | handle-outside | 12134 | 0 | 0 | 0 | 97 (0.8%) | 12134 |
-| guiltyGearReplays | handle-outside | 6810 | 0 | 0 | 0 | 181 (2.7%) | 6810 |
-| ggstBattleCollection | chars-outside | 0 | 4924 | 0 | 0 | 141 (2.9%) | 4924 |
-| ggstHq | handle-first-bare | 146 | 5 | 5555 | 0 | 0 (0.0%) | 5706 |
-| ggstHighRank | chars-outside | 0 | 3868 | 0 | 0 | 127 (3.3%) | 3868 |
+| ggHighLevel | handle-outside | 12144 | 0 | 0 | 0 | 97 (0.8%) | 12144 |
+| guiltyGearReplays | handle-outside | 6816 | 0 | 0 | 0 | 182 (2.7%) | 6816 |
+| ggstBattleCollection | chars-outside | 0 | 4928 | 0 | 0 | 141 (2.9%) | 4928 |
+| ggstHq | handle-first-bare | 146 | 5 | 5561 | 0 | 0 (0.0%) | 5712 |
+| ggstHighRank | chars-outside | 0 | 3882 | 0 | 0 | 127 (3.3%) | 3882 |
 | yumegiwa | handle-outside | 2044 | 0 | 0 | 0 | 25 (1.2%) | 2044 |
 | guiltyGearVods | handle-outside | 346 | 0 | 0 | 0 | 9 (2.6%) | 346 |
 
@@ -95,19 +95,19 @@ and lab shorts everywhere below 120s except ggstHq, whose Shorts are titled matc
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel · records | 0 | 0 | 0 | 0 | 1 | 255 | 3414 | 2395 | 2 |
+| ggHighLevel · records | 0 | 0 | 0 | 0 | 1 | 255 | 3416 | 2398 | 2 |
 | ggHighLevel · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggHighLevel · other misses | 0 | 2 | 1 | 0 | 2 | 4 | 48 | 23 | 9 |
-| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2856 | 513 | 0 |
+| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2858 | 514 | 0 |
 | guiltyGearReplays · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | guiltyGearReplays · other misses | 0 | 13 | 16 | 6 | 0 | 25 | 148 | 16 | 0 |
-| ggstBattleCollection · records | 0 | 0 | 0 | 0 | 0 | 74 | 1110 | 1278 | 0 |
+| ggstBattleCollection · records | 0 | 0 | 0 | 0 | 0 | 74 | 1112 | 1278 | 0 |
 | ggstBattleCollection · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstBattleCollection · other misses | 0 | 101 | 21 | 0 | 2 | 4 | 34 | 39 | 119 |
-| ggstHq · records | 0 | 0 | 140 | 292 | 14 | 221 | 2012 | 174 | 0 |
+| ggstHq · records | 0 | 0 | 142 | 292 | 14 | 221 | 2013 | 174 | 0 |
 | ggstHq · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstHq · other misses | 1 | 0 | 11 | 123 | 3 | 9 | 109 | 53 | 26 |
-| ggstHighRank · records | 0 | 0 | 0 | 0 | 48 | 762 | 1082 | 42 | 0 |
+| ggstHighRank · records | 0 | 0 | 0 | 0 | 48 | 764 | 1087 | 42 | 0 |
 | ggstHighRank · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstHighRank · other misses | 0 | 0 | 0 | 0 | 1 | 12 | 27 | 0 | 0 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 0 | 25 | 632 | 364 | 1 |
@@ -119,7 +119,7 @@ and lab shorts everywhere below 120s except ggstHq, whose Shorts are titled matc
 
 ## Handles
 
-- word count per side: 1 → 32875 · 2 → 2444 · 3 → 435 · 4 → 70 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
+- word count per side: 1 → 32911 · 2 → 2448 · 3 → 435 · 4 → 70 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
 - 658 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 142 on the channels, 0 in the catalogue
 
@@ -134,17 +134,17 @@ they are Battle Versions; the columns test it against the date-derived patch, pe
 | intake | tokens | = battle version | = game version | = both | neither | no window |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel | 2.00×181, 2.01×7 | 0 | 178 | 0 | 10 | 0 |
-| ggstBattleCollection | 2.0×493 | 0 | 69 | 0 | 414 | 0 |
-| ggstHq | 5.2×329, 2.0×250, 2.1×111, 5.3×111, 5.1×21, 4.1×4 | 385 | 288 | 0 | 123 | 0 |
+| ggstBattleCollection | 2.0×495 | 0 | 69 | 0 | 416 | 0 |
+| ggstHq | 5.2×329, 2.0×250, 5.3×114, 2.1×111, 5.1×21, 4.1×4 | 388 | 288 | 0 | 123 | 0 |
 
 ## Registry invariant — no player is a fighter
 
-Every handle in players.json was resolved through the roster matcher at parse time. 87 resolve to a fighter and are on the confirmed list (scripts/roster.ts): `leo`, `daru-i-no`, `lasagna-slayer`, `zato-van`, `futa-elphelt`, `f-elphelt`, `sol-mugi`, `plugging-on-ram`, `lucy-the-lamia`, `johnny-red`, `johnny-black`, `dara-i-no`, `lasanga-slayer`, `futa-elphelt-67`, `dizzy`, `chris-chaos`, `sorede-i-no-ne-wwwwww`, `pot-noodle`, `johnny`, `aba-bottom-1`, `jam-s-thighs`, `薄い-紗夢`, `par-daru-ino`, `axl-the-grappler`, `par-daru-i-no`, `sol-hc`, `venom-snake`, `sabamiso-bedman`, `leo-whatsapp`, `ユニカ`, `pot`, `oscar-d-leo`, `jam-session`, `unika-8-deluxe`, `sol-low-tier`, `a-b-a`, `sdytko`, `zato-2`, `pedrito-ky`, `goldlewis`, `lucy`, `bald-pot`, `millia-hater`, `lasangna-slayer`, `may`, `rip-potemkin`, `bbl-dizzy`, `baiken`, `ttv-pedrito-ky`, `baiken-hain`, `slayer`, `usui-slayer`, `asuka`, `光景-ヘットマン`, `shaking-chaos-eighth-region`, `nagoriyuki`, `usui-a-b-a`, `ky`, `the-jack-o-player`, `his-bridget`, `axl-low`, `bridget-hater`, `zato-bro`, `johnny-peperon`, `ibushigin-leo`, `gp-daru-i-no`, `mark-i-no`, `bridget-bussy`, `high-may`, `millia-hopium`, `myterious-i-no`, `i-no-s-tier`, `sandbag-ky`, `giovanna`, `life-jam`, `papa-leo`, `i-no`, `zoner-testament`, `johnny-volcano`, `millia-rage`, `may-gang`, `millia-thighs`, `leo-heart`, `sonic-sol`, `lotus-leo`, `こん-メイ`, `huawen-sol`.
+Every handle in players.json was resolved through the roster matcher at parse time. 87 resolve to a fighter and are on the confirmed list (scripts/roster.ts): `daru-i-no`, `leo`, `lasagna-slayer`, `zato-van`, `futa-elphelt`, `f-elphelt`, `sol-mugi`, `plugging-on-ram`, `lucy-the-lamia`, `johnny-red`, `johnny-black`, `dara-i-no`, `lasanga-slayer`, `futa-elphelt-67`, `dizzy`, `chris-chaos`, `sorede-i-no-ne-wwwwww`, `pot-noodle`, `johnny`, `aba-bottom-1`, `jam-s-thighs`, `薄い-紗夢`, `par-daru-ino`, `axl-the-grappler`, `par-daru-i-no`, `sol-hc`, `venom-snake`, `sabamiso-bedman`, `leo-whatsapp`, `ユニカ`, `pot`, `oscar-d-leo`, `jam-session`, `unika-8-deluxe`, `sol-low-tier`, `a-b-a`, `sdytko`, `zato-2`, `pedrito-ky`, `goldlewis`, `lucy`, `bald-pot`, `millia-hater`, `lasangna-slayer`, `may`, `rip-potemkin`, `bbl-dizzy`, `baiken`, `ttv-pedrito-ky`, `baiken-hain`, `slayer`, `usui-slayer`, `asuka`, `光景-ヘットマン`, `shaking-chaos-eighth-region`, `nagoriyuki`, `usui-a-b-a`, `ky`, `the-jack-o-player`, `his-bridget`, `axl-low`, `bridget-hater`, `zato-bro`, `johnny-peperon`, `ibushigin-leo`, `gp-daru-i-no`, `mark-i-no`, `bridget-bussy`, `high-may`, `millia-hopium`, `myterious-i-no`, `i-no-s-tier`, `sandbag-ky`, `giovanna`, `life-jam`, `papa-leo`, `i-no`, `zoner-testament`, `johnny-volcano`, `millia-rage`, `may-gang`, `millia-thighs`, `leo-heart`, `sonic-sol`, `lotus-leo`, `こん-メイ`, `huawen-sol`.
 Held for review — NEW records whose handle resolves to a fighter with no row, kept out of videos.json and the registry: `ramlethal` (1), `sol` (1).
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-171 events with placements read; 109 of 6732 registry players carry a title (160 wins). 12 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+171 events with placements read; 109 of 6733 registry players carry a title (160 wins). 12 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `tempestnyc` 11W/4R · `jonathan-tene` 4W/7R · `gobou` 7W/3R · `hotashi` 4W/6R · `leffen` 4W/6R · `razzo` 6W/4R · `umisho` 6W/4R · `zando` 7W/3R · `redditto` 6W/3R · `tiger-pop` 5W/4R · `tyurara` 5W/3R · `daru` 5W/2R · `patachu` 3W/4R · `slash` 3W/4R · `andross-11` 5W/1R · `jack` 3W/3R · `latif` 2W/4R · `mfcr` 2W/4R · `nitro` 5W/1R · `dany` 1W/4R · `daseinologist` 2W/3R · `leo` 1W/4R · `rang13` 4W/1R · `rediamnot` 0W/5R · `skyll` 3W/2R · `verix` 4W/1R · `bean` 2W/2R · `jiro` 2W/2R · `metalliccake` 2W/2R · `nbnhmr` 2W/2R · `tatuma` 3W/1R · `aarondamac` 3W/0R · `k7-showoff` 3W/0R · `kshuewhatdamoo` 3W/0R · `pepperysplash` 3W/0R · `setchi` 0W/3R · `summit` 2W/1R · `abbysairaf` 1W/1R · `beedozer` 0W/2R · `bushin` 1W/1R · `classified` 1W/1R · `darknecro` 0W/2R · `diaphone` 1W/1R · `diegubis` 0W/2R · `flash` 1W/1R · `kazam` 1W/1R · `poka` 1W/1R · `precho` 0W/2R · `remi-celeste` 0W/2R · `resil` 0W/2R · `sanakan` 0W/2R · `walter` 0W/2R · `zippy` 1W/1R · `aboii` 1W/0R · `akaraien` 0W/1R · `apologyman` 0W/1R · `blitzkrieg` 0W/1R · `bodoque` 1W/0R · `booshy` 0W/1R · `chetoo` 1W/0R · `crillou` 0W/1R · `d-o-n` 1W/0R · `daze` 1W/0R · `dejojo` 0W/1R · `doberman-nishijima` 0W/1R · `eddventure` 1W/0R · `excelancer` 0W/1R · `idom` 0W/1R · `infiltration` 0W/1R · `kendeep` 0W/1R · `kizzie-kay` 0W/1R · `lord-knight` 1W/0R · `lox` 0W/1R · `meaty` 1W/0R · `mikesaftig` 0W/1R · `nage` 0W/1R · `odriman` 0W/1R · `onetruesnorlax` 0W/1R · `orochi` 0W/1R · `peluna` 1W/0R · `punk` 0W/1R · `queenkoa` 0W/1R · `ragkyo` 0W/1R · `rat` 0W/1R · `revill` 0W/1R · `riley` 0W/1R · `rocky` 0W/1R · `scarfed` 0W/1R · `shady` 1W/0R · `shine` 0W/1R · `smitty` 0W/1R · `smoib` 0W/1R · `snake-eyez` 1W/0R · `soap-eater` 1W/0R · `sonicfox` 0W/1R · `sosicknashfan` 0W/1R · `stealthy` 0W/1R · `supernoon` 1W/0R · `symbolist` 1W/0R · `thextreme` 0W/1R · `ticklememour` 1W/0R · `tim119` 1W/0R · `truedevin` 1W/0R · `uriel-legion` 0W/1R · `whitebl4ck` 1W/0R · `xyzzy` 1W/0R · `zato-van` 0W/1R · `zeno` 0W/1R · `zin` 0W/1R
 
@@ -381,4 +381,4 @@ guessing this module refuses.
 
 > ggstLowLevel: frozen since 2026-07-16, 19 record(s) carried.
 
-_Generated 2026-12-06T17:31:28.912Z_
+_Generated 2026-12-07T22:12:30.459Z_
