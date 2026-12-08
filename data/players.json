@@ -1931,7 +1931,12 @@
   },
   {
     "id": "bacon",
-    "handle": "Bacon"
+    "handle": "Bacon",
+    "extra": {
+      "aliases": [
+        "BACON"
+      ]
+    }
   },
   {
     "id": "badboyray",
@@ -3254,6 +3259,10 @@
   {
     "id": "bumbleb",
     "handle": "BumbleB"
+  },
+  {
+    "id": "bumwil",
+    "handle": "Bumwil"
   },
   {
     "id": "bunbun",
@@ -13370,6 +13379,10 @@
     }
   },
   {
+    "id": "kawazakana-funa",
+    "handle": "kawazakana funa"
+  },
+  {
     "id": "kawazunoko",
     "handle": "Kawazunoko"
   },
@@ -19491,6 +19504,10 @@
     "handle": "Ogre"
   },
   {
+    "id": "oguri-cap",
+    "handle": "Oguri Cap"
+  },
+  {
     "id": "oh-boi",
     "handle": "Oh Boi"
   },
@@ -21691,6 +21708,10 @@
   {
     "id": "rainbowthedark",
     "handle": "RainbowTheDark"
+  },
+  {
+    "id": "raincandy",
+    "handle": "Raincandy"
   },
   {
     "id": "rainjay",
@@ -27623,7 +27644,12 @@
   },
   {
     "id": "tiger",
-    "handle": "Tiger"
+    "handle": "Tiger",
+    "extra": {
+      "aliases": [
+        "TIGER"
+      ]
+    }
   },
   {
     "id": "tiger-pop",
@@ -30253,6 +30279,10 @@
         "XAVI"
       ]
     }
+  },
+  {
+    "id": "xavi-erasure",
+    "handle": "Xavi Erasure"
   },
   {
     "id": "xcat",
