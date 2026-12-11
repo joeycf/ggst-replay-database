@@ -1082,6 +1082,10 @@
     "handle": "Ana"
   },
   {
+    "id": "anagura",
+    "handle": "ANAGURA"
+  },
+  {
     "id": "anb",
     "handle": "Anb"
   },
@@ -4541,7 +4545,12 @@
   },
   {
     "id": "connorlink",
-    "handle": "Connorlink"
+    "handle": "Connorlink",
+    "extra": {
+      "aliases": [
+        "CONNORLINK"
+      ]
+    }
   },
   {
     "id": "conomme",
@@ -8832,6 +8841,10 @@
     "handle": "Gemyn"
   },
   {
+    "id": "gene",
+    "handle": "GENE"
+  },
+  {
     "id": "generic-soda",
     "handle": "Generic_Soda"
   },
@@ -10585,6 +10598,10 @@
   {
     "id": "high-may",
     "handle": "High May"
+  },
+  {
+    "id": "high-tier-harry",
+    "handle": "High Tier Harry"
   },
   {
     "id": "highholdlowshine",
@@ -32340,6 +32357,10 @@
   {
     "id": "マカロン",
     "handle": "マカロン"
+  },
+  {
+    "id": "まころん",
+    "handle": "まころん"
   },
   {
     "id": "まとい",
