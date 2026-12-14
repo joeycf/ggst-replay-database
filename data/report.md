@@ -9,9 +9,9 @@ fighter filed as a person: a `sides` override in data/overrides.json (resolvedBy
 
 # GGST pipeline report
 
-- **26316** published records · **6748** players · **34** fighters
+- **26323** published records · **6750** players · **34** fighters
 - **827** mirror match(es) (3.1%) — the stat unit is side appearances, so each adds 2 to one character (scripts/stats.ts)
-- **275** pending review item(s) — absent from the site, never guessed
+- **300** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **87** of 87 confirmed fighter-named players present in the registry; every other handle resolves to no fighter
 - **2** record(s) held on 2 unconfirmed fighter-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -27,12 +27,12 @@ is only ever visible as a smaller `raw` count — which is what the collapse gua
 
 | intake | source | raw | Strive-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | ggHighLevel | 6245 | 6187 | 6086 | 6086 | 3 (120s) | 0 | 98 |
-| guiltyGearReplays | guiltyGearReplays | 3885 | 3650 | 3422 | 3422 | 35 (120s) | 0 | 192 |
-| ggstBattleCollection | ggstBattleCollection | 3668 | 2790 | 2464 | 2462 | 122 (120s) | 0 | 82 |
-| ggstHq | ggstHq | 3218 | 3212 | 2863 | 2863 | 4 (30s) | 1 | 220 |
-| ggstHighRank | ggstHighRank | 2035 | 2031 | 1968 | 1968 | 0 (120s) | 0 | 57 |
-| yumegiwa | yumegiwa | 3791 | 1463 | 1038 | 1038 | 30 (120s) | 0 | 14 |
+| ggHighLevel | ggHighLevel | 6251 | 6193 | 6086 | 6086 | 3 (120s) | 0 | 104 |
+| guiltyGearReplays | guiltyGearReplays | 3889 | 3653 | 3423 | 3423 | 35 (120s) | 0 | 194 |
+| ggstBattleCollection | ggstBattleCollection | 3673 | 2793 | 2464 | 2462 | 122 (120s) | 0 | 85 |
+| ggstHq | ggstHq | 3223 | 3217 | 2863 | 2863 | 4 (30s) | 1 | 224 |
+| ggstHighRank | ggstHighRank | 2051 | 2047 | 1974 | 1974 | 0 (120s) | 0 | 64 |
+| yumegiwa | yumegiwa | 3796 | 1464 | 1038 | 1038 | 30 (120s) | 0 | 14 |
 | guiltyGearVods | guiltyGearVods | 186 | 186 | 177 | 177 | 0 (120s) | 0 | 8 |
 | ggstLowLevel _(frozen)_ | ggstLowLevel | — | — | — | 19 | — | — | — |
 | replayTheater _(index, cursor)_ | replayTheater | — | — | — | 8281 | — | — | — |
@@ -56,12 +56,12 @@ that name a parser problem are `no-char`, `no-handle` and `slot-ambiguous`.
 
 | intake | no-marker | before-floor | live | too-short | no-vs | vs-count | no-char | no-handle | slot-ambiguous | excluded |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | 58 | 0 | 0 | 3 | 3 | 0 | 26 | 69 | 0 | 0 |
-| guiltyGearReplays | 235 | 0 | 0 | 35 | 1 | 0 | 62 | 130 | 0 | 0 |
-| ggstBattleCollection | 878 | 0 | 0 | 122 | 136 | 0 | 6 | 62 | 0 | 0 |
-| ggstHq | 6 | 0 | 1 | 4 | 132 | 0 | 110 | 100 | 2 | 0 |
-| ggstHighRank | 4 | 0 | 0 | 0 | 0 | 1 | 23 | 39 | 0 | 0 |
-| yumegiwa | 2328 | 0 | 0 | 30 | 355 | 0 | 37 | 3 | 0 | 0 |
+| ggHighLevel | 58 | 0 | 0 | 3 | 3 | 0 | 32 | 69 | 0 | 0 |
+| guiltyGearReplays | 236 | 0 | 0 | 35 | 1 | 0 | 64 | 130 | 0 | 0 |
+| ggstBattleCollection | 880 | 0 | 0 | 122 | 136 | 0 | 9 | 62 | 0 | 0 |
+| ggstHq | 6 | 0 | 1 | 4 | 133 | 0 | 114 | 100 | 2 | 0 |
+| ggstHighRank | 4 | 0 | 0 | 0 | 0 | 1 | 33 | 39 | 0 | 0 |
+| yumegiwa | 2332 | 0 | 0 | 30 | 356 | 0 | 37 | 3 | 0 | 0 |
 | guiltyGearVods | 0 | 0 | 0 | 0 | 2 | 0 | 7 | 0 | 0 | 0 |
 
 ## Slot order, per intake — both sides tallied
@@ -75,10 +75,10 @@ printed it.
 | intake | declared | handle-outside | chars-outside | handle-first-bare | chars-only | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel | handle-outside | 12172 | 0 | 0 | 0 | 98 (0.8%) | 12172 |
-| guiltyGearReplays | handle-outside | 6844 | 0 | 0 | 0 | 183 (2.7%) | 6844 |
+| guiltyGearReplays | handle-outside | 6846 | 0 | 0 | 0 | 183 (2.7%) | 6846 |
 | ggstBattleCollection | chars-outside | 0 | 4928 | 0 | 0 | 141 (2.9%) | 4928 |
 | ggstHq | handle-first-bare | 146 | 5 | 5575 | 0 | 0 (0.0%) | 5726 |
-| ggstHighRank | chars-outside | 0 | 3936 | 0 | 0 | 127 (3.2%) | 3936 |
+| ggstHighRank | chars-outside | 0 | 3948 | 0 | 0 | 127 (3.2%) | 3948 |
 | yumegiwa | handle-outside | 2076 | 0 | 0 | 0 | 25 (1.2%) | 2076 |
 | guiltyGearVods | handle-outside | 354 | 0 | 0 | 0 | 9 (2.5%) | 354 |
 
@@ -97,29 +97,29 @@ and lab shorts everywhere below 120s except ggstHq, whose Shorts are titled matc
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel · records | 0 | 0 | 0 | 0 | 1 | 255 | 3426 | 2402 | 2 |
 | ggHighLevel · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ggHighLevel · other misses | 0 | 2 | 1 | 0 | 2 | 6 | 52 | 29 | 9 |
-| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2871 | 515 | 0 |
+| ggHighLevel · other misses | 0 | 2 | 1 | 0 | 2 | 6 | 54 | 33 | 9 |
+| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2872 | 515 | 0 |
 | guiltyGearReplays · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| guiltyGearReplays · other misses | 0 | 13 | 16 | 6 | 0 | 25 | 152 | 16 | 0 |
+| guiltyGearReplays · other misses | 0 | 13 | 16 | 6 | 0 | 25 | 154 | 16 | 0 |
 | ggstBattleCollection · records | 0 | 0 | 0 | 0 | 0 | 74 | 1112 | 1278 | 0 |
 | ggstBattleCollection · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ggstBattleCollection · other misses | 0 | 101 | 21 | 0 | 2 | 5 | 39 | 39 | 119 |
+| ggstBattleCollection · other misses | 0 | 101 | 21 | 0 | 2 | 5 | 40 | 41 | 119 |
 | ggstHq · records | 0 | 0 | 144 | 293 | 14 | 221 | 2017 | 174 | 0 |
 | ggstHq · match-shaped misses | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ggstHq · other misses | 1 | 0 | 11 | 124 | 3 | 9 | 116 | 55 | 26 |
-| ggstHighRank · records | 0 | 0 | 0 | 0 | 48 | 780 | 1098 | 42 | 0 |
+| ggstHq · other misses | 1 | 0 | 12 | 124 | 3 | 9 | 119 | 56 | 26 |
+| ggstHighRank · records | 0 | 0 | 0 | 0 | 48 | 781 | 1103 | 42 | 0 |
 | ggstHighRank · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ggstHighRank · other misses | 0 | 0 | 0 | 0 | 1 | 23 | 39 | 0 | 0 |
+| ggstHighRank · other misses | 0 | 0 | 0 | 0 | 1 | 29 | 43 | 0 | 0 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 0 | 25 | 641 | 371 | 1 |
 | yumegiwa · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| yumegiwa · other misses | 0 | 21 | 9 | 0 | 0 | 0 | 24 | 26 | 345 |
+| yumegiwa · other misses | 0 | 21 | 9 | 0 | 0 | 0 | 24 | 26 | 346 |
 | guiltyGearVods · records | 0 | 0 | 0 | 0 | 0 | 3 | 174 | 0 | 0 |
 | guiltyGearVods · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | guiltyGearVods · other misses | 0 | 0 | 0 | 0 | 0 | 2 | 7 | 0 | 0 |
 
 ## Handles
 
-- word count per side: 1 → 33058 · 2 → 2461 · 3 → 438 · 4 → 71 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
+- word count per side: 1 → 33072 · 2 → 2461 · 3 → 438 · 4 → 71 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
 - 661 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 142 on the channels, 0 in the catalogue
 
@@ -134,8 +134,8 @@ they are Battle Versions; the columns test it against the date-derived patch, pe
 | intake | tokens | = battle version | = game version | = both | neither | no window |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel | 2.00×181, 2.01×7 | 0 | 178 | 0 | 10 | 0 |
-| ggstBattleCollection | 2.0×501 | 0 | 69 | 0 | 416 | 0 |
-| ggstHq | 5.2×329, 2.0×250, 5.3×122, 2.1×111, 5.1×21, 5.4×7 | 395 | 288 | 0 | 123 | 0 |
+| ggstBattleCollection | 2.0×504 | 0 | 69 | 0 | 416 | 0 |
+| ggstHq | 5.2×329, 2.0×250, 5.3×122, 2.1×111, 5.1×21, 5.4×12 | 395 | 288 | 0 | 123 | 0 |
 
 ## Registry invariant — no player is a fighter
 
@@ -144,7 +144,7 @@ Held for review — NEW records whose handle resolves to a fighter with no row, 
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-171 events with placements read; 109 of 6748 registry players carry a title (160 wins). 12 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+171 events with placements read; 109 of 6750 registry players carry a title (160 wins). 12 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `tempestnyc` 11W/4R · `jonathan-tene` 4W/7R · `gobou` 7W/3R · `hotashi` 4W/6R · `leffen` 4W/6R · `razzo` 6W/4R · `umisho` 6W/4R · `zando` 7W/3R · `redditto` 6W/3R · `tiger-pop` 5W/4R · `tyurara` 5W/3R · `daru` 5W/2R · `patachu` 3W/4R · `slash` 3W/4R · `andross-11` 5W/1R · `jack` 3W/3R · `latif` 2W/4R · `mfcr` 2W/4R · `nitro` 5W/1R · `dany` 1W/4R · `daseinologist` 2W/3R · `leo` 1W/4R · `rang13` 4W/1R · `rediamnot` 0W/5R · `skyll` 3W/2R · `verix` 4W/1R · `bean` 2W/2R · `jiro` 2W/2R · `metalliccake` 2W/2R · `nbnhmr` 2W/2R · `tatuma` 3W/1R · `aarondamac` 3W/0R · `k7-showoff` 3W/0R · `kshuewhatdamoo` 3W/0R · `pepperysplash` 3W/0R · `setchi` 0W/3R · `summit` 2W/1R · `abbysairaf` 1W/1R · `beedozer` 0W/2R · `bushin` 1W/1R · `classified` 1W/1R · `darknecro` 0W/2R · `diaphone` 1W/1R · `diegubis` 0W/2R · `flash` 1W/1R · `kazam` 1W/1R · `poka` 1W/1R · `precho` 0W/2R · `remi-celeste` 0W/2R · `resil` 0W/2R · `sanakan` 0W/2R · `walter` 0W/2R · `zippy` 1W/1R · `aboii` 1W/0R · `akaraien` 0W/1R · `apologyman` 0W/1R · `blitzkrieg` 0W/1R · `bodoque` 1W/0R · `booshy` 0W/1R · `chetoo` 1W/0R · `crillou` 0W/1R · `d-o-n` 1W/0R · `daze` 1W/0R · `dejojo` 0W/1R · `doberman-nishijima` 0W/1R · `eddventure` 1W/0R · `excelancer` 0W/1R · `idom` 0W/1R · `infiltration` 0W/1R · `kendeep` 0W/1R · `kizzie-kay` 0W/1R · `lord-knight` 1W/0R · `lox` 0W/1R · `meaty` 1W/0R · `mikesaftig` 0W/1R · `nage` 0W/1R · `odriman` 0W/1R · `onetruesnorlax` 0W/1R · `orochi` 0W/1R · `peluna` 1W/0R · `punk` 0W/1R · `queenkoa` 0W/1R · `ragkyo` 0W/1R · `rat` 0W/1R · `revill` 0W/1R · `riley` 0W/1R · `rocky` 0W/1R · `scarfed` 0W/1R · `shady` 1W/0R · `shine` 0W/1R · `smitty` 0W/1R · `smoib` 0W/1R · `snake-eyez` 1W/0R · `soap-eater` 1W/0R · `sonicfox` 0W/1R · `sosicknashfan` 0W/1R · `stealthy` 0W/1R · `supernoon` 1W/0R · `symbolist` 1W/0R · `thextreme` 0W/1R · `ticklememour` 1W/0R · `tim119` 1W/0R · `truedevin` 1W/0R · `uriel-legion` 0W/1R · `whitebl4ck` 1W/0R · `xyzzy` 1W/0R · `zato-van` 0W/1R · `zeno` 0W/1R · `zin` 0W/1R
 
@@ -181,21 +181,23 @@ Grammar variants are found by reading REJECTS, not successes (checklist 5e). Ten
 intake; the count is the whole population. Tōkon and 2XKO print this at fetch time from an
 approximate shape; this is the precise version, straight from the parser.
 
-**ggHighLevel** — 98
+**ggHighLevel** — 104
 
+- `tqRrcwZU9OQ` no-char: GGST ▰ Gobou (#3 Ranked Ragna) vs FAB (TOP Ranked Potemkin). High Level Gameplay
+- `2yWlld3X_Qw` no-char: GGST ▰ Tatuma (#1 Ranked Sol) vs Seisei (#2 Ranked Ragna). High Level Gameplay
+- `rNl8bWuRyRA` no-char: GGST ▰ UMISHO (#1 Ranked Ragna) vs Mixyous (#2 Ranked Robo-Ky). High Level Gameplay
+- `fWO6yjQdRvQ` no-char: GGST ▰ Seisei (#2 Ranked Ragna) vs Dabohaze (#2 Ranked Axl). High Level Gameplay
+- `FYi4CQRICp4` no-char: GGST ▰ Kayos (Ragna) vs Wrathgazer (#2 Ranked Potemkin). High Level Gameplay
+- `HkVT3WM9UU4` no-char: GGST ▰ Jonathan Tene (Ragna) vs GcYoshi13 (#5 Ranked Bedman). High Level Gameplay
 - `5jncabKrKRA` no-char: GGST ▰ UMISHO (Ragna) vs Hazen (#2 Ranked Chaos). High Level Gameplay
 - `zUwFkZjT2JE` no-char: GGST ▰ Seisei (Ragna) vs Tatuma (#3 Ranked Sol). High Level Gameplay
 - `I8UDPB7NnFo` no-char: GGST ▰ Gobou (Ragna) vs Kaenbyou Rin (TOP Ranked Dizzy). High Level Gameplay
 - `ayihoiuupOw` no-char: GGST ▰ Jonathan Tene (Ragna) vs Doren2k (#1 Ranked Jam). High Level Gameplay
-- `b571QcyE9P0` no-char: GGST ▰ UMISHO (Ragna) vs HorHez (#5 Ranked Leo). High Level Gameplay
-- `qGMUhD3vKxg` no-char: GGST ▰ Seisei (Ragna) vs Tights (#2 Ranked Zato). High Level Gameplay
-- `ZQz_4h51X4c` no-char: GGST ▰ Komekome (Ragna) vs Hidaka (TOP Ranked Sol). High Level Gameplay
-- `EhhNMPod4ts` no-char: GGST ▰ Raf (Ragna) vs Vena (#5 Ranked Asuka). High Level Gameplay
-- `Sd4WCPiILB0` no-char: GGST ▰ Seisei (Ragna) vs BARELL (#3 Ranked Baiken). High Level Gameplay
-- `tRvSBmrtYCM` no-char: GGST ▰ Shimane saru (Ragna) vs Sanakan (#5 Ranked Chaos). High Level Gameplay
 
-**guiltyGearReplays** — 192
+**guiltyGearReplays** — 194
 
+- `WLE3AViRZHk` no-char: GGST | Marron (I-No) VS Gobou (Ragna) | Guilty Gear Strive High level gameplay
+- `zCHRtGU_euI` no-char: GGST | mugi (Nagoriyuki) VS seisei (Ragna) | Guilty Gear Strive High level gameplay
 - `tApeKgUqcdc` no-char: GGST | seisei (Ragna) VS Pizza chef (Sol Badguy) | Guilty Gear Strive High level gameplay
 - `RL5MRGSjhjo` no-char: GGST | seisei (Ragna) VS Sh0ve1 (Nagoriyuki) | Guilty Gear Strive High level gameplay
 - `0qt6UclpjeI` no-char: GGST | Gobou (Ragna) VS Asura (Anji Mito) | Guilty Gear Strive High level gameplay
@@ -204,11 +206,12 @@ approximate shape; this is the precise version, straight from the parser.
 - `WgZmznCs-GI` no-char: GGST | Beshh00 (Beshh00) VS tatuma (Sol Badguy) | Guilty Gear Strive High level gameplay
 - `SKhOU4mipog` no-char: GGST | Beshh00 (Beshh00) VS STEVEN (Sol Badguy) | Guilty Gear Strive High level gameplay
 - `Vz5yCscmEE0` no-handle: GGST | FAB (Potemkin) VS GG Player (Bedman) | Guilty Gear Strive High level gameplay
-- `c0SQlIv5BPs` no-char: GGST | Daru_I-No (I-No) VS Urei (Urei) | Guilty Gear Strive High level gameplay
-- `xDw-d9LZiAs` no-handle: GGST | GG Player (Bedman) VS Beshh00 (ABA) | Guilty Gear Strive High level gameplay
 
-**ggstBattleCollection** — 82
+**ggstBattleCollection** — 85
 
+- `Y7kohK6tR5U` no-char: GGST2.0➤Rank 1st JAM / ジャム [ Doren2k ] vs DAY 3 RAGNA / ラグナ [ Jonathan Tene ] GuiltyGear Strive
+- `29D9mRYwCXs` no-char: GGST2.0➤Rank 2nd HappyChaos / ケイオス [ Hazen ] vs DAY 3 RAGNA / ラグナ [ UMISHO ] GuiltyGear Strive
+- `mY_-7boiJ98` no-char: GGST2.0➤Rank 3rd I-No / イノ [ Fishy ] vs DAY 3 RAGNA / ラグナ [ UMISHO ] GuiltyGear Strive
 - `4nPAvPWgES0` no-char: GGST2.0➤Rank TOP NAGORIYUKI / 名残雪 [ SOL MUGI ] vs DAY 2 RAGNA / ラグナ [ seisei ] GuiltyGear Strive
 - `CFGQ-7xD6gU` no-char: GGST2.0➤Rank 4th POTEMKIN / ポチョムキン [ Wrathgazer ] vs DAY 2 RAGNA / ラグナ [ Dodo ] GuiltyGear Strive
 - `n61nhMc-0So` no-char: GGST2.0➤Rank 2nd JOHNNY / ジョニー [ H2O ] vs DAY 2 RAGNA / ラグナ [ seisei ] GuiltyGear Strive
@@ -216,35 +219,32 @@ approximate shape; this is the precise version, straight from the parser.
 - `apLm2F6p9_Y` no-char: GGST2.0➤Rank 6th Millia / ミリア [ ONEMORE/ワンモア ] vs DAY 1 RAGNA / ラグナ [ seisei ] GuiltyGear Strive
 - `WkuSeXFqKkA` no-char: GGST2.0➤Rank TOP Ramlethal / ラムレザル [ saryu ] vs DAY 1 RAGNA / ラグナ [ seisei ] GuiltyGear Strive
 - `SWkXhwuPzjc` no-handle: GGST2.0➤Rank 2nd JOHNNY / ジョニー [ H2O ] vs Rank 2nd A.B.A / アバ [ GG Player ] Guilty Gear
-- `xVreuNsb4eI` no-vs: GGST2.0➤Rank 1st POTEMKIN / ポチョムキン [ Andross ] vsRank 1st JOHNNY / ジョニー [ Okay 1 ]Guilty Gear Strive
-- `Mh8yebfXbfo` no-vs: GGST2.0➤Rank 7th POTEMKIN / ポチョムキン [ EDOTIN PC/えどちんPC ] vsRank 1st Ramlethal /ラムレザル [ JOHNNY BLACK ]
-- `8m4fYBlA91k` no-handle: GGST2.0➤Rank 2nd JOHNNY / ジョニー [ Ore is LegenD. ] vs Rank 2nd BEDMAN? / ベッドマン [ GG player ]
 
-**ggstHq** — 220
+**ggstHq** — 224
 
+- `6qVguuiFQEo` no-char: Guilty Gear Strive 5.4 Gobou Ragna VS FAB Potemkin First To 3 HIgh Level Gameplay
+- `y96OM8N2GlM` no-char: Guilty Gear Strive 5.4 Baaru Ragna VS Hime Axl High Level Gameplay
+- `iaEFbm5i12U` no-char: Guilty Gear Strive 5.4 Diaphone Ragna VS Sofa Soldier Bedman High Level Gameplay
+- `EzuyUYEcgn8` no-char: Guilty Gear Strive 5.4 Gobou Ragna VS Asura Anji High Level Gameplay
 - `u_4NrsIWNiE` no-char: Guilty Gear Strive 5.4 Nage Ragna VS Altwaltz Unika High Level Gameplay
 - `a_dZzbJP8Yo` no-char: Guilty Gear Strive 5.4 Kazunoko Ragna VS Denjuro Unika High Level Gameplay
 - `RyJlZ-yugas` no-char: Guilty Gear Strive 5.4 Gobou Ragna VS Roysol Sol First To 3 High Level Gameplay
 - `rgLKGxVd0IQ` no-char: Guilty Gear Strive 5.4 Punk Ragna VS MajorMose Bridget High Level Gameplay
 - `f3OxnzaD3K0` no-char: Guilty Gear Strive 5.4 Seisei Ragna VS Tights Zato High Level Gameplay
 - `lSFFlGMvDJU` no-handle: GGST 5.3 Leo Faust VS Doram Unika #ggst #guiltygear #guiltygearstrive #ggsthq #ggstfaust #ggstunika
-- `xQq3wT0rlDc` no-handle: Guilty Gear Strive 5.3 Leo Faust VS Papaya Venom High Level Gameplay
-- `wqxzQn5gUGs` no-handle: Guilty Gear Strive 5.3 Leo Faust VS Doram Unika High Level Gameplay
-- `zC40sippXZk` no-char: Guilty Gear Strive 5.3 Hime Axl VS Needle Jiro High Level Gameplay
-- `2JMKI6bESCw` no-char: GGST 5.2 MadCow Pam VS Akatsuki Testament #ggst #guiltygear #guiltygearstrive #ggsthq #ggstjam
 
-**ggstHighRank** — 57
+**ggstHighRank** — 64
 
+- `mL3USynwDfE` no-char: GGST 🔥 #2 ASUKA (chocoservant) vs #5 RAGNA (Gobou) | High Level Gameplay
+- `zdRbvNQDuyg` no-char: GGST 🔥 #3 JACK-O (Nitro's No.1 fan) vs DAY 3 RAGNA (Scripter322) | High Level Gameplay
+- `DEFLYNrL3v8` no-char: GGST 🔥 DAY 3 RAGNA (Daiji) vs UNIKA (kijuu jirou ( taka 3)) | High Level Gameplay
+- `Dd5A4uit37Y` no-char: GGST 🔥 #6 HAPPY CHAOS (sanakan) vs DAY 3 RAGNA (PON) | High Level Gameplay
+- `-urVyv61EcY` no-char: GGST 🔥 JAM (Tiger_Pop) vs DAY 3 RAGNA (ZIN) | High Level Gameplay
+- `Bqcg87QdR_Y` no-char: GGST 🔥 DAY 2 RAGNA (Gobou) vs SOL (Toko) | High Level Gameplay
+- `Eh7_-yk9zAM` no-char: GGST 🔥 #2 MAY (AZESUKE) vs DAY 2 RAGNA (seisei) | High Level Gameplay
 - `Tf933i7L4do` no-char: GGST 🔥 DAY 2 RAGNA (Baaru) vs DIZZY (kaen neko rin) | High Level Gameplay
 - `uPhueLdSSzA` no-char: GGST 🔥 DAY 2 RAGNA (ragkyo) vs SOL (Revo roi) | High Level Gameplay
 - `evLWH5VwbGg` no-char: GGST 🔥 #1 NAGORIYUKI (Hotashi) vs DAY 2 RAGNA (Vin) | High Level Gameplay
-- `SHFWAf9NNCg` no-char: GGST 🔥 DAY 2 RAGNA (Tyurara) vs HAPPY CHAOS (Meow~) | High Level Gameplay
-- `0FDZeZVp9gU` no-char: GGST 🔥 DAY 2 RAGNA (Gobou) vs DIZZY (kaen neko rin) | High Level Gameplay
-- `PTo1k5K-abY` no-char: GGST 🔥 #2 HAPPY CHAOS (Hazen) vs DAY 2 RAGNA (Tamamo Cross) | High Level Gameplay
-- `vlMXEYBGvwI` no-char: GGST 🔥 DAY 2 RAGNA (Kayos) vs BRIDGET (Spaghettichin) | High Level Gameplay
-- `94oJMCf__vM` no-char: GGST 🔥 DAY 2 RAGNA (seisei) vs SOL (hidaka) | High Level Gameplay
-- `YxStD2_l2rs` no-char: GGST 🔥 DAY 2 RAGNA (Kayos) vs #4 ZATO (11000013687b6d8) | High Level Gameplay
-- `yq6NqE4O0oo` no-char: GGST 🔥 DAY 2 RAGNA (mixyous) vs CHIPP (MrMudkip) | High Level Gameplay
 
 **yumegiwa** — 14
 
@@ -287,8 +287,8 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 10× `JPN on line No 日曜から夜更かし`
 - 10× `OnlineTournament No 日曜から夜更かし`
 - 7× `Azuka`
+- 7× `JPN 日曜から夜更かし No`
 - 7× `バトコレ スレイヤーとシンキスクです`
-- 6× `JPN 日曜から夜更かし No`
 - 6× `on line ON 日曜から夜更かし No Cグループ`
 - 6× `on line ON 日曜から夜更かし No Dグループ`
 - 5× `Gobou Tries`
@@ -317,7 +317,7 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 3× `UMISHO GG`
 - 2× `Ain GG`
 - 2× `Baaru GG`
-- … 709 more
+- … 733 more
 
 ## Replay Theater cross-check
 
@@ -383,4 +383,4 @@ guessing this module refuses.
 
 > ggstLowLevel: frozen since 2026-07-16, 19 record(s) carried.
 
-_Generated 2026-12-13T00:38:05.273Z_
+_Generated 2026-12-14T00:13:19.899Z_
