@@ -480,7 +480,7 @@ export const CONFIRMED_FIGHTER_NAMED_PLAYERS: ConfirmedFighterNamedPlayer[] = [
     id: 'sol-mugi',
     handle: 'SOL mugi',
     video: '-WXxdpMLQ10',
-    note: '7 titles on ggstHighRank, handle inside the parens, playing NAGORIYUKI: "#3 NAGORIYUKI (SOL mugi)".',
+    note: '7 titles on ggstHighRank, handle inside the parens, playing NAGORIYUKI: "#3 NAGORIYUKI (SOL mugi)". ggstBattleCollection spells the same Nagoriyuki "[ SOL★mugi ]", "[ SOL MUGI ]" and, as the in-game name, "[ SOL むぎ ]" (Xb2VEUpZByc, 2026-11-25). playerId() drops that kana and slugs it to "sol", so that record is filed here by a sides override in data/overrides.json. Never add a "sol" row for it: this list is keyed by id and would exempt every handle that slugs to "sol".',
   },
   {
     id: 'millia-thighs',

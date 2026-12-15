@@ -1,0 +1,88 @@
+{
+  "Uz0y0GBJdoE": {
+    "//": "fighter-named-handle verdict: the title's handle bracket \"[ Ramlethal ]\" is the fighter's name, not a person (the channel's only bracket ever to read Ramlethal, in 5,090). At 1080p the in-game nameplates read \"Bernkastel\" (Sol, Rank 3rd 2060 DR: the account this channel titles \"[ UMISHO ]\" on tIFmTk22RLM) and \"zato = kyogre\" (Ramlethal, Rank 2nd 2097 DR). The channel's own 2026-12-01 upload w68aNlPtdKw, titled \"[ RedDitto ]\", shows the same \"zato = kyogre\" nameplate at 2141 DR, and the uploader's thumbnail here names UMISHO and RedDitto. Side 1 refiled from \"ramlethal\" to redditto by a person [2026-12-15]",
+    "sides": [
+      {
+        "player": "umisho",
+        "handle": "UMISHO",
+        "characters": [
+          "sol-badguy"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "sol-badguy"
+          ],
+          "slotOrder": "chars-outside",
+          "complete": true
+        }
+      },
+      {
+        "player": "redditto",
+        "handle": "RedDitto",
+        "characters": [
+          "ramlethal-valentine"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "ramlethal-valentine"
+          ],
+          "slotOrder": "chars-outside",
+          "tieBroken": true,
+          "complete": true
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "Xb2VEUpZByc": {
+    "//": "fighter-named-handle verdict: \"SOL むぎ\" is the in-game name on the HUD nameplate, a person. It is the confirmed sol-mugi (row -WXxdpMLQ10): the thumbnail reads \"SOL MUGI\", and the same channel titles this Nagoriyuki player \"[ SOL★mugi ]\" (7ItQjvzxaZ0) and \"[ SOL MUGI ]\" (4nPAvPWgES0). playerId() drops the kana and would mint \"sol\", so side 1 is filed to sol-mugi by a person [2026-12-15]",
+    "sides": [
+      {
+        "player": "taigbb",
+        "handle": "Taigbb",
+        "characters": [
+          "aba"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "aba"
+          ],
+          "slotOrder": "chars-outside",
+          "complete": true
+        }
+      },
+      {
+        "player": "sol-mugi",
+        "handle": "SOL むぎ",
+        "characters": [
+          "nagoriyuki"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "nagoriyuki"
+          ],
+          "slotOrder": "chars-outside",
+          "tieBroken": true,
+          "complete": true
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  }
+}
