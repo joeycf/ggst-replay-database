@@ -1,5 +1,53 @@
 [
   {
+    "id": "pW44AXcjdds",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ Seisei (#3 Ranked Ragna) vs Takashi (#4 Ranked Sol). High Level Gameplay",
+    "publishedAt": "2026-12-15T03:00:07Z",
+    "durationSec": 623
+  },
+  {
+    "id": "vXpwbsVvoUc",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ Sanakan (#3 Ranked Chaos) vs Gobou (#5 Ranked Ragna). High Level Gameplay",
+    "publishedAt": "2026-12-14T20:30:27Z",
+    "durationSec": 862
+  },
+  {
+    "id": "lo7kHC39EAY",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ UMISHO (#1 Ranked Ragna) vs Reverie (#1 Ranked Bridget). High Level Gameplay",
+    "publishedAt": "2026-12-14T16:38:17Z",
+    "durationSec": 997
+  },
+  {
+    "id": "QUk4oQrVlK8",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ Daru (#1 Ranked I-No) vs Seisei (#4 Ranked Ragna). High Level Gameplay",
+    "publishedAt": "2026-12-14T12:39:50Z",
+    "durationSec": 692
+  },
+  {
+    "id": "Z27jeXkCuCU",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ Jiro (#2 Ranked Anji) vs Gobou (#3 Ranked Ragna). High Level Gameplay",
+    "publishedAt": "2026-12-14T07:00:29Z",
+    "durationSec": 455
+  },
+  {
+    "id": "bA_x_2TsyKo",
+    "kind": "character-completion",
+    "channel": "ggHighLevel",
+    "title": "GGST ▰ UMISHO (#1 Ranked Ragna) vs Tonsqi (#1 Ranked Ky). High Level Gameplay",
+    "publishedAt": "2026-12-14T03:00:30Z",
+    "durationSec": 1311
+  },
+  {
     "id": "tqRrcwZU9OQ",
     "kind": "character-completion",
     "channel": "ggHighLevel",
@@ -254,6 +302,38 @@
     "title": "GGST ▰ #1 RANKED May vs ALL characters. Amazing combo and strategy [Guilty Gear Strive]",
     "publishedAt": "2021-09-05T21:10:03Z",
     "durationSec": 6182
+  },
+  {
+    "id": "SxeJwS1V3B0",
+    "kind": "character-completion",
+    "channel": "guiltyGearReplays",
+    "title": "GGST | Gobou (Ragna) VS Takashi (Sol Badguy) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-15T03:00:28Z",
+    "durationSec": 435
+  },
+  {
+    "id": "XZpVDyZziy4",
+    "kind": "character-completion",
+    "channel": "guiltyGearReplays",
+    "title": "GGST | tatuma (Sol Badguy) VS seisei (Ragna) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-14T04:00:34Z",
+    "durationSec": 541
+  },
+  {
+    "id": "RuWsjepXAys",
+    "kind": "character-completion",
+    "channel": "guiltyGearReplays",
+    "title": "GGST | Gobou (Ragna) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-14T04:00:24Z",
+    "durationSec": 419
+  },
+  {
+    "id": "B6QnX7kj-oE",
+    "kind": "character-completion",
+    "channel": "guiltyGearReplays",
+    "title": "GGST | AZESUKE (May) VS Gobou (Ragna) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-14T04:00:10Z",
+    "durationSec": 337
   },
   {
     "id": "WLE3AViRZHk",
@@ -768,6 +848,14 @@
     "durationSec": 785
   },
   {
+    "id": "bBz4o46ZM3s",
+    "kind": "character-completion",
+    "channel": "ggstBattleCollection",
+    "title": "GGST2.0➤DAY 3 RAGNA / ラグナ [ seisei ] vs Rank 2nd AXL / アクセル  [ TAPOHAZE/タポハゼ ] GuiltyGear Strive",
+    "publishedAt": "2026-12-14T09:00:12Z",
+    "durationSec": 770
+  },
+  {
     "id": "Y7kohK6tR5U",
     "kind": "character-completion",
     "channel": "ggstBattleCollection",
@@ -838,6 +926,54 @@
     "title": "GGST2.0➤Rank TOP Ramlethal / ラムレザル [ saryu ] vs DAY 1 RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-11T13:33:27Z",
     "durationSec": 433
+  },
+  {
+    "id": "EOTO8IIc5H0",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "Guilty Gear Strive 5.4 Climbatize Ragna VS LaouLing Jam High Level Gameplay",
+    "publishedAt": "2026-12-15T03:25:01Z",
+    "durationSec": 373
+  },
+  {
+    "id": "o2qb3LwSIOg",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "Guilty Gear Strive 5.4 Kazunoko Ragna VS SNIC Axl First To 3 HIgh Level Gameplay",
+    "publishedAt": "2026-12-14T21:15:53Z",
+    "durationSec": 755
+  },
+  {
+    "id": "fa6sQ3esfaE",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "Guilty Gear Strive 5.4 Gobou Ragna VS AZESUKE May First To 3 HIgh Level Gameplay",
+    "publishedAt": "2026-12-14T16:08:19Z",
+    "durationSec": 567
+  },
+  {
+    "id": "9vI0abUilsY",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "GGST 5.4 Baaru Ragna VS Hime Axl #ggst #guiltygear #guiltygearstrive #ggsthq #ggstragna #ggstaxl",
+    "publishedAt": "2026-12-14T10:50:05Z",
+    "durationSec": 51
+  },
+  {
+    "id": "f9-J8xIiVPw",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "Guilty Gear Strive 5.4 Nage Ragna VS Mikaze Faust HIgh Level Gameplay",
+    "publishedAt": "2026-12-14T09:12:07Z",
+    "durationSec": 514
+  },
+  {
+    "id": "vSA0OqwvzUY",
+    "kind": "character-completion",
+    "channel": "ggstHq",
+    "title": "Guilty Gear Strive 5.4 Kazunoko Ragna VS Yuiyui ABA HIgh Level Gameplay",
+    "publishedAt": "2026-12-14T02:42:53Z",
+    "durationSec": 547
   },
   {
     "id": "6qVguuiFQEo",
@@ -1796,6 +1932,22 @@
     ]
   },
   {
+    "id": "Y8Lt3d8WNfA",
+    "kind": "character-completion",
+    "channel": "ggstHighRank",
+    "title": "GGST 🔥 #2 RAGNA (Kayos) vs #3 RAGNA (Scripter322) | High Level Gameplay",
+    "publishedAt": "2026-12-14T18:00:05Z",
+    "durationSec": 342
+  },
+  {
+    "id": "3uElutcd0C0",
+    "kind": "character-completion",
+    "channel": "ggstHighRank",
+    "title": "GGST 🔥 #1 LEO (Urei) vs #2 RAGNA (seisei) | High Level Gameplay",
+    "publishedAt": "2026-12-14T10:00:06Z",
+    "durationSec": 558
+  },
+  {
     "id": "mL3USynwDfE",
     "kind": "character-completion",
     "channel": "ggstHighRank",
@@ -2435,7 +2587,7 @@
       "title": "GGST2.0➤Rank 3rd SOL / ソル [ UMISHO ] vs Rank 2nd Ramlethal / ラムレザル [ Ramlethal ] Guilty Gear Strive",
       "publishedAt": "2026-11-27T13:15:04Z",
       "durationSec": 899,
-      "viewCount": 2244,
+      "viewCount": 2258,
       "season": 5,
       "patch": "2.03",
       "sides": [
@@ -2503,7 +2655,7 @@
       "title": "GGST2.0➤ Rank 6th A.B.A / アバ [ Taigbb ] vs Rank 3rd NAGORIYUKI / 名残雪 [ SOL むぎ ] Guilty Gear Strive",
       "publishedAt": "2026-11-25T13:15:29Z",
       "durationSec": 536,
-      "viewCount": 1698,
+      "viewCount": 1719,
       "season": 5,
       "patch": "2.03",
       "sides": [

@@ -6034,6 +6034,10 @@
     "handle": "DezmondDuck"
   },
   {
+    "id": "dezmondtheduckra",
+    "handle": "DezmondtheDuckRA"
+  },
+  {
     "id": "dezmonozeduck",
     "handle": "DezmonoZeDuck"
   },
@@ -7051,6 +7055,10 @@
   {
     "id": "ededdneddie",
     "handle": "EdEddNEddie"
+  },
+  {
+    "id": "eden-cuenca5",
+    "handle": "EDEN CUENCA5"
   },
   {
     "id": "edgelord44",
@@ -18835,7 +18843,12 @@
   },
   {
     "id": "nitoro-s-no1-fan",
-    "handle": "Nitoro's №1 fan"
+    "handle": "Nitoro's №1 fan",
+    "extra": {
+      "aliases": [
+        "Nitoro's No1 fan"
+      ]
+    }
   },
   {
     "id": "nitro",
@@ -21675,7 +21688,12 @@
   },
   {
     "id": "ragna",
-    "handle": "Ragna"
+    "handle": "Ragna",
+    "extra": {
+      "aliases": [
+        "RAGNA / ラグナ"
+      ]
+    }
   },
   {
     "id": "raguna",
