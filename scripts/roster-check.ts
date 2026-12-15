@@ -7,13 +7,13 @@
  *
  * THIS REPO ALREADY HAD THE HARD PART. scripts/roster.ts::scrapeRoster() reads
  * BOTH the character grid and the sitemap — two independent enumerations, for
- * the reasons documented there (the grid carries a 35th <h2> that is not a
+ * the reasons documented there (the grid carries an <h2> that is not a
  * character, and a season filter reorders it client-side). This file adds the
  * comparison and a machine-readable verdict; it does not re-implement the scrape.
  *
  * IT COMPARES SITE SLUGS, NOT NAMES, and that is load-bearing here more than
  * anywhere else: ArcSys publishes each fighter's name in three places and they
- * disagree for 13 of 34 (`SOL` vs `SOL BADGUY`, `DIZZY` vs `QUEEN DIZZY`).
+ * disagree for 15 of 35 (`SOL` vs `SOL BADGUY`, `DIZZY` vs `QUEEN DIZZY`).
  * The roster carries the vendor's slug in extra.siteSlug precisely so this
  * comparison can be exact. Names are for humans; slugs are for machines.
  *

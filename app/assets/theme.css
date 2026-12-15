@@ -2,11 +2,11 @@
    GUILTY GEAR -STRIVE- — the skin.
 
    Transcribed from design/handoff/tokens.css, which is the design system's
-   source of truth. Only the ENGINE'S semantic tokens live here; the 34
+   source of truth. Only the ENGINE'S semantic tokens live here; the 35
    --char-* fighter accents are NOT in this file — they go to app.config.ts
    `accents`, which the engine emits as --accent-<id> (modules/accents-css.ts),
    and scripts/characters.ts reads the same handoff block so the two cannot
-   drift. All 34 Strive ids are already CSS-identifier-safe, so the engine's
+   drift. All 35 Strive ids are already CSS-identifier-safe, so the engine's
    safeId() is a no-op on every one. Do not add them here.
 
    THE CONTRACT (STACK §5.13, engine README "Theme override contract"):
@@ -48,8 +48,9 @@
 
    Every ratio the handoff claimed was re-measured against --color-surface
    #12151B — 48 claims, 14 semantic + 34 accents — and 48 of 48 matched to
-   0.05. The claims are carried through below unchanged; re-measure before
-   "correcting" one.
+   0.05. Ragna's DERIVED accent (2026-12-15) added a 49th claim, 5.05:1, and
+   it matches as well. The claims are carried through below unchanged;
+   re-measure before "correcting" one.
 
    That is a good record, and it is NOT a clean bill of health: the two
    corrections below are both documentation errors in the same handoff, and

@@ -65,24 +65,26 @@
   --color-loss: #FF7E60;              /* L marker — softened vermilion; calmer than danger in dense rows · 7.3:1 */
   --color-focus: #6FA8FF;             /* focus ring azure — cool against a warm primary · 7.6:1 */
 
-  /* 34 fighters · one accent each · all ≥4.5:1 on --color-surface.
+  /* 35 fighters · one accent each · all ≥4.5:1 on --color-surface.
      Roster enumerated from guiltygear.com/ggst/en/character/ on 2026-09-03:
      15 launch + S1 (5) + S2 (4) + S3 (4) + S4 (4) + S5 Jam, Robo-Ky (rel.
-     2026-07-02). S5 slots 3–4 are announced without names or dates → not
-     tokenized; slot them into the family map below when named.
+     2026-07-02). S5 slots 3–4 were announced without names or dates → not
+     tokenized. Slot 3 shipped as Ragna the Bloodedge (2026-12-11); his
+     accent is DERIVED below, in Fire. Slot 4 is still unnamed.
      Method: 1 anchor on the canonical costume/VFX hue · 2 snap to the
      FAMILY band (six families, below) · 3 enforce dH 8–12° vs neighbors
-     where the wheel allows — with 34 accents it mostly does not, so the
+     where the wheel allows — with 35 accents it mostly does not, so the
      RULE here is a lightness ladder (dL ≥ .12) or a chroma split inside
      each family, each documented · 4 AA-check. A new DLC fighter takes
      the empty rung of its family ladder; no re-shuffle. */
 
-  /* Fire — orange arc (hue 7–32) */
+  /* Fire — orange arc (hue 6–32) */
   --char-sol:           #FF8C1A;  /* Tyrant Rave flame orange (headband red ceded to A.B.A/I-No) · 7.8:1 */
   --char-may:           #FFC27A;  /* Jellyfish-pirate orange dress, lifted to apricot — dL .19 from sol · 11.5:1 */
   --char-jack-o:        #FFC4A8;  /* Halloween pumpkin-white; dH 11 from jam + dL .12 · 11.9:1 */
   --char-jam:           #FF7F6E;  /* qipao coral — dL .14 above --color-danger, dH 14 from i-no · 7.4:1 */
   --char-potemkin:      #C78356;  /* Zepp armor bronze — chroma split from sol (S 50 vs 100), dH 6 · 5.9:1 */
+  --char-ragna:         #C96C62;  /* DERIVED 2026-12-15 (checklist 14c; a design session may replace it) — red coat: the Fan Kit cutout chara35_rgn's lit coat #AA5048 (OKLCH L .542 C .120 h 26.9; 27,828 px, its second most frequent chromatic color) kept at that hue and chroma and lifted to L .635 (h 27.3 after 8-bit rounding) · OKLCH nearest: potemkin ΔE .064 (dH 26), slayer .077, aba .083 (dH 4.9, split by ΔC .080); jam is dH 1.9 away but dL .104 · picked by the owner from 4 candidates · 5.05:1 */
 
   /* Gold — the primary's own family, ladder by lightness (hue 45–63) */
   --char-axl:           #FFD23B;  /* bandana yellow — dL .08 + chroma split (S 100/68) from primary gold; never a legend neighbor of a button · 12.7:1 */

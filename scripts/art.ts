@@ -4,10 +4,12 @@
  *
  * ── THE SOURCE IS THE FAN KIT, FOR BOTH SURFACES ──────────────────────────
  * https://www.guiltygear.com/ggst/en/fankit/ server-renders the whole roster
- * as numbered key-art cutouts, chara01…chara34, every one a 1600×1600
+ * as numbered key-art cutouts, chara01…chara35, every one a 1600×1600
  * transparent PNG with the figure centred in frame (all 33 permitted files
  * re-measured on fetch 2026-09-08: 33/33 are 1600×1600 RGBA, byte-identical to
- * the 2026-09-07 recon copies). That uniformity is why the kit feeds BOTH the
+ * the 2026-09-07 recon copies; Ragna's chara35_rgn, fetched 2026-12-15, is the
+ * same shape, and the full run that day left the other 33 byte-identical
+ * again). That uniformity is why the kit feeds BOTH the
  * portrait and the splash, where CotW's SNK site fed one render to both for a
  * different reason (it only had one). The alternative — the character detail
  * pages' tall splashes — was measured and rejected (recon roster-live.md §6c,
@@ -56,7 +58,7 @@
  * constant when ArcSys amends the terms and it fails the other way. That is
  * the positive control scripts/verify-gates.ts injects.
  *
- * ── FAIL LOUD FOR THE OTHER 33 ────────────────────────────────────────────
+ * ── FAIL LOUD FOR THE OTHER 34 ────────────────────────────────────────────
  * Every roster id must end with a portrait and a splash from the kit. A
  * missing one is a throw, not a placeholder: a fighter silently wearing a
  * generated tile looks deliberate, which is exactly why Lucy's is recorded.
@@ -340,7 +342,7 @@ const BUST_HEAD_TOP = 0.1;
  *  the centre of mass of the body's top quarter.
  *
  *  ON THIS ROSTER THE ESTIMATE IS THE EXCEPTION. "The top of the figure is the
- *  head" is true for 3 of 33 kit cutouts (Sol, Ky, Unika), and where it fails
+ *  head" is true for 3 of 34 kit cutouts (Sol, Ky, Unika), and where it fails
  *  it fails absurdly rather than by degrees: Bedman?'s top 40% is a machine
  *  and Delilah's head is at the geometric centre; Venom is a near-horizontal
  *  pose with his head a quarter of the way across; a giant key's cartoon face
@@ -429,6 +431,11 @@ const BUST_HEAD: Record<string, { x: number; y: number }> = {
   venom: { x: 0.33, y: 0.27 }, // near-horizontal; the cue tip is the top row (x 0.43–0.46), his face a quarter down
   'jam-kuradoberi': { x: 0.42, y: 0.27 }, // dim-sum basket top-left, rabbit top-right
   'robo-ky': { x: 0.43, y: 0.27 }, // seated; the throne back is the top 24%
+  // READ 2026-12-15 for the 35th row, and checked on the shipped tile. His spiked
+  // crown is the topmost thing, but the sword hilt and blade on his right pull
+  // the top-quarter centroid to 0.52; his face is at 0.45, and y 0.03 keeps the
+  // hair tips inside the frame.
+  'ragna-the-bloodedge': { x: 0.45, y: 0.03 },
 };
 
 // ── the generated tile (Lucy only) ──────────────────────────────────────────

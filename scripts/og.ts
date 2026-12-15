@@ -41,7 +41,7 @@
  *     Tōkon's card carries 21 segments and SF6's 30 (SF6's roster has since
  *     grown to 31 — its card went stale, which is exactly the failure reading
  *     characters.json on every run prevents) — so
- *     34 here, decided over the design handoff's 5-per-family strip
+ *     35 here, decided over the design handoff's 5-per-family strip
  *     (design-handoff.md, block 08): the card tracks the roster instead of
  *     going stale on the next DLC.
  *
@@ -234,9 +234,9 @@ async function main(): Promise<void> {
   const seg = W / roster.length;
   const stripe = roster
     // +0.5px of overlap so neighbouring segments never leave a hairline gap at
-    // fractional widths (1200/34 = 35.29). Written as (seg + 0.5).toFixed(2),
+    // fractional widths (1200/35 = 34.29). Written as (seg + 0.5).toFixed(2),
     // never seg.toFixed(2) + 0.5 — that is string concatenation, it emits
-    // width="35.290.5", and librsvg drops the whole stripe. CotW shipped it
+    // width="34.290.5", and librsvg drops the whole stripe. CotW shipped it
     // invisible exactly once.
     .map(
       (c, i) =>

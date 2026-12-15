@@ -2,7 +2,7 @@
   "source": "https://www.guiltygear.com/ggst/en/fankit/",
   "credit": "© ARC SYSTEM WORKS",
   "licenceVerified": "2026-09-07",
-  "fetched": "2026-09-09",
+  "fetched": "2026-12-15",
   "files": [
     {
       "id": "sol-badguy",
@@ -783,6 +783,29 @@
         "figure": "body 1380×1543, visible 1381×1545 → 560×626 at x2234",
         "bytes": 70144,
         "sha256": "2b7e24392f0946cc"
+      }
+    },
+    {
+      "id": "ragna-the-bloodedge",
+      "ordinal": 35,
+      "caption": "Ragna",
+      "source": "https://www.guiltygear.com/ggst/jp/wordpress/wp-content/themes/ggst/img/fankit/chara35_rgn.png",
+      "sourceSha256": "cb3ec260ce378a1ffa23c30c6fd9fbf8a5bd5268aeb904027363d95a711a0eca",
+      "sourceDimensions": "1600×1600",
+      "credit": "© ARC SYSTEM WORKS",
+      "portrait": {
+        "dimensions": "512×683",
+        "crop": "bust 597×796 at 448,18 on #C96C62",
+        "figure": "head TABLE at 45%,3% of body 1121×1530 (estimate 52%,5%; top rows span x 41–49%)",
+        "bytes": 41944,
+        "sha256": "bf0cbfafc0d9832d"
+      },
+      "splash": {
+        "dimensions": "2880×680",
+        "crop": "full figure composed onto the hero's own 2880×680 ratio (2× the 1440×340 box, so object-cover crops nothing at desktop)",
+        "figure": "body 1121×1530, visible 1123×1533 → 459×627 at x2335",
+        "bytes": 52546,
+        "sha256": "06b472d78bfea68c"
       }
     }
   ]

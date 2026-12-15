@@ -7,8 +7,10 @@
  *    parse/search aliases. Enumerated live from
  *    https://www.guiltygear.com/ggst/en/character/ on 2026-09-07 — 34 grid
  *    hrefs, cross-checked against wp-sitemap-posts-character-1.xml (34 `<url>`)
- *    and the Fan Kit's own chara01…chara34 numbering. `npx tsx scripts/roster.ts
- *    --scrape --names` re-runs that enumeration against this file.
+ *    and the Fan Kit's own chara01…chara34 numbering. Ragna the Bloodedge made
+ *    it 35 on all three on 2026-12-15 (the kit's chara35_rgn). `npx tsx
+ *    scripts/roster.ts --scrape --names` re-runs that enumeration against this
+ *    file.
  *
  * 2. design/handoff/tokens.css: the accents, read from its `--char-<token>`
  *    block. THE DESIGN TOKENS ARE THE SOURCE OF TRUTH FOR ACCENTS.
@@ -21,7 +23,8 @@
  * (with exactly one deliberate exception, Asuka — see `vendorName`.)
  * Arc System Works publishes each character's name in three places and they
  * disagree. The grid `<h2>` is a shortened label and differs from the `<h1>`
- * for 13 of 34 (`SOL` vs `SOL BADGUY`, `DIZZY` vs `QUEEN DIZZY`). buynow.html
+ * for 15 of 35 (`SOL` vs `SOL BADGUY`, `DIZZY` vs `QUEEN DIZZY`, `Ragna` vs
+ * `Ragna the Bloodedge`; counted on the live grid 2026-12-15). buynow.html
  * disagrees again and is measurably the worst surface: it types Millia as
  * "Millia Rag", writes Zato with a hyphen where the character page uses an
  * EQUALS SIGN, writes Asuka's sharp as ASCII `#`, and still describes DLC #18
@@ -43,7 +46,7 @@
  * names, in the h1, the `<title>`, the grid and the DLC product names.
  *
  * ── THE IDS ARE FULL-NAME KEBAB, AND THE DESIGN HANDOFF CHOSE OTHERWISE ───
- * design/handoff/tokens.css ships its 34 accents keyed on SHORT ids (`--char-sol`,
+ * design/handoff/tokens.css ships its 35 accents keyed on SHORT ids (`--char-sol`,
  * `--char-dizzy`, `--char-asuka`). We ship FULL-NAME kebab (`sol-badguy`,
  * `queen-dizzy`, `asuka-r`), which is CotW's convention and the reverse of what
  * the handoff assumed. TOKEN_FOR below owns that translation, in one place, and
@@ -64,14 +67,14 @@
  *
  * The id derivation is asserted below rather than described: lowercase, map
  * space / `_` / `-` / `=` to `-`, strip `. ? ' ’ ♯ #`, collapse runs, trim. All
- * 34 derive from their own `name`, which is why there is no exception table to
- * rot. For 33 of them `name` IS the `<h1>`; Asuka is the one row where it is
+ * 35 derive from their own `name`, which is why there is no exception table to
+ * rot. For 34 of them `name` IS the `<h1>`; Asuka is the one row where it is
  * not, because her `<h1>` carries a glyph the display face cannot draw — see
  * her entry, and `vendorName` below, which keeps the vendor's spelling.
  *
  * `extra['full name']` is deliberately absent. On CotW it exists because `name`
  * is sometimes short (`Ken` vs their `Ken Masters`); here `name` IS the full
- * name for all 34, so the field would be an exact duplicate of `name` and the
+ * name for all 35, so the field would be an exact duplicate of `name` and the
  * first person to change one and not the other would create a phantom disagreement.
  *
  * ── THE ALIAS TABLE IS THE SHARED SEARCH AND PARSE VOCABULARY ─────────────
@@ -137,12 +140,13 @@ const OUT = join(ROOT, 'data/characters.json');
 
 interface RosterEntry {
   id: string;
-  /** The character detail page's `<h1>`, title-cased — for 33 of 34. Where the
+  /** The character detail page's `<h1>`, title-cased — for 34 of 35. Where the
    *  `<h1>` cannot be rendered by the display face, this is the renderable form
    *  and `vendorName` carries the `<h1>`. See the header. */
   name: string;
-  /** Arc System Works' own 3-letter page slug. The only stable key back to
-   *  first-party art and the character's page. */
+  /** Arc System Works' own page slug: mostly three-letter codes (`anji` is
+   *  four letters, and the 35th is a plain `ragna`). The only stable key back
+   *  to first-party art and the character's page. */
   siteSlug: string;
   /** Content era: 0 = base roster at launch, 1–5 = Season Pass wave. */
   season: 0 | 1 | 2 | 3 | 4 | 5;
@@ -152,7 +156,7 @@ interface RosterEntry {
    *  and the body May 30; Unika's says May 26 and the body May 27; Lucy's says
    *  Aug 20 and the body Aug 21).
    *
-   *  Under that rule the playable day EQUALS the patch day for 33 of 34. The one
+   *  Under that rule the playable day EQUALS the patch day for 34 of 35. The one
    *  genuine split is Bridget: Ver 1.21 landed 2022-08-08 and the DLC entitlement
    *  the next day, which is why her row carries 2022-08-09 and says so.
    *  An earlier draft of this comment generalised the split to "Elphelt onward";
@@ -165,20 +169,26 @@ interface RosterEntry {
 }
 
 /**
- * Thirty-four released characters. There is NO thirty-fifth.
+ * Thirty-five released characters. There is NO thirty-sixth.
  *
- * Season 5 sells four characters and has shipped two. The other two are
- * announced and UNNAMED: guiltygear.com/ggst/en/buynow/ reads
+ * Season 5 sells four characters and has shipped three: Jam Kuradoberi,
+ * Robo-Ky and Ragna the Bloodedge (Ver 2.04, 2026-12-11). The fourth is
+ * announced and UNNAMED. guiltygear.com/ggst/en/buynow/ read
  * `DLC Additional Character #20 ??? (Available Winter 2026)` and
- * `#21 ??? (Available Spring 2027)` — verified live 2026-09-07. There is no
- * character page, no sitemap entry, no Fan Kit asset and no portrait for
- * either, and the site slugs are opaque three-letter codes with no derivable
- * pattern (`cos` = Happy Chaos, `rbk` = Robo-Ky, `jko` = Jack-O'), so a
- * placeholder id would be a fabrication rather than a guess worth keeping.
+ * `#21 ??? (Available Spring 2027)` on 2026-09-07, and still reads both on
+ * 2026-12-15: Ragna is presumably #20, and the page lags the way it did for
+ * Jam's #18. There is no character page, no sitemap entry and no Fan Kit asset
+ * for #21, and the site slugs give nothing to derive from: mostly opaque
+ * three-letter codes (`cos` = Happy Chaos, `rbk` = Robo-Ky, `jko` = Jack-O'),
+ * with only `anji` and now `ragna` spelled as plain names. A placeholder id
+ * would be a fabrication rather than a guess worth keeping.
  *
  * So UNRELEASED in scripts/expiries.ts ships EMPTY, and the gate's wiring stays
- * intact for the day a name appears. Anything claiming this roster is "about
- * 35" is counting a slot with no name in it.
+ * intact for the day a name appears. Ragna never had a row: he was named and
+ * playable in the same week, and `npm run data:roster-check` (his slug
+ * MISSING) and the review queue (his uploads held as character-completion) are
+ * what caught him. Anything claiming this roster is "about 36" is counting a
+ * slot with no name in it.
  */
 const ROSTER: RosterEntry[] = [
   // ── Base roster (2021-06-11; the Ultimate Edition's early access opened
@@ -547,7 +557,7 @@ const ROSTER: RosterEntry[] = [
     aliases: ['Lucyna', 'Lucyna Kushinada', 'ルーシー'],
   },
 
-  // ── Season 5 (2026, two of four shipped) ────────────────────────────────
+  // ── Season 5 (2026, three of four shipped) ──────────────────────────────
   {
     id: 'jam-kuradoberi',
     name: 'Jam Kuradoberi',
@@ -569,6 +579,22 @@ const ROSTER: RosterEntry[] = [
     released: '2026-07-02',
     aliases: ['Robokai', 'ロボカイ'],
   },
+  {
+    id: 'ragna-the-bloodedge',
+    name: 'Ragna the Bloodedge',
+    siteSlug: 'ragna',
+    // BlazBlue's lead, Season 5's guest. Ver 2.04's notes (post 5378): playable
+    // from 2026-12-11 with Season Pass 5 or his own DLC; they state no early
+    // access. The h1 is title case, like Robo-Ky's newer template. His site
+    // slug is the plain name `ragna`, but the Fan Kit's code is `rgn`,
+    // and its caption "Ragna" has to alias-resolve (scripts/art.ts). Aliases
+    // mined from the 98 titles queued 2026-12-11 → 12-15: Ragna, RAGNA and
+    // ラグナ, nothing else, and no title spells out "Bloodedge". Not "Raguna":
+    // that is a handle ("amatou raguna", and a Sol player in the catalogue).
+    season: 5,
+    released: '2026-12-11',
+    aliases: ['Ragna', 'ラグナ'],
+  },
 ];
 
 /**
@@ -577,7 +603,7 @@ const ROSTER: RosterEntry[] = [
  * THIS MAP IS THE WHOLE COST OF THE ID DECISION, and it is deliberately one
  * explicit table rather than a derivation. A rule ("take the first word") would
  * be wrong for `happy-chaos`, `robo-ky`, `i-no` and `zato-1`, and a rule that is
- * right for 30 of 34 is the kind that gets trusted until the 31st fighter.
+ * right for 31 of 35 is the kind that gets trusted until the 32nd fighter.
  *
  * app/app.config.ts keys its accents by ROSTER ID, not by token — the handoff's
  * short keys stop here.
@@ -617,6 +643,7 @@ const TOKEN_FOR: Record<string, string> = {
   lucy: 'lucy',
   'jam-kuradoberi': 'jam',
   'robo-ky': 'robo-ky',
+  'ragna-the-bloodedge': 'ragna',
 };
 
 /**
@@ -821,9 +848,9 @@ async function main(): Promise<void> {
   }
 
   // 4. An announced-but-unreleased character must never reach the roster. The
-  //    table is empty today (both remaining Season 5 slots are literally "???"
-  //    on the vendor's store page) and this check is what keeps the mechanism
-  //    honest when it stops being empty.
+  //    table is empty today (Season 5's last slot is literally "???" on the
+  //    vendor's store page) and this check is what keeps the mechanism honest
+  //    when it stops being empty.
   for (const u of UNRELEASED) {
     if (seenId.has(u.id)) errs.push(`${u.id} is in ROSTER and in UNRELEASED — pick one`);
   }
@@ -831,7 +858,7 @@ async function main(): Promise<void> {
   // 5. Aliases are unique ACROSS the roster, keyed the way the MATCHER keys them
   //    (scripts/roster.ts aliasKey). A validator with its own normalisation
   //    passes while the matcher silently collides — and aliasKey is also what
-  //    keeps the 34 Japanese aliases from all colliding on the empty string.
+  //    keeps the 36 Japanese aliases from all colliding on the empty string.
   const aliasOwner = new Map<string, string>();
   for (const c of ROSTER) {
     for (const a of [c.name, ...c.aliases]) {

@@ -49,13 +49,13 @@ import type { GameConfig } from '@engine/types';
  *
  * THE KEYS HERE ARE FULL-NAME KEBAB; THE HANDOFF'S TOKENS ARE SHORT. That is a
  * deliberate divergence and scripts/characters.ts owns the mapping in one
- * place. 14 of the 34 tokens re-key (sol → sol-badguy, ky → ky-kiske, dizzy →
- * queen-dizzy, …); 20 are identical. The reason is measured: ComboForge keys
- * characters by FULL name, so full-name ids make their deep links derive with
- * 4 overrides instead of 17 — one naming decision, made once, for the design
- * system and the partner link both. CotW recorded the same reasoning; Strive's
- * handoff reversed it without comment, and nothing but this file would catch
- * that.
+ * place. 15 of the 35 tokens re-key (sol → sol-badguy, ky → ky-kiske, dizzy →
+ * queen-dizzy, ragna → ragna-the-bloodedge, …); 20 are identical. The reason is
+ * measured: ComboForge keys characters by FULL name, so full-name ids make
+ * their deep links derive with 4 overrides instead of 17 — one naming
+ * decision, made once, for the design system and the partner link both. CotW
+ * recorded the same reasoning; Strive's handoff reversed it without comment,
+ * and nothing but this file would catch that.
  */
 export default defineAppConfig({
   game: {
@@ -96,7 +96,7 @@ export default defineAppConfig({
     },
     // No GameStatsPanels override ships, so the stats page's `beside-timeline`
     // anchor is empty — give the meta-over-time chart the whole row. Top 8 of a
-    // 34-fighter roster, the largest on the platform.
+    // 35-fighter roster.
     stats: {
       metaTimelineTopN: 8,
       metaTimelineFullWidth: true,
@@ -110,8 +110,8 @@ export default defineAppConfig({
     // splashes 4.2353:1 with alpha, 0 clipped in the 360×280 narrow window.
     //
     // The crop table is where the real work was. On the Fan Kit cutouts "top
-    // of the figure is the head" holds for 3 of 34 (sol, ky, unika — the only
-    // estimated rows); 30 carry a hand-read BUST_HEAD row, and lucy is
+    // of the figure is the head" holds for 3 of 35 (sol, ky, unika — the only
+    // estimated rows); 31 carry a hand-read BUST_HEAD row, and lucy is
     // generated. The recon's "6 safe / 22 hand-read" was measured on the
     // detail-page renders, which are different poses — faust's head sits at
     // 0.72 across there and 0.85 on the kit.
@@ -159,9 +159,10 @@ export default defineAppConfig({
       unika: '#4FDCF7',
       lucy: '#D6CCFF',
 
-      // Season 5 (2026-04-09 → 2026-07-02); slots 3–4 are unnamed '???'
+      // Season 5 (2026-04-09 → 2026-12-11); slot 4 is unnamed '???'
       'jam-kuradoberi': '#FF7F6E',
       'robo-ky': '#9FB4C4',
+      'ragna-the-bloodedge': '#C96C62',
     },
     // The badge/filter tokens. 1:1 with scripts/channels.ts ChannelKey today —
     // array order there is also the dedupe precedence, argued in its header.
@@ -248,7 +249,7 @@ export default defineAppConfig({
     // for this one IS ours — 'ggst' — checked live 2026-09-07 rather than
     // assumed, because it is not the norm (Tōkon's is 'marveltokon').
     //
-    // 29 of our 34 derive cleanly because the roster ids are full-name kebab,
+    // 29 of the first 34 derive cleanly because the roster ids are full-name kebab,
     // which is the shape ComboForge uses. Five need an entry, and four of those
     // are PUNCTUATION rather than name length — Strive is the first game on the
     // platform whose partner ids are not `[a-z0-9-]`: they keep the dots, the
@@ -261,10 +262,17 @@ export default defineAppConfig({
     // mirror of CotW's lone 'ken' → 'ken-masters', where the vendor was short
     // and the partner was long.
     //
-    // Verified against their live roster 2026-09-07, not assumed. Note it holds
-    // 35 entries to our 34: they list both 'dizzy' and 'queen-dizzy' for the
+    // Verified against their live roster 2026-09-07, not assumed. Note it held
+    // 35 entries to our 34 that day: they list both 'dizzy' and 'queen-dizzy' for the
     // same fighter. We key the one whose name matches ArcSys's detail page, and
     // their duplicate is simply an orphan on their side.
+    //
+    // ragna-the-bloodedge is null UNVERIFIED (2026-12-15): he shipped 12-11 and
+    // comboforge.gg answers this project's verifier with a 429 challenge, so
+    // nobody has seen whether ComboForge carries him, or under which id. The
+    // null keeps his band on the game hub instead of a guessed deep link. Check
+    // by hand, record it in the engine's scripts/comboforge-verified.json, then
+    // delete the null if their id derives, or map him the way jam is mapped.
     //
     // Built and gated with the engine's `npm run verify:comboforge`. Do not
     // paste `--suggest` output raw for this game — it emits syntactically
@@ -278,6 +286,7 @@ export default defineAppConfig({
         bedman: 'bedman?',
         'jack-o': "jack-o'-valentine",
         'jam-kuradoberi': 'jam',
+        'ragna-the-bloodedge': null,
       },
     },
   } satisfies GameConfig,

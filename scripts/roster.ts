@@ -67,9 +67,13 @@
  * typo, or a Season 5 fighter nobody has named yet surfaces as a counted line
  * instead of vanishing into a silently shorter side. On this game the residue
  * gate is not a nicety — it is the ONLY automatic detector for a new character,
- * because both remaining S5 slots are literally `???` on the vendor's own store
- * page and the UNRELEASED table therefore ships empty (see scripts/characters.ts
- * and `--scrape` below).
+ * because the last S5 slot is literally `???` on the vendor's own store page
+ * and the UNRELEASED table therefore ships empty (see scripts/characters.ts and
+ * `--scrape` below). Ragna the Bloodedge (2026-12-11) mostly arrived another
+ * way: an upload naming an unknown fighter is refused as `no-char` and queued
+ * as character-completion, so his footage surfaced as review-queue growth (98
+ * uploads in four days, against one residue line, `3× Gobou Ragna FAB`), and
+ * `npm run data:roster-check` reported his slug MISSING.
  *
  * Run the vendor check: `npx tsx scripts/roster.ts --scrape [--names]`
  * (there is no npm script for it — package.json was frozen before this file
@@ -566,7 +570,7 @@ export const CONFIRMED_FIGHTER_NAMED_PLAYERS: ConfirmedFighterNamedPlayer[] = [
   // character spelled correctly beside it. See the faust entry in ROSTER.
   //
   // THIS LIST WILL KEEP GROWING, and that is the cost of the guard rather than
-  // a flaw in it: a 34-fighter roster and a five-year corpus means new players
+  // a flaw in it: a 35-fighter roster and a five-year corpus means new players
   // named after fighters arrive continuously, and each one's records wait in
   // the review queue until a human looks (until 2026-10-30 each one stopped
   // the whole day — see parse-finish.ts step 6). The alternative — a guard
@@ -660,6 +664,12 @@ export const CONFIRMED_FIGHTER_NAMED_PLAYERS: ConfirmedFighterNamedPlayer[] = [
     handle: 'Mark I-no',
     video: 'mE7sOvTw59A@2798',
     note: '4 side(s), replayTheater · Quinzenal de GGST Nº26. Resolves to i-no. Evidence: "Mark I-no(I-No) vs Besaro(Testament)"',
+  },
+  {
+    id: 'oso-ragna',
+    handle: 'Oso Ragna',
+    video: 'sn7LrOpLsLg@701',
+    note: '4 side(s), replayTheater · Astral Finish 2024 Top 8. Resolves to ragna-the-bloodedge. Evidence: "Yair (Nagoriyuki) vs Oso Ragna (Ky Kiske)" — a Ky player on 2024-11-18, two years before Ragna joined the roster (Ver 2.04, 2026-12-11); all four of his sides are Ky.',
   },
   {
     id: 'pot',
@@ -926,6 +936,12 @@ export const CONFIRMED_FIGHTER_NAMED_PLAYERS: ConfirmedFighterNamedPlayer[] = [
     note: '1 side(s), guiltyGearReplays. Resolves to nagoriyuki. Evidence: "GGST | HappyGRJ (Elphelt) VS Nagoriyuki (Nagoriyuki) | Guilty Gear Strive High level gameplay"',
   },
   {
+    id: 'ozai-sol',
+    handle: 'Ozai=Sol',
+    video: 'klCFMhx7yDY',
+    note: '1 side(s), ggstBattleCollection. Resolves to sol-badguy. Evidence: "GGST2.0➤DAY 3 RAGNA / ラグナ [ Ozai=Sol ] vs Rank 3rd Jack-O\' / ジャックオー [ Nitoro\'s No1 fan ]" — handle bracket, playing RAGNA: the HUD reads RAGNA THE BLOODEDGE over the in-game nameplate "Ozai = Sol", and the thumbnail pairs "DAY 3 RAGNA" with "Ozai=Sol". Published 2026-12-14, before Ragna was on the roster, as a player "ragna" playing Sol. The promotion re-parses it to this id, and without this row that already-published record would stop the parse (REGISTRY INVARIANT).',
+  },
+  {
     id: 'par-daru-ino',
     handle: 'PAR Daru_ INo',
     video: '1nSFfPfiVRg',
@@ -936,6 +952,12 @@ export const CONFIRMED_FIGHTER_NAMED_PLAYERS: ConfirmedFighterNamedPlayer[] = [
     handle: 'Plugging on ram',
     video: 'Z4sVZD5wI1M',
     note: '1 side(s), ggstHighRank. Resolves to ramlethal-valentine. Evidence: "GGST 🔥 #1 TESTAMENT (iDom) vs #3 KY (Plugging on ram) | High Level Gameplay" — handle inside the parens, playing KY; the index row for the same video (theater 504375) agrees: players iDom / Plugging on ram, characters Testament / Ky Kiske. Stopped the cron 2026-10-25.',
+  },
+  {
+    id: 'ragna',
+    handle: 'Ragna',
+    video: 'Vm4yJjAIHd4@8',
+    note: '1 side(s), replayTheater · Brojo Cup #94. Resolves to ragna-the-bloodedge. Evidence: "Hagyaara (Jack-O\') vs Ragna (Sol Badguy)" — a Sol player on 2023-10-19, three years before Ragna joined the roster (Ver 2.04, 2026-12-11). CAUTION: this list is keyed by id, so the row also exempts every future handle that slugs to "ragna". A bracket slip such as "[ Ragna ]" or "[ RAGNA / ラグナ ]" would then publish on this Brojo Cup Sol player\'s page instead of being held, so check any new title-channel record filed under ragna by hand.',
   },
   {
     id: 'rip-potemkin',
@@ -1008,19 +1030,22 @@ export function fighterNamedHits(handle: string, matcher: AliasMatcher): string[
 // question: does the site still say what data/characters.json says it said?
 //
 // It matters more here than on any sibling, because the UNRELEASED table in
-// scripts/expiries.ts ships EMPTY. Arc System Works has announced two more
-// Season 5 characters and named neither: the store page reads
+// scripts/expiries.ts ships EMPTY. Arc System Works announced two more Season 5
+// characters without naming them: the store page reads
 // `DLC Additional Character #20 ??? (Available Winter 2026)` and
-// `#21 ??? (Available Spring 2027)`, there is no character page, no sitemap
-// entry and no Fan Kit asset for either, and the site slugs are opaque
-// three-letter codes with no derivable pattern (`cos` = Happy Chaos,
-// `rbk` = Robo-Ky, `jko` = Jack-O'). There is nothing to pre-seed and guessing
-// would put a fabricated fighter on the roster. So the two detectors for a new
-// character are the residue gate at parse time and THIS — a `???` slot that
-// stops reading `???`.
+// `#21 ??? (Available Spring 2027)`. One of them shipped as Ragna the Bloodedge
+// on 2026-12-11, and on 2026-12-15 the page still read `???` for both, so the
+// `???` slot that stops reading `???` is the SLOW signal here: his slug on the
+// grid and in the sitemap came first. #21 has no character page, no sitemap
+// entry and no Fan Kit asset, and the site slugs give nothing to derive from
+// (`cos` = Happy Chaos, `rbk` = Robo-Ky, `jko` = Jack-O', then a plain
+// `ragna`). There is nothing to pre-seed and guessing would put a fabricated
+// fighter on the roster. So the two detectors for a new character are the
+// residue gate at parse time and THIS — a slug nobody carries, or a `???` slot
+// that stops reading `???`.
 
 const SITE = 'https://www.guiltygear.com/ggst/en';
-/** Politeness, not rate-limit avoidance. 37 requests at this pacing is ~12s. */
+/** Politeness, not rate-limit avoidance. 38 requests at this pacing is ~12s. */
 const PACING_MS = 300;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -1066,10 +1091,11 @@ export interface RosterScrape {
  * Enumerate the roster from the vendor's own pages.
  *
  * TWO INDEPENDENT ENUMERATIONS, ON PURPOSE. The grid is a server-rendered list
- * that a season filter reorders client-side, and it carries a 35th `<h2>` that
- * is not a character ("Battle types are shown here") — so the grid is read by
- * `href`, never by heading, and the sitemap is the control. Verified live
- * 2026-09-07: 34 hrefs, 34 sitemap `<url>` entries, same set.
+ * that a season filter reorders client-side, and it carries one `<h2>` that is
+ * not a character ("Battle types are shown here", the 36th since Ragna) — so
+ * the grid is read by `href`, never by heading, and the sitemap is the control.
+ * Verified live 2026-09-07: 34 hrefs, 34 sitemap `<url>` entries, same set; and
+ * 2026-12-15: 35 and 35.
  */
 export async function scrapeRoster(withNames: boolean): Promise<RosterScrape> {
   const grid = await get(`${SITE}/character/`);
@@ -1190,15 +1216,15 @@ if (isMain && process.argv.includes('--scrape')) {
   for (const [slug, h1] of scrape.names) {
     const c = ours.get(slug);
     if (!c) continue;
-    // Case-insensitive: the site renders 33 of 34 h1s in caps and Robo-Ky's in
-    // title case (a newer page template), and the caps are styling. Everything
-    // else — the U+003D in ZATO=1, the U+266F in ASUKA R♯, the '?' in BEDMAN?,
+    // Case-insensitive: the site renders 33 of 35 h1s in caps and Robo-Ky's and
+    // Ragna's in title case (a newer page template), and the caps are styling.
+    // Everything else — the U+003D in ZATO=1, the U+266F in ASUKA R♯, the '?' in BEDMAN?,
     // the apostrophe in JACK-O' — is the vendor NAME and must match exactly.
     if (h1.toLowerCase() !== vendorName(c).toLowerCase()) {
       errs.push(
         `${c.id}: vendor <h1> is "${h1}" and we carry vendor name "${vendorName(c)}". The h1 ` +
           `is the authority for the VENDOR spelling — the grid <h2> and buynow.html both ` +
-          `disagree with it on purpose (13 of 34 and 2 of 34 respectively). If the shipped ` +
+          `disagree with it on purpose (the grid for 15 of 35, buynow.html for 2). If the shipped ` +
           `display name differs deliberately, update extra.vendorName, not the display name.`,
       );
     }

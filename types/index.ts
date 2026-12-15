@@ -479,7 +479,7 @@ export interface CharacterRecord {
   accent: string;
   extra?: {
     aliases: string[];
-    /** Arc System Works' own 3-letter page slug (`sol`, `kyk`, … `rbk`). The
+    /** Arc System Works' own page slug (`sol`, `kyk`, … `rbk`, then `ragna`). The
      *  ONLY stable key back to first-party art and the character's page: the
      *  detail-page filenames are opaque hashes and cannot be constructed, and
      *  the Fan Kit's trailing code is a THIRD spelling again (anji→anj,

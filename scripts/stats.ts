@@ -12,7 +12,7 @@
  * mislead. It is the WRONG unit here, and this corpus makes the point loudly:
  * mirrors are not an edge case on Strive. The live recon's own 50-title samples
  * turned up Ramlethal vs Ramlethal, Johnny vs Johnny, Lucy vs Lucy and Ky vs Ky
- * inside a few hundred titles, because a 34-fighter roster with a strong meta
+ * inside a few hundred titles, because a 35-fighter roster with a strong meta
  * concentrates. A deduped union would silently under-count every one of them.
  * (The exact mirror count is a property of the corpus, so it is REPORTED by the
  * first parse into data/report.md rather than asserted here — an invented

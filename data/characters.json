@@ -557,5 +557,21 @@
       "released": "2026-07-02",
       "siteSlug": "rbk"
     }
+  },
+  {
+    "id": "ragna-the-bloodedge",
+    "name": "Ragna the Bloodedge",
+    "imgPortrait": "/img/char/ragna-the-bloodedge.webp",
+    "imgSplash": "/img/splash/ragna-the-bloodedge.webp",
+    "accent": "#C96C62",
+    "extra": {
+      "aliases": [
+        "Ragna",
+        "ラグナ"
+      ],
+      "season": 5,
+      "released": "2026-12-11",
+      "siteSlug": "ragna"
+    }
   }
 ]

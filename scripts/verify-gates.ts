@@ -803,8 +803,8 @@ const CONTROLS: Control[] = [
       ),
   },
   {
-    // UNRELEASED ships EMPTY — both remaining Season 5 slots are literally
-    // "???" on ArcSys's store page — so this control is what keeps the
+    // UNRELEASED ships EMPTY — Season 5's last slot is literally "???" on
+    // ArcSys's store page — so this control is what keeps the
     // mechanism honest while there is nothing in it. The release date is far
     // in the future ON PURPOSE: a past date would trip the expiry hard-stop
     // instead, which is a different gate.

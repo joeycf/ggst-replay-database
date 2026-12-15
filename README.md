@@ -17,8 +17,9 @@ links to them rather than restating them.
 
 ## What is in the archive
 
-**24,706 records · 6,540 players · 34 fighters · 49,589 side appearances**,
-running 2020-04-18 to today. Every one of the 48 patches has replays under it.
+**24,706 records · 6,540 players · 34 fighters · 49,589 side appearances** at
+launch, running 2020-04-18 to today; the roster is 35 since Ragna the Bloodedge
+(2026-12-11). Every one of the 50 patches has replays under it.
 
 | where it comes from                | records |
 | ---------------------------------- | ------: |
@@ -93,8 +94,8 @@ on `CONFIRMED_FIGHTER_NAMED_PLAYERS` never publishes.
 
 It fired on **69 handles and found zero defects**. Every one was a real person:
 `Leo.` plays Faust, `Dizzy` plays Millia, `pot` plays Chipp, and the catalogue
-itself carries a player called `Millia Rage`. All 87 rows carry a video id;
-none is a guess. Expect it to keep firing — a 34-fighter roster and a five-year
+itself carries a player called `Millia Rage`. All 90 rows carry a video id;
+none is a guess. Expect it to keep firing — a 35-fighter roster and a five-year
 corpus means new fighter-named players arrive continuously. That is the cost of
 the guard, not a flaw in it: the alternative is what put 26 fighter-named player
 pages on another game.
@@ -170,21 +171,27 @@ and prints each vendor-stated Battle Version the table is missing. It caught a
 real defect on its first run — a row carrying the _from_ half of "from 4.01 to
 4.02" — which the table's own validator structurally could not see.
 
-## The roster is 34, and the UNRELEASED gate ships empty
+## The roster is 35, and the UNRELEASED gate ships empty
 
 Enumerated from the vendor's own character pages with per-character provenance.
-Season 5's two remaining slots are literally `???` on ArcSys's store page
-(Winter 2026, Spring 2027) — no name, no portrait, no page, no sitemap entry, no
-Fan Kit asset. There is nothing to gate on, and the site slugs are opaque
-three-letter codes (`cos` = Happy Chaos, `rbk` = Robo-Ky), so a guess could not
-be checked against anything. `npm run data:roster --scrape --names` and the
-parse residue gate are the two detectors for a name appearing.
+Season 5's last slot (#21, Spring 2027) is literally `???` on ArcSys's store
+page — no name, no page, no sitemap entry, no Fan Kit asset. There is nothing to
+gate on, and the site slugs give nothing to guess from (`cos` = Happy Chaos,
+`rbk` = Robo-Ky, then a plain `ragna`), so a guess could not be checked against
+anything. `npx tsx scripts/roster.ts --scrape --names`, `npm run
+data:roster-check` and the parse (its residue gate and review queue) are the
+detectors for a name appearing.
+
+Ragna the Bloodedge (Ver 2.04, 2026-12-11) never had a row: he was named and
+playable in the same week, and the store page still reads `???` for his slot.
+`data:roster-check` reported his slug MISSING, and his uploads piled up in the
+review queue as character-completion until he joined the roster.
 
 Ids are **full-name kebab** (`sol-badguy`, `queen-dizzy`, `jam-kuradoberi`),
 which is CotW's convention and _not_ what the design handoff used. The reason is
-measured: ComboForge keys characters by full name, so full-name ids derive 29 of
-34 deep links against 17 overrides for short ones. `scripts/characters.ts` owns
-the 14 re-keys in one place.
+measured: ComboForge keys characters by full name, so full-name ids derived 29
+of the launch roster's 34 deep links against 17 overrides for short ones.
+`scripts/characters.ts` owns the 15 re-keys in one place.
 
 **Asuka ships as `Asuka R#` with an ASCII hash, not the vendor's `ASUKA R♯`.**
 Parsing Black Ops One's real cmap found 693 codepoints and no U+266F, so the
@@ -196,7 +203,7 @@ resolves.
 
 ## The art is the Fan Kit, and Lucy is carved out of it
 
-33 of 34 fighters are cropped from ArcSys's own Fan Kit — enumerated from the
+34 of 35 fighters are cropped from ArcSys's own Fan Kit — enumerated from the
 page, never constructed, because the kit's filename codes agree with neither
 site slug and are not even stable within the kit.
 
@@ -213,8 +220,8 @@ Article 3.1 requires `© ARC SYSTEM WORKS` on any page showing the art. Engine
 every width, and `scripts/og.ts` bakes it into the card, which travels
 standalone where no footer follows.
 
-"The top of the figure is the head" holds for **3 of 34** on these cutouts, so
-30 carry a hand-read crop row. Four of those rows shipped pointing at _empty
+"The top of the figure is the head" holds for **3 of 35** on these cutouts, so
+31 carry a hand-read crop row. Four of those rows shipped pointing at _empty
 background_ — the biggest shape near the top is often a gauntlet, a weapon or a
 floating prop — so the crop now probes the alpha density around each crosshair
 and refuses below 35%. The separation is unambiguous: off-figure reads 0–21%,

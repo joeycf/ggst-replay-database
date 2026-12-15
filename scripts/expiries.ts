@@ -48,35 +48,44 @@ import type { Expiry, ReviewQueueItem } from '../types/index';
  * Announced-but-unreleased fighters. THIS GATE SHIPS EMPTY, AND THAT IS A
  * MEASUREMENT RATHER THAN AN OVERSIGHT.
  *
- * Season 5 is a four-character pass and two have shipped: Jam Kuradoberi
- * (2026-04-09, Ver 2.00) and Robo-Ky (2026-07-02, Ver 2.02). The remaining two
- * are on ArcSys's own store page as literally `???`:
+ * Season 5 is a four-character pass and three have shipped: Jam Kuradoberi
+ * (2026-04-09, Ver 2.00), Robo-Ky (2026-07-02, Ver 2.02) and Ragna the
+ * Bloodedge (2026-12-11, Ver 2.04). ArcSys's own store page still lists the
+ * last two slots as literally `???`:
  *
  *   DLC Additional Character #20  ???  (Available Winter 2026)
  *   DLC Additional Character #21  ???  (Available Spring 2027)
  *
- * Verified live 2026-09-07 and re-verified 2026-09-09: no name, no portrait, no
- * character page, no sitemap entry, no Fan Kit asset. There is nothing to gate on.
+ * Ragna is presumably #20 and the page has not caught up, as it had not for
+ * Jam's #18. #21 was checked on 2026-12-15 (grid, sitemap, Fan Kit): no name,
+ * no character page, no sitemap entry, no Fan Kit asset. There is nothing to
+ * gate on.
  *
- * ONE THING IS NOW PUBLIC AND IT IS NOT A NAME. Arc System Works confirmed in
- * July 2026 that DLC #20 — the Winter 2026 slot — is a GUEST character, the
- * season's second. That narrows what to expect and changes nothing here: a
- * guest still has no name, no slug and no art, so there is still nothing to
- * gate on. Do not let "we know something about it" become a speculative row. The Season Pass 5
- * purchase-bonus text corroborates the count — "7 additional colors for each of
- * the 4 characters added in GGST Season 5".
+ * ONE THING WAS PUBLIC BEFORE THE NAME. Arc System Works confirmed in July
+ * 2026 that DLC #20 — the Winter 2026 slot — is a GUEST character, the
+ * season's second. Ragna, BlazBlue's lead, fits it. That narrowed what to
+ * expect and changed nothing here: a guest still had no name, no slug and no
+ * art, so there was nothing to gate on. Do not let "we know something about it"
+ * become a speculative row. The Season Pass 5 purchase-bonus text corroborates
+ * the count — "7 additional colors for each of the 4 characters added in GGST
+ * Season 5".
  *
- * DO NOT PRE-SEED GUESSES. The site slugs are opaque three-letter codes with no
- * derivable pattern (`cos` = Happy Chaos, `rbk` = Robo-Ky, `dzy` = Dizzy,
- * `jko` = Jack-O'), so a guessed id could not be checked against anything and
- * would ship a roster row for a fighter that may not exist under that name.
+ * DO NOT PRE-SEED GUESSES. The site slugs gave nothing to derive from: mostly
+ * opaque three-letter codes (`cos` = Happy Chaos, `rbk` = Robo-Ky, `dzy` =
+ * Dizzy, `jko` = Jack-O'), with only `anji` and now `ragna` as plain names, so
+ * a guessed id could not be checked against anything and would ship a roster
+ * row for a fighter that may not exist under that name.
  *
  * WHAT DETECTS THE NAMES WHEN THEY LAND. Two things, neither of them a date:
  *  1. `scripts/roster.ts --scrape --names` re-enumerates the grid and the
- *     sitemap and reports a count that is no longer 34.
+ *     sitemap and reports a count that is no longer 35; `npm run
+ *     data:roster-check` compares the same grid by slug. That is what caught
+ *     Ragna: his slug `ragna` came up MISSING.
  *  2. parse.ts's residue gate surfaces an unmatched roster-shaped span as a
  *     counted line, so footage of a new fighter appears as data before anyone
- *     remembers to look.
+ *     remembers to look. Ragna's footage showed up mostly in the review queue
+ *     instead: 98 uploads held as character-completion in four days, against a
+ *     single residue line.
  * Both fire on the real event. A date row here would fire on a guess.
  *
  * The other two arms of this file — the unconfirmed-season row and the
@@ -133,7 +142,7 @@ export function dueExpiries(asOf: string = today()): Expiry[] {
         action:
           `${u.id} should now be playable. If it is: confirm the name and spelling on ` +
           `guiltygear.com/ggst/en/character/ — the DETAIL PAGE'S <h1>, never the grid's ` +
-          `<h2> and never buynow.html, which disagree for 13 of 34 — then add a TOKEN_FOR ` +
+          `<h2> and never buynow.html, which disagree for 15 of 35 — then add a TOKEN_FOR ` +
           `entry in scripts/characters.ts mapping the full-name-kebab roster id to the ` +
           `handoff's SHORT token, and add --char-<that short token> to ` +
           `design/handoff/tokens.css in the right hue family (${

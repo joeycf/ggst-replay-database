@@ -295,7 +295,7 @@ check(
   `the umbrella primary sits at depth ${umbrellaAt < 0 ? 'n/a' : depthAt(css, umbrellaAt)}`,
 );
 
-// ── the 34 accents ──────────────────────────────────────────────────────────
+// ── the 35 accents ──────────────────────────────────────────────────────────
 // Accents are the ONE place a game's palette reaches components by character
 // id. Since engine v0.16.0 they are compiled into the entry stylesheet
 // (modules/accents-css.ts) instead of an inline <style> in every page, so they
