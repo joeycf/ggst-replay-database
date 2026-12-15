@@ -240,7 +240,7 @@ export const SEASONS: SeasonBoundary[] = [
 const post = (id: number): string => `https://www.guiltygear.com/ggst/en/news/post-${id}/`;
 
 /**
- * Every patch ArcSys announced, oldest first: 48 rows — 44 vendor versions,
+ * Every patch ArcSys announced, oldest first: 50 rows — 46 vendor versions,
  * one version-less launch row, and three date-token pre-release rows (all four
  * version-less rows are explained where they appear below).
  *
@@ -249,12 +249,13 @@ const post = (id: number): string => `https://www.guiltygear.com/ggst/en/news/po
  * at once: the `to` half is this patch's battle version, and the `from` half is
  * the value that was in force on the patch immediately before it. Both halves
  * are transcribed; rows with neither stated carry no `battleVersion` rather
- * than an interpolation between two known values. 29 of 48 rows carry one
+ * than an interpolation between two known values. 31 of 50 rows carry one
  * today, including every season opener and the row before it, which is what
  * check 8 needs. The first 21 were transcribed by hand; the next 8 (1.35,
  * 1.44–1.50) came off scripts/patch-check.ts on 2026-09-08, which reads every
  * body and prints each stated-but-absent value as fillable — so the rest of
  * the table fills the same way, one checker run at a time, never by guessing.
+ * 2.03 and 2.04 went in as the checker's own paste-ready rows.
  *
  * Season headings below are a reading aid. Membership is DERIVED from the date
  * by seasonForDate(), never authored — attributing by version prefix is the
@@ -653,6 +654,14 @@ export const PATCHES: PatchBoundary[] = [
     url: post(5223),
     announcedOn: 'guiltygear-news',
     note: 'Blazing Pass Duel 3 · Counter Blitz and character balance',
+  },
+  {
+    version: '2.04',
+    start: '2026-12-11',
+    battleVersion: '5.04',
+    url: post(5378),
+    announcedOn: 'guiltygear-news',
+    note: 'Ragna the Bloodedge · NEXUS control type · Blazing Pass Duel 4',
   },
 ];
 
