@@ -950,6 +950,10 @@
     "handle": "Aliz"
   },
   {
+    "id": "all-in-miyama",
+    "handle": "all in Miyama"
+  },
+  {
     "id": "all-might",
     "handle": "All Might"
   },
@@ -988,6 +992,10 @@
   {
     "id": "altusi",
     "handle": "AlTusi"
+  },
+  {
+    "id": "altwaltz",
+    "handle": "Altwaltz"
   },
   {
     "id": "alucard",
@@ -1036,6 +1044,10 @@
     }
   },
   {
+    "id": "amatou-raguna",
+    "handle": "amatou raguna"
+  },
+  {
     "id": "ame",
     "handle": "Ame",
     "extra": {
@@ -1043,6 +1055,10 @@
         "AME"
       ]
     }
+  },
+  {
+    "id": "amegure",
+    "handle": "amegure"
   },
   {
     "id": "amenty",
@@ -1547,7 +1563,12 @@
   },
   {
     "id": "ashkoys",
-    "handle": "Ashkoys"
+    "handle": "Ashkoys",
+    "extra": {
+      "aliases": [
+        "_Ashkoys"
+      ]
+    }
   },
   {
     "id": "ashz",
@@ -1612,6 +1633,10 @@
   {
     "id": "asuka",
     "handle": "Asuka"
+  },
+  {
+    "id": "asura",
+    "handle": "Asura"
   },
   {
     "id": "asuraswagdaddy",
@@ -2318,6 +2343,10 @@
   {
     "id": "behh00",
     "handle": "Behh00"
+  },
+  {
+    "id": "behimosutaifuunnekusasu",
+    "handle": "behimosutaifuunnekusasu"
   },
   {
     "id": "bela",
@@ -4304,6 +4333,10 @@
     "handle": "cl0wn"
   },
   {
+    "id": "claire",
+    "handle": "CLAIRE"
+  },
+  {
     "id": "clakeyd",
     "handle": "ClakeyD"
   },
@@ -5926,6 +5959,10 @@
     "handle": "Denj"
   },
   {
+    "id": "denjuro",
+    "handle": "Denjuro"
+  },
+  {
     "id": "denpa",
     "handle": "Denpa"
   },
@@ -6388,6 +6425,10 @@
   {
     "id": "doctor-faustus",
     "handle": "Doctor Faustus"
+  },
+  {
+    "id": "dodo",
+    "handle": "Dodo"
   },
   {
     "id": "doeznutz",
@@ -6968,6 +7009,10 @@
     "handle": "EarthIsFlat"
   },
   {
+    "id": "earthworm",
+    "handle": "Earthworm"
+  },
+  {
     "id": "easygoinn",
     "handle": "easygoinn"
   },
@@ -7156,6 +7201,10 @@
   {
     "id": "ei-no009",
     "handle": "ei No009"
+  },
+  {
+    "id": "eichan",
+    "handle": "Eichan"
   },
   {
     "id": "eidoloclast",
@@ -10118,6 +10167,10 @@
     "handle": "Hanuman"
   },
   {
+    "id": "hao",
+    "handle": "Hao"
+  },
+  {
     "id": "hapless",
     "handle": "Hapless"
   },
@@ -10264,6 +10317,10 @@
   {
     "id": "haxerd",
     "handle": "Haxerd"
+  },
+  {
+    "id": "hayashi",
+    "handle": "HAYASHI/林"
   },
   {
     "id": "hayatei",
@@ -10568,6 +10625,15 @@
   {
     "id": "hibiki",
     "handle": "Hibiki"
+  },
+  {
+    "id": "hidaka",
+    "handle": "Hidaka",
+    "extra": {
+      "aliases": [
+        "hidaka"
+      ]
+    }
   },
   {
     "id": "hidden",
@@ -12351,6 +12417,10 @@
     "handle": "JFKJuniorlsAlive"
   },
   {
+    "id": "jftvy",
+    "handle": "jftvy"
+  },
+  {
     "id": "jg",
     "handle": "JG"
   },
@@ -13097,6 +13167,14 @@
     "handle": "Kaelus Von Sestiaf"
   },
   {
+    "id": "kaen-neko-rin",
+    "handle": "kaen neko rin"
+  },
+  {
+    "id": "kaenbyou-rin",
+    "handle": "Kaenbyou Rin"
+  },
+  {
     "id": "kagami",
     "handle": "kagami"
   },
@@ -13490,7 +13568,8 @@
     "handle": "Kazunoko",
     "extra": {
       "aliases": [
-        "KAZUNOKO/かずのこ"
+        "KAZUNOKO/かずのこ",
+        "Kazunoko/かずのこ"
       ]
     }
   },
@@ -13726,6 +13805,10 @@
   {
     "id": "kiisaka",
     "handle": "Kiisaka"
+  },
+  {
+    "id": "kijuu-jirou",
+    "handle": "kijuu jirou"
   },
   {
     "id": "kiki",
@@ -14232,6 +14315,10 @@
     "handle": "Korona Fighter"
   },
   {
+    "id": "korori",
+    "handle": "korori"
+  },
+  {
     "id": "korowa",
     "handle": "Korowa"
   },
@@ -14406,6 +14493,10 @@
   {
     "id": "kur",
     "handle": "Kur"
+  },
+  {
+    "id": "kuragechan",
+    "handle": "kuragechan"
   },
   {
     "id": "kurando",
@@ -14777,6 +14868,10 @@
   {
     "id": "lanxeared",
     "handle": "Lanxeared"
+  },
+  {
+    "id": "laouling",
+    "handle": "LaouLing"
   },
   {
     "id": "laphro",
@@ -15176,7 +15271,8 @@
     "handle": "Leo",
     "extra": {
       "aliases": [
-        "Leo."
+        "Leo.",
+        "LEO"
       ],
       "titles": [
         {
@@ -15361,6 +15457,10 @@
   {
     "id": "limland",
     "handle": "Limland"
+  },
+  {
+    "id": "lin",
+    "handle": "LIN"
   },
   {
     "id": "lin-tangyuan",
@@ -16099,6 +16199,10 @@
     "handle": "Majora"
   },
   {
+    "id": "majormose",
+    "handle": "MajorMose"
+  },
+  {
     "id": "maka",
     "handle": "Maka"
   },
@@ -16775,6 +16879,10 @@
   {
     "id": "mentality",
     "handle": "Mentality"
+  },
+  {
+    "id": "meow",
+    "handle": "Meow~"
   },
   {
     "id": "meowmeowmeow69",
@@ -18220,7 +18328,12 @@
   },
   {
     "id": "nao",
-    "handle": "nao"
+    "handle": "Nao",
+    "extra": {
+      "aliases": [
+        "nao"
+      ]
+    }
   },
   {
     "id": "naothings",
@@ -18772,10 +18885,10 @@
   },
   {
     "id": "nimus",
-    "handle": "Nimus",
+    "handle": "Nimus?",
     "extra": {
       "aliases": [
-        "Nimus?"
+        "Nimus"
       ]
     }
   },
@@ -18900,10 +19013,10 @@
   },
   {
     "id": "nitro-s-no-1-fan",
-    "handle": "Nitro s No.1 fan",
+    "handle": "Nitro's No.1 fan",
     "extra": {
       "aliases": [
-        "Nitro's No.1 fan"
+        "Nitro s No.1 fan"
       ]
     }
   },
@@ -19704,8 +19817,8 @@
     "extra": {
       "aliases": [
         "OneMore",
-        "onemore / ワンモア",
-        "ONEMORE/ワンモア"
+        "ONEMORE/ワンモア",
+        "onemore / ワンモア"
       ]
     }
   },
@@ -20065,6 +20178,10 @@
   {
     "id": "oxa",
     "handle": "oxa"
+  },
+  {
+    "id": "ozai-sol",
+    "handle": "Ozai=Sol"
   },
   {
     "id": "ozakacho",
@@ -20675,6 +20792,10 @@
     "handle": "PHAPPER"
   },
   {
+    "id": "phase-v",
+    "handle": "PHASE V"
+  },
+  {
     "id": "phaxy",
     "handle": "Phaxy"
   },
@@ -20868,6 +20989,10 @@
     "handle": "Pizamayo"
   },
   {
+    "id": "pizza-chef",
+    "handle": "Pizza chef"
+  },
+  {
     "id": "pizzatime",
     "handle": "PizzaTime"
   },
@@ -21054,7 +21179,12 @@
   },
   {
     "id": "pon",
-    "handle": "Pon"
+    "handle": "Pon",
+    "extra": {
+      "aliases": [
+        "PON"
+      ]
+    }
   },
   {
     "id": "ponchai",
@@ -21688,12 +21818,7 @@
   },
   {
     "id": "ragna",
-    "handle": "Ragna",
-    "extra": {
-      "aliases": [
-        "RAGNA / ラグナ"
-      ]
-    }
+    "handle": "Ragna"
   },
   {
     "id": "raguna",
@@ -23169,6 +23294,10 @@
     "handle": "RX"
   },
   {
+    "id": "ry00",
+    "handle": "Ry00"
+  },
+  {
     "id": "rychus",
     "handle": "RyChus"
   },
@@ -24288,6 +24417,15 @@
     "handle": "Shimamura"
   },
   {
+    "id": "shimane-saru",
+    "handle": "Shimane saru",
+    "extra": {
+      "aliases": [
+        "shimane saru"
+      ]
+    }
+  },
+  {
     "id": "shimonkin",
     "handle": "shimonkin"
   },
@@ -24767,7 +24905,12 @@
   },
   {
     "id": "skoll",
-    "handle": "Skoll"
+    "handle": "Skoll",
+    "extra": {
+      "aliases": [
+        "SKOLL"
+      ]
+    }
   },
   {
     "id": "skulduggery",
@@ -25308,8 +25451,16 @@
     "handle": "Soda"
   },
   {
+    "id": "sofa-soldier",
+    "handle": "Sofa Soldier"
+  },
+  {
     "id": "sofakingslim",
     "handle": "SofaKingSlim"
+  },
+  {
+    "id": "sofasoldier",
+    "handle": "SofaSoldier"
   },
   {
     "id": "soft",
@@ -25342,7 +25493,9 @@
     "extra": {
       "aliases": [
         "SOL★mugi",
-        "SOL✰ mugi"
+        "SOL✰ mugi",
+        "SOL MUGI",
+        "SOL むぎ"
       ]
     }
   },
@@ -25670,6 +25823,10 @@
   {
     "id": "space",
     "handle": "Space"
+  },
+  {
+    "id": "spaghettichin",
+    "handle": "Spaghettichin"
   },
   {
     "id": "spark",
@@ -26673,6 +26830,10 @@
     "handle": "Taichi"
   },
   {
+    "id": "taigbb",
+    "handle": "Taigbb"
+  },
+  {
     "id": "tairyhesticle",
     "handle": "TairyHesticle"
   },
@@ -27292,6 +27453,10 @@
   {
     "id": "terracus",
     "handle": "Terracus"
+  },
+  {
+    "id": "terramag",
+    "handle": "TerraMag"
   },
   {
     "id": "terrurumi",

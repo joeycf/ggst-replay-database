@@ -445,6 +445,16 @@
     "url": "https://www.guiltygear.com/ggst/en/news/post-5223/",
     "announcedOn": "guiltygear-news",
     "note": "Blazing Pass Duel 3 · Counter Blitz and character balance",
+    "end": "2026-12-11",
+    "season": 5
+  },
+  {
+    "version": "2.04",
+    "start": "2026-12-11",
+    "battleVersion": "5.04",
+    "url": "https://www.guiltygear.com/ggst/en/news/post-5378/",
+    "announcedOn": "guiltygear-news",
+    "note": "Ragna the Bloodedge · NEXUS control type · Blazing Pass Duel 4",
     "end": null,
     "season": 5
   }
