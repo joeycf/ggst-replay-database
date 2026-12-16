@@ -1,12 +1,160 @@
 [
   {
+    "id": "BJeE7LTOSeU",
+    "channel": "guiltyGearReplays",
+    "intake": "guiltyGearReplays",
+    "title": "GGST | Daru_I-No (I-No) VS seisei (Ragna) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-16T03:00:13Z",
+    "durationSec": 348,
+    "viewCount": 168,
+    "season": 5,
+    "patch": "2.04",
+    "sides": [
+      {
+        "player": "daru-i-no",
+        "handle": "Daru_I-No",
+        "characters": [
+          "i-no"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "i-no"
+          ],
+          "slotOrder": "handle-outside",
+          "tieBroken": true,
+          "complete": true
+        }
+      },
+      {
+        "player": "seisei",
+        "handle": "seisei",
+        "characters": [
+          "ragna-the-bloodedge"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "ragna-the-bloodedge"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "dL1sS6nfPug",
+    "channel": "guiltyGearReplays",
+    "intake": "guiltyGearReplays",
+    "title": "GGST | miken (Bedman) VS Chunky helmet (Ragna) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-16T03:00:13Z",
+    "durationSec": 472,
+    "viewCount": 20,
+    "season": 5,
+    "patch": "2.04",
+    "sides": [
+      {
+        "player": "miken",
+        "handle": "miken",
+        "characters": [
+          "bedman"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "bedman"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      },
+      {
+        "player": "chunky-helmet",
+        "handle": "Chunky helmet",
+        "characters": [
+          "ragna-the-bloodedge"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "ragna-the-bloodedge"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sSq8WuNhah8",
+    "channel": "guiltyGearReplays",
+    "intake": "guiltyGearReplays",
+    "title": "GGST | Kaz (Ragna) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
+    "publishedAt": "2026-12-16T03:00:07Z",
+    "durationSec": 321,
+    "viewCount": 88,
+    "season": 5,
+    "patch": "2.04",
+    "sides": [
+      {
+        "player": "kaz",
+        "handle": "Kaz",
+        "characters": [
+          "ragna-the-bloodedge"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "ragna-the-bloodedge"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      },
+      {
+        "player": "fab",
+        "handle": "FAB",
+        "characters": [
+          "potemkin"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "potemkin"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
     "id": "WpIcsXhx4-A",
     "channel": "ggstHighRank",
     "intake": "ggstHighRank",
     "title": "GGST 🔥 #4 BEDMAN (GcYoshi) vs #5 ASUKA (Manafesto) | High Level Gameplay",
     "publishedAt": "2026-12-16T02:00:31Z",
     "durationSec": 372,
-    "viewCount": 15,
+    "viewCount": 38,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -55,7 +203,7 @@
     "title": "GGST ▰ AZESUKE (#3 Ranked May) vs Gobou (#4 Ranked Ragna). High Level Gameplay",
     "publishedAt": "2026-12-16T01:55:30Z",
     "durationSec": 641,
-    "viewCount": 88,
+    "viewCount": 252,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -104,7 +252,7 @@
     "title": "Guilty Gear Strive 5.4 Dark Necro Ragna VS Nao Testament High Level Gameplay",
     "publishedAt": "2026-12-16T01:00:13Z",
     "durationSec": 324,
-    "viewCount": 56,
+    "viewCount": 122,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -153,7 +301,7 @@
     "title": "GGST ▰ Kazunoko (TOP Ranked Ragna) vs FAB (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-12-15T22:42:16Z",
     "durationSec": 480,
-    "viewCount": 1125,
+    "viewCount": 1542,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -202,7 +350,7 @@
     "title": "GGST 🔥 #1 ANJI (OoeyGooeyChewySn) vs #1 BRIDGET (Reverie) | High Level Gameplay",
     "publishedAt": "2026-12-15T22:00:09Z",
     "durationSec": 550,
-    "viewCount": 83,
+    "viewCount": 120,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -251,7 +399,7 @@
     "title": "GGST 5.4 Diaphone Ragna VS SofaSoldier Bedman #ggst #guiltygear #guiltygearstrive #ggsthq #ggstragna",
     "publishedAt": "2026-12-15T20:30:32Z",
     "durationSec": 54,
-    "viewCount": 16,
+    "viewCount": 20,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -300,7 +448,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Ragna) vs CRAW (#1 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-12-15T19:00:36Z",
     "durationSec": 609,
-    "viewCount": 3443,
+    "viewCount": 3902,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -349,7 +497,7 @@
     "title": "GGST ✪ YAMAMOTO (#4 Ranked Ragna) VS LEO (#4 Ranked Faust) | GGST High Level Match Replay",
     "publishedAt": "2026-12-15T19:00:34Z",
     "durationSec": 540,
-    "viewCount": 16,
+    "viewCount": 23,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -448,7 +596,7 @@
     "title": "Guilty Gear Strive 5.4 Gobou Ragna VS SNIC Axl High Level Gameplay",
     "publishedAt": "2026-12-15T16:19:49Z",
     "durationSec": 280,
-    "viewCount": 417,
+    "viewCount": 499,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -497,7 +645,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Ragna) vs Doren2k (#1 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-12-15T15:00:15Z",
     "durationSec": 796,
-    "viewCount": 2464,
+    "viewCount": 2596,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -546,7 +694,7 @@
     "title": "GGST 🔥 #1 SOL (Tatuma) vs #5 RAGNA (komekome) | High Level Gameplay",
     "publishedAt": "2026-12-15T14:00:30Z",
     "durationSec": 190,
-    "viewCount": 514,
+    "viewCount": 581,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -595,7 +743,7 @@
     "title": "GGST ✪ SKOLL (#3 Ranked Sin) VS REVERIE (#1 Ranked Bridget) | GGST High Level Match Replay",
     "publishedAt": "2026-12-15T13:00:33Z",
     "durationSec": 484,
-    "viewCount": 40,
+    "viewCount": 41,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -644,7 +792,7 @@
     "title": "GGST2.0➤Rank 3rd SOL / ソル [ TAKASHI/タカシ ] vs Rank 4th RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-15T13:00:26Z",
     "durationSec": 918,
-    "viewCount": 2314,
+    "viewCount": 2505,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -742,7 +890,7 @@
     "title": "GGST 🔥 #4 RAGNA (Gobou) vs #4 SOL (takashi) | High Level Gameplay",
     "publishedAt": "2026-12-15T12:51:07Z",
     "durationSec": 432,
-    "viewCount": 5930,
+    "viewCount": 7269,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -791,7 +939,7 @@
     "title": "GGST ▰ Andross (#1 Ranked Potemkin) vs Tiger_Pop (#3 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-12-15T11:49:18Z",
     "durationSec": 523,
-    "viewCount": 1558,
+    "viewCount": 1575,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -840,7 +988,7 @@
     "title": "【ぜろみく(Bedman? ベッドマン?)VS コメコメ(Asuka 飛鳥)】#ggst No.489 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-15T11:07:08Z",
     "durationSec": 1124,
-    "viewCount": 38,
+    "viewCount": 45,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -889,7 +1037,7 @@
     "title": "【Soran(Zato-1 ザトー)VS コメコメ(Asuka 飛鳥)】#ggst No.489 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-15T11:06:52Z",
     "durationSec": 964,
-    "viewCount": 72,
+    "viewCount": 73,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -938,7 +1086,7 @@
     "title": "【あぜすけ(May メイ)VS ぜろみく(Bedman? ベッドマン?】#ggst No.489 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-15T11:06:35Z",
     "durationSec": 1511,
-    "viewCount": 88,
+    "viewCount": 106,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -987,7 +1135,7 @@
     "title": "GGST 🔥 #2 ABA (Pedrito) vs #7 VENOM (mixyous) | High Level Gameplay",
     "publishedAt": "2026-12-15T10:00:02Z",
     "durationSec": 229,
-    "viewCount": 488,
+    "viewCount": 576,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1036,7 +1184,7 @@
     "title": "GGST2.0➤Rank 6th RAGNA / ラグナ [ Kazunoko/かずのこ ] vs Rank TOP POTEMKIN / ポチョムキン [ FAB ]",
     "publishedAt": "2026-12-15T09:53:44Z",
     "durationSec": 320,
-    "viewCount": 10936,
+    "viewCount": 11820,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1085,7 +1233,7 @@
     "title": "Guilty Gear Strive 5.4 Seisei Ragna VS FAB Potemkin High Level Gameplay",
     "publishedAt": "2026-12-15T09:27:56Z",
     "durationSec": 362,
-    "viewCount": 337,
+    "viewCount": 363,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1134,7 +1282,7 @@
     "title": "GGST ▰ CRAW (#1 Ranked Slayer) vs Tights (#2 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-12-15T08:10:59Z",
     "durationSec": 819,
-    "viewCount": 1452,
+    "viewCount": 1510,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1281,7 +1429,7 @@
     "title": "GGST | Gobou (Ragna) VS Takashi (Sol Badguy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-15T03:00:28Z",
     "durationSec": 435,
-    "viewCount": 13860,
+    "viewCount": 14001,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1330,7 +1478,7 @@
     "title": "GGST | FAB (Potemkin) VS COCO (Nagoriyuki) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-15T03:00:24Z",
     "durationSec": 355,
-    "viewCount": 1042,
+    "viewCount": 1044,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1379,7 +1527,7 @@
     "title": "GGST ▰ Seisei (#3 Ranked Ragna) vs Takashi (#4 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-15T03:00:07Z",
     "durationSec": 623,
-    "viewCount": 4480,
+    "viewCount": 4516,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1428,7 +1576,7 @@
     "title": "GGST 🔥 #2 TESTAMENT (iDom) vs #5 JACK-O (Futa Elphelt 67) | High Level Gameplay",
     "publishedAt": "2026-12-15T02:00:05Z",
     "durationSec": 265,
-    "viewCount": 438,
+    "viewCount": 458,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1528,7 +1676,7 @@
     "title": "GGST 🔥 #1 SOL (Tatuma) vs #3 BAIKEN (Fireworker) | High Level Gameplay",
     "publishedAt": "2026-12-14T22:00:12Z",
     "durationSec": 417,
-    "viewCount": 882,
+    "viewCount": 901,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1626,7 +1774,7 @@
     "title": "GGST ▰ Sanakan (#3 Ranked Chaos) vs Gobou (#5 Ranked Ragna). High Level Gameplay",
     "publishedAt": "2026-12-14T20:30:27Z",
     "durationSec": 862,
-    "viewCount": 5715,
+    "viewCount": 5751,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1675,7 +1823,7 @@
     "title": "GGST 🔥 #2 RAGNA (Kayos) vs #3 RAGNA (Scripter322) | High Level Gameplay",
     "publishedAt": "2026-12-14T18:00:05Z",
     "durationSec": 342,
-    "viewCount": 1966,
+    "viewCount": 1979,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1724,7 +1872,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Ragna) vs Reverie (#1 Ranked Bridget). High Level Gameplay",
     "publishedAt": "2026-12-14T16:38:17Z",
     "durationSec": 997,
-    "viewCount": 4777,
+    "viewCount": 4779,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1773,7 +1921,7 @@
     "title": "Guilty Gear Strive 5.4 Gobou Ragna VS AZESUKE May First To 3 HIgh Level Gameplay",
     "publishedAt": "2026-12-14T16:08:19Z",
     "durationSec": 567,
-    "viewCount": 3095,
+    "viewCount": 3128,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1822,7 +1970,7 @@
     "title": "GGST 🔥 #3 LUCY (PataChu) vs #4 I-NO (EDEN CUENCA5) | High Level Gameplay",
     "publishedAt": "2026-12-14T14:00:39Z",
     "durationSec": 357,
-    "viewCount": 509,
+    "viewCount": 519,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1871,7 +2019,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Seisei (#4 Ranked Ragna). High Level Gameplay",
     "publishedAt": "2026-12-14T12:39:50Z",
     "durationSec": 692,
-    "viewCount": 4556,
+    "viewCount": 4589,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1920,7 +2068,7 @@
     "title": "GGST2.0➤DAY 3 RAGNA / ラグナ [ Ozai=Sol ] vs Rank 3rd Jack-O' / ジャックオー [ Nitoro's No1 fan ] GuiltyGear",
     "publishedAt": "2026-12-14T11:00:10Z",
     "durationSec": 385,
-    "viewCount": 1558,
+    "viewCount": 1550,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -1970,7 +2118,7 @@
     "title": "GGST 5.4 Baaru Ragna VS Hime Axl #ggst #guiltygear #guiltygearstrive #ggsthq #ggstragna #ggstaxl",
     "publishedAt": "2026-12-14T10:50:05Z",
     "durationSec": 51,
-    "viewCount": 438,
+    "viewCount": 453,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2019,7 +2167,7 @@
     "title": "【e17ks(Queen Dizzy クイーン・ディズィー)VS ぜろみく(Bedman? ベッドマン?)】#ggst No.489 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-14T10:39:56Z",
     "durationSec": 369,
-    "viewCount": 89,
+    "viewCount": 91,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2166,7 +2314,7 @@
     "title": "GGST 🔥 #1 LEO (Urei) vs #2 RAGNA (seisei) | High Level Gameplay",
     "publishedAt": "2026-12-14T10:00:06Z",
     "durationSec": 558,
-    "viewCount": 10690,
+    "viewCount": 10910,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2215,7 +2363,7 @@
     "title": "Guilty Gear Strive 5.4 Nage Ragna VS Mikaze Faust HIgh Level Gameplay",
     "publishedAt": "2026-12-14T09:12:07Z",
     "durationSec": 514,
-    "viewCount": 403,
+    "viewCount": 410,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2264,7 +2412,7 @@
     "title": "GGST2.0➤DAY 3 RAGNA / ラグナ [ seisei ] vs Rank 2nd AXL / アクセル [ TAPOHAZE/タポハゼ ] GuiltyGear Strive",
     "publishedAt": "2026-12-14T09:00:12Z",
     "durationSec": 770,
-    "viewCount": 4566,
+    "viewCount": 4631,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2313,7 +2461,7 @@
     "title": "GGST ▰ Jiro (#2 Ranked Anji) vs Gobou (#3 Ranked Ragna). High Level Gameplay",
     "publishedAt": "2026-12-14T07:00:29Z",
     "durationSec": 455,
-    "viewCount": 5161,
+    "viewCount": 5218,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2362,7 +2510,7 @@
     "title": "GGST 🔥 #2 AXL (tapohase) vs #5 JACK-O (toora) | High Level Gameplay",
     "publishedAt": "2026-12-14T06:00:15Z",
     "durationSec": 270,
-    "viewCount": 173,
+    "viewCount": 174,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2411,7 +2559,7 @@
     "title": "GGST | tatuma (Sol Badguy) VS seisei (Ragna) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-14T04:00:34Z",
     "durationSec": 541,
-    "viewCount": 16650,
+    "viewCount": 16814,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2460,7 +2608,7 @@
     "title": "GGST | Gobou (Ragna) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-14T04:00:24Z",
     "durationSec": 419,
-    "viewCount": 5165,
+    "viewCount": 5220,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2558,7 +2706,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Ragna) vs Tonsqi (#1 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-12-14T03:00:30Z",
     "durationSec": 1311,
-    "viewCount": 6532,
+    "viewCount": 6530,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2607,7 +2755,7 @@
     "title": "Guilty Gear Strive 5.4 Kazunoko Ragna VS Yuiyui ABA HIgh Level Gameplay",
     "publishedAt": "2026-12-14T02:42:53Z",
     "durationSec": 547,
-    "viewCount": 2592,
+    "viewCount": 2649,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2705,7 +2853,7 @@
     "title": "GGST ▰ Gobou (#3 Ranked Ragna) vs FAB (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-12-13T23:00:08Z",
     "durationSec": 1070,
-    "viewCount": 7844,
+    "viewCount": 7839,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2803,7 +2951,7 @@
     "title": "Guilty Gear Strive 5.4 Gobou Ragna VS FAB Potemkin First To 3 HIgh Level Gameplay",
     "publishedAt": "2026-12-13T21:56:52Z",
     "durationSec": 616,
-    "viewCount": 9815,
+    "viewCount": 9806,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2852,7 +3000,7 @@
     "title": "GGST 🔥 #2 ASUKA (chocoservant) vs #5 RAGNA (Gobou) | High Level Gameplay",
     "publishedAt": "2026-12-13T21:42:45Z",
     "durationSec": 397,
-    "viewCount": 27740,
+    "viewCount": 27902,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2901,7 +3049,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Seisei (#2 Ranked Ragna). High Level Gameplay",
     "publishedAt": "2026-12-13T19:00:26Z",
     "durationSec": 1180,
-    "viewCount": 7865,
+    "viewCount": 7875,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -2999,7 +3147,7 @@
     "title": "GGST 🔥 #1 RAMLETHAL (SQ) vs #1 JAM (Doren2k) | High Level Gameplay",
     "publishedAt": "2026-12-13T18:00:13Z",
     "durationSec": 312,
-    "viewCount": 1479,
+    "viewCount": 1478,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3097,7 +3245,7 @@
     "title": "GGST 🔥 #1 MILLIA (Tsuchiya) vs #1 JOHNNY (sepantwijeonmunga) | High Level Gameplay",
     "publishedAt": "2026-12-13T14:00:10Z",
     "durationSec": 394,
-    "viewCount": 549,
+    "viewCount": 551,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3146,7 +3294,7 @@
     "title": "Guilty Gear Strive 5.4 Diaphone Ragna VS Sofa Soldier Bedman High Level Gameplay",
     "publishedAt": "2026-12-13T13:54:26Z",
     "durationSec": 442,
-    "viewCount": 3293,
+    "viewCount": 3292,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3195,7 +3343,7 @@
     "title": "GGST2.0➤Rank 1st JAM / ジャム [ Doren2k ] vs DAY 3 RAGNA / ラグナ [ Jonathan Tene ] GuiltyGear Strive",
     "publishedAt": "2026-12-13T13:00:28Z",
     "durationSec": 795,
-    "viewCount": 4535,
+    "viewCount": 4571,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3244,7 +3392,7 @@
     "title": "GGST ▰ Seisei (#2 Ranked Ragna) vs Dabohaze (#2 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-12-13T11:30:34Z",
     "durationSec": 657,
-    "viewCount": 4320,
+    "viewCount": 4319,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3293,7 +3441,7 @@
     "title": "GGST2.0➤Rank 2nd HappyChaos / ケイオス [ Hazen ] vs DAY 3 RAGNA / ラグナ [ UMISHO ] GuiltyGear Strive",
     "publishedAt": "2026-12-13T11:28:57Z",
     "durationSec": 712,
-    "viewCount": 3857,
+    "viewCount": 3865,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3342,7 +3490,7 @@
     "title": "GGST 🔥 #2 POTEMKIN (Wrathgazer) vs #4 ZATO (11000013687b6d8) | High Level Gameplay",
     "publishedAt": "2026-12-13T10:00:32Z",
     "durationSec": 407,
-    "viewCount": 315,
+    "viewCount": 318,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3391,7 +3539,7 @@
     "title": "GGST ▰ Kayos (Ragna) vs Wrathgazer (#2 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-12-13T07:00:35Z",
     "durationSec": 430,
-    "viewCount": 3299,
+    "viewCount": 3309,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3440,7 +3588,7 @@
     "title": "GGST 🔥 #1 VENOM (Papaya) vs #10 SOL (Tatuma) | High Level Gameplay",
     "publishedAt": "2026-12-13T06:00:16Z",
     "durationSec": 304,
-    "viewCount": 939,
+    "viewCount": 942,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3538,7 +3686,7 @@
     "title": "GGST 🔥 DAY 3 RAGNA (Daiji) vs UNIKA (kijuu jirou ( taka 3)) | High Level Gameplay",
     "publishedAt": "2026-12-13T05:11:53Z",
     "durationSec": 223,
-    "viewCount": 4778,
+    "viewCount": 4787,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3685,7 +3833,7 @@
     "title": "GGST 🔥 #6 HAPPY CHAOS (sanakan) vs DAY 3 RAGNA (PON) | High Level Gameplay",
     "publishedAt": "2026-12-13T05:11:41Z",
     "durationSec": 254,
-    "viewCount": 1913,
+    "viewCount": 1942,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3734,7 +3882,7 @@
     "title": "Guilty Gear Strive 5.4 Gobou Ragna VS Asura Anji High Level Gameplay",
     "publishedAt": "2026-12-13T04:33:21Z",
     "durationSec": 322,
-    "viewCount": 9629,
+    "viewCount": 9640,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3783,7 +3931,7 @@
     "title": "GGST2.0➤Rank 3rd I-No / イノ [ Fishy ] vs DAY 3 RAGNA / ラグナ [ UMISHO ] GuiltyGear Strive",
     "publishedAt": "2026-12-13T03:00:37Z",
     "durationSec": 463,
-    "viewCount": 3745,
+    "viewCount": 3785,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3832,7 +3980,7 @@
     "title": "GGST ▰ Jonathan Tene (Ragna) vs GcYoshi13 (#5 Ranked Bedman). High Level Gameplay",
     "publishedAt": "2026-12-13T03:00:35Z",
     "durationSec": 977,
-    "viewCount": 4173,
+    "viewCount": 4155,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3881,7 +4029,7 @@
     "title": "GGST | Marron (I-No) VS Gobou (Ragna) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-13T03:00:17Z",
     "durationSec": 426,
-    "viewCount": 7527,
+    "viewCount": 7530,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3930,7 +4078,7 @@
     "title": "GGST | FAB (Potemkin) VS Sh0ve1 (Nagoriyuki) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-13T03:00:16Z",
     "durationSec": 314,
-    "viewCount": 1230,
+    "viewCount": 1229,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -3979,7 +4127,7 @@
     "title": "GGST | mugi (Nagoriyuki) VS seisei (Ragna) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-13T03:00:12Z",
     "durationSec": 343,
-    "viewCount": 2489,
+    "viewCount": 2514,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4028,7 +4176,7 @@
     "title": "GGST 🔥 JAM (Tiger_Pop) vs DAY 3 RAGNA (ZIN) | High Level Gameplay",
     "publishedAt": "2026-12-13T02:42:35Z",
     "durationSec": 265,
-    "viewCount": 3994,
+    "viewCount": 4004,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4077,7 +4225,7 @@
     "title": "GGST 🔥 #1 ANJI (OoeyGooeyChewySn) vs #2 TESTAMENT (iDom) | High Level Gameplay",
     "publishedAt": "2026-12-13T02:00:19Z",
     "durationSec": 408,
-    "viewCount": 760,
+    "viewCount": 761,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4175,7 +4323,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (Kshuewhatdamoo) vs DAY 2 RAGNA (PHASE V) | High Level Gameplay",
     "publishedAt": "2026-12-13T00:52:17Z",
     "durationSec": 516,
-    "viewCount": 901,
+    "viewCount": 902,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4224,7 +4372,7 @@
     "title": "GGST 🔥 #2 MAY (AZESUKE) vs DAY 2 RAGNA (seisei) | High Level Gameplay",
     "publishedAt": "2026-12-13T00:52:13Z",
     "durationSec": 308,
-    "viewCount": 3353,
+    "viewCount": 3354,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4273,7 +4421,7 @@
     "title": "Guilty Gear Strive 5.4 Nage Ragna VS Altwaltz Unika High Level Gameplay",
     "publishedAt": "2026-12-12T23:45:09Z",
     "durationSec": 369,
-    "viewCount": 2878,
+    "viewCount": 2877,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4322,7 +4470,7 @@
     "title": "GGST ▰ UMISHO (Ragna) vs Hazen (#2 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-12-12T23:00:28Z",
     "durationSec": 704,
-    "viewCount": 5991,
+    "viewCount": 5988,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4371,7 +4519,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (Baaru) vs DIZZY (kaen neko rin) | High Level Gameplay",
     "publishedAt": "2026-12-12T22:00:14Z",
     "durationSec": 352,
-    "viewCount": 3416,
+    "viewCount": 3415,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4420,7 +4568,7 @@
     "title": "Guilty Gear Strive 5.4 Kazunoko Ragna VS Denjuro Unika High Level Gameplay",
     "publishedAt": "2026-12-12T19:37:19Z",
     "durationSec": 436,
-    "viewCount": 7358,
+    "viewCount": 7370,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4469,7 +4617,7 @@
     "title": "GGST ▰ Seisei (Ragna) vs Tatuma (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-12T19:00:18Z",
     "durationSec": 338,
-    "viewCount": 9537,
+    "viewCount": 9605,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4518,7 +4666,7 @@
     "title": "GGST 🔥 #2 RAMLETHAL (SQ) vs #2 HAPPY CHAOS (Hazen) | High Level Gameplay",
     "publishedAt": "2026-12-12T18:00:20Z",
     "durationSec": 258,
-    "viewCount": 1087,
+    "viewCount": 1088,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4567,7 +4715,7 @@
     "title": "GGST ▰ Gobou (Ragna) vs Kaenbyou Rin (TOP Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-12-12T16:00:05Z",
     "durationSec": 695,
-    "viewCount": 7493,
+    "viewCount": 7819,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4714,7 +4862,7 @@
     "title": "GGST 🔥 #2 HAPPY CHAOS (Hazen) vs #4 LEO (Suicune) | High Level Gameplay",
     "publishedAt": "2026-12-12T14:00:34Z",
     "durationSec": 249,
-    "viewCount": 348,
+    "viewCount": 350,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4763,7 +4911,7 @@
     "title": "GGST ▰ Jonathan Tene (Ragna) vs Doren2k (#1 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-12-12T12:53:52Z",
     "durationSec": 702,
-    "viewCount": 7619,
+    "viewCount": 7711,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4812,7 +4960,7 @@
     "title": "GGST2.0➤Rank TOP NAGORIYUKI / 名残雪 [ SOL MUGI ] vs DAY 2 RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-12T12:30:06Z",
     "durationSec": 345,
-    "viewCount": 5686,
+    "viewCount": 5700,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -4862,7 +5010,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (ragkyo) vs SOL (Revo roi) | High Level Gameplay",
     "publishedAt": "2026-12-12T11:28:13Z",
     "durationSec": 331,
-    "viewCount": 4409,
+    "viewCount": 4420,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5009,7 +5157,7 @@
     "title": "Guilty Gear Strive 5.4 Roysol Ragna VS Earthworm Ragna High Level Gameplay",
     "publishedAt": "2026-12-12T10:55:54Z",
     "durationSec": 497,
-    "viewCount": 562,
+    "viewCount": 563,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5058,7 +5206,7 @@
     "title": "GGST 🔥 #1 NAGORIYUKI (Hotashi) vs DAY 2 RAGNA (Vin) | High Level Gameplay",
     "publishedAt": "2026-12-12T10:18:39Z",
     "durationSec": 346,
-    "viewCount": 28574,
+    "viewCount": 28658,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5156,7 +5304,7 @@
     "title": "GGST 🔥 #2 LEO (Bushin) vs #5 VENOM (yunigoo) | High Level Gameplay",
     "publishedAt": "2026-12-12T10:00:37Z",
     "durationSec": 212,
-    "viewCount": 214,
+    "viewCount": 215,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5254,7 +5402,7 @@
     "title": "【アトラ(I-no イノ)VS カルド・ヴァサーグ(Queen Dizzy クイーン・ディズィー)】#ggst No.488 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-12T10:00:27Z",
     "durationSec": 412,
-    "viewCount": 142,
+    "viewCount": 143,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5352,7 +5500,7 @@
     "title": "GGST2.0➤Rank 4th POTEMKIN / ポチョムキン [ Wrathgazer ] vs DAY 2 RAGNA / ラグナ [ Dodo ] GuiltyGear Strive",
     "publishedAt": "2026-12-12T10:00:16Z",
     "durationSec": 432,
-    "viewCount": 2151,
+    "viewCount": 2150,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5450,7 +5598,7 @@
     "title": "GGST ▰ UMISHO (Ragna) vs HorHez (#5 Ranked Leo). High Level Gameplay",
     "publishedAt": "2026-12-12T09:56:29Z",
     "durationSec": 840,
-    "viewCount": 9423,
+    "viewCount": 9580,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5499,7 +5647,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (Gobou) vs DIZZY (kaen neko rin) | High Level Gameplay",
     "publishedAt": "2026-12-12T09:07:50Z",
     "durationSec": 355,
-    "viewCount": 45597,
+    "viewCount": 45675,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5548,7 +5696,7 @@
     "title": "GGST2.0➤Rank 2nd JOHNNY / ジョニー [ H2O ] vs DAY 2 RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-12T09:00:29Z",
     "durationSec": 525,
-    "viewCount": 11917,
+    "viewCount": 11959,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5597,7 +5745,7 @@
     "title": "GGST 🔥 #2 HAPPY CHAOS (Hazen) vs DAY 2 RAGNA (Tamamo Cross) | High Level Gameplay",
     "publishedAt": "2026-12-12T08:22:22Z",
     "durationSec": 401,
-    "viewCount": 6555,
+    "viewCount": 6560,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5646,7 +5794,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (Kayos) vs BRIDGET (Spaghettichin) | High Level Gameplay",
     "publishedAt": "2026-12-12T07:25:46Z",
     "durationSec": 320,
-    "viewCount": 3962,
+    "viewCount": 3980,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5695,7 +5843,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (seisei) vs SOL (hidaka) | High Level Gameplay",
     "publishedAt": "2026-12-12T07:06:09Z",
     "durationSec": 225,
-    "viewCount": 4584,
+    "viewCount": 4596,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5793,7 +5941,7 @@
     "title": "GGST 🔥 DAY 2 RAGNA (mixyous) vs CHIPP (MrMudkip) | High Level Gameplay",
     "publishedAt": "2026-12-12T06:01:20Z",
     "durationSec": 520,
-    "viewCount": 14308,
+    "viewCount": 14384,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5940,7 +6088,7 @@
     "title": "GGST 🔥 DAY 1 RAGNA (chocoservant) vs ABA (_Ashkoys) | High Level Gameplay",
     "publishedAt": "2026-12-12T05:46:48Z",
     "durationSec": 287,
-    "viewCount": 1435,
+    "viewCount": 1450,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -5989,7 +6137,7 @@
     "title": "GGST 🔥 DAY 1 RAGNA (Scripter322) vs BRIDGET (Spaghettichin) | High Level Gameplay",
     "publishedAt": "2026-12-12T05:46:43Z",
     "durationSec": 267,
-    "viewCount": 556,
+    "viewCount": 555,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6038,7 +6186,7 @@
     "title": "GGST ▰ Seisei (Ragna) vs Tights (#2 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-12-12T05:00:34Z",
     "durationSec": 726,
-    "viewCount": 7127,
+    "viewCount": 7169,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6087,7 +6235,7 @@
     "title": "Guilty Gear Strive 5.4 Punk Ragna VS MajorMose Bridget High Level Gameplay",
     "publishedAt": "2026-12-12T03:46:54Z",
     "durationSec": 476,
-    "viewCount": 2097,
+    "viewCount": 2098,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6185,7 +6333,7 @@
     "title": "GGST | seisei (Ragna) VS Pizza chef (Sol Badguy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-12T03:00:34Z",
     "durationSec": 330,
-    "viewCount": 32181,
+    "viewCount": 32168,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6234,7 +6382,7 @@
     "title": "GGST | FAB (Potemkin) VS H2O (Johnny) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-12T03:00:15Z",
     "durationSec": 613,
-    "viewCount": 1738,
+    "viewCount": 1740,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6430,7 +6578,7 @@
     "title": "Guilty Gear Strive 5.4 Kazunoko Ragna VS Eichan Ragna High Level Gameplay",
     "publishedAt": "2026-12-11T23:27:12Z",
     "durationSec": 512,
-    "viewCount": 2372,
+    "viewCount": 2370,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6479,7 +6627,7 @@
     "title": "GGST ▰ Komekome (Ragna) vs Hidaka (TOP Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-11T23:13:28Z",
     "durationSec": 457,
-    "viewCount": 12534,
+    "viewCount": 12566,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6626,7 +6774,7 @@
     "title": "Guilty Gear Strive 5.4 Seisei Ragna VS Tights Zato High Level Gameplay",
     "publishedAt": "2026-12-11T21:30:26Z",
     "durationSec": 384,
-    "viewCount": 1017,
+    "viewCount": 1015,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6675,7 +6823,7 @@
     "title": "GGST 🔥 DAY 1 RAGNA (Daiji) vs DAY 1 RAGNA (jftvy) | High Level Gameplay",
     "publishedAt": "2026-12-11T21:13:33Z",
     "durationSec": 315,
-    "viewCount": 982,
+    "viewCount": 981,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6724,7 +6872,7 @@
     "title": "GGST ▰ Raf (Ragna) vs Vena (#5 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-12-11T20:29:44Z",
     "durationSec": 251,
-    "viewCount": 5054,
+    "viewCount": 5045,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6773,7 +6921,7 @@
     "title": "GGST ▰ Seisei (Ragna) vs BARELL (#3 Ranked Baiken). High Level Gameplay",
     "publishedAt": "2026-12-11T17:25:58Z",
     "durationSec": 696,
-    "viewCount": 22190,
+    "viewCount": 22593,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6920,7 +7068,7 @@
     "title": "Guilty Gear Strive 5.3 Nidaime Geneijin Happy Chaos VS Akatsuki Testament High Level Gameplay",
     "publishedAt": "2026-12-11T15:00:06Z",
     "durationSec": 419,
-    "viewCount": 211,
+    "viewCount": 210,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -6969,7 +7117,7 @@
     "title": "GGST ▰ Shimane saru (Ragna) vs Sanakan (#5 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-12-11T14:27:21Z",
     "durationSec": 304,
-    "viewCount": 7179,
+    "viewCount": 7178,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7018,7 +7166,7 @@
     "title": "GGST | Gobou (Ragna) VS Asura (Anji Mito) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-11T14:19:32Z",
     "durationSec": 323,
-    "viewCount": 13811,
+    "viewCount": 13813,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7067,7 +7215,7 @@
     "title": "GGST | FAB (Potemkin) VS seisei (Ragna) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-11T14:17:24Z",
     "durationSec": 416,
-    "viewCount": 59795,
+    "viewCount": 59794,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7116,7 +7264,7 @@
     "title": "GGST2.0➤Rank 6th Millia / ミリア [ ONEMORE/ワンモア ] vs DAY 1 RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-11T14:00:07Z",
     "durationSec": 390,
-    "viewCount": 5023,
+    "viewCount": 5027,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7165,7 +7313,7 @@
     "title": "GGST2.0➤Rank TOP Ramlethal / ラムレザル [ saryu ] vs DAY 1 RAGNA / ラグナ [ seisei ] GuiltyGear Strive",
     "publishedAt": "2026-12-11T13:33:27Z",
     "durationSec": 433,
-    "viewCount": 10882,
+    "viewCount": 10886,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7214,7 +7362,7 @@
     "title": "GGST 🔥 DAY 1 RAGNA (Gobou) vs GOLDLEWIS (behimosutaifuunnekusasu) | High Level Gameplay",
     "publishedAt": "2026-12-11T13:01:40Z",
     "durationSec": 235,
-    "viewCount": 55263,
+    "viewCount": 55269,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7263,7 +7411,7 @@
     "title": "GGST ▰ Seisei (Ragna) vs Kazusa (#2 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-12-11T12:27:10Z",
     "durationSec": 461,
-    "viewCount": 20987,
+    "viewCount": 21099,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7312,7 +7460,7 @@
     "title": "GGST 🔥 DAY 1 RAGNA (shimane saru) vs #8 HAPPY CHAOS (mogu3mei) | High Level Gameplay",
     "publishedAt": "2026-12-11T12:01:49Z",
     "durationSec": 315,
-    "viewCount": 9353,
+    "viewCount": 9380,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7361,7 +7509,7 @@
     "title": "GGST 🔥 #1 ROBO-KY (Jack) vs #4 ASUKA (Madchu) | High Level Gameplay",
     "publishedAt": "2026-12-11T11:30:27Z",
     "durationSec": 337,
-    "viewCount": 2548,
+    "viewCount": 2554,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7459,7 +7607,7 @@
     "title": "GGST ▰ Gobou (Ragna) vs Ry00 (Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-12-11T11:16:20Z",
     "durationSec": 249,
-    "viewCount": 43084,
+    "viewCount": 43671,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7753,7 +7901,7 @@
     "title": "GGST ▰ Debu (#3 Ranked Robo-Ky) vs Komekome (#3 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-12-11T06:00:03Z",
     "durationSec": 403,
-    "viewCount": 2197,
+    "viewCount": 2217,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7802,7 +7950,7 @@
     "title": "GGST 🔥 #1 UNIKA (Ame) vs #1 ROBO-KY (Jack) | High Level Gameplay",
     "publishedAt": "2026-12-11T04:22:14Z",
     "durationSec": 332,
-    "viewCount": 400,
+    "viewCount": 399,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7851,7 +7999,7 @@
     "title": "GGST | nif (Sin) VS H2O (Johnny) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-11T03:00:39Z",
     "durationSec": 481,
-    "viewCount": 602,
+    "viewCount": 606,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7900,7 +8048,7 @@
     "title": "GGST | Roi (Sol Badguy) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-11T03:00:29Z",
     "durationSec": 451,
-    "viewCount": 1496,
+    "viewCount": 1504,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -7949,7 +8097,7 @@
     "title": "GGST | Gobou (Venom) VS DiraeSDD (Axl Low) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-11T03:00:22Z",
     "durationSec": 441,
-    "viewCount": 746,
+    "viewCount": 751,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -8047,7 +8195,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Lasagna Slayer (#1 Ranked Venom). High Level Gameplay",
     "publishedAt": "2026-12-11T01:00:11Z",
     "durationSec": 670,
-    "viewCount": 2416,
+    "viewCount": 2419,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -8097,7 +8245,7 @@
     "title": "GGST 🔥 #1 VENOM (Papaya) vs #5 SIN (sagami mita) | High Level Gameplay",
     "publishedAt": "2026-12-11T00:22:34Z",
     "durationSec": 240,
-    "viewCount": 482,
+    "viewCount": 483,
     "season": 5,
     "patch": "2.04",
     "sides": [
@@ -8244,7 +8392,7 @@
     "title": "GGST ▰ Lunpa (#3 Ranked Chaos) vs Tatuma (TOP Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-10T18:27:58Z",
     "durationSec": 699,
-    "viewCount": 2699,
+    "viewCount": 2698,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8293,7 +8441,7 @@
     "title": "GGST 🔥 #1 ABA (ichi tada kuro neko) vs #5 DIZZY (Daiji) | High Level Gameplay",
     "publishedAt": "2026-12-10T16:22:36Z",
     "durationSec": 263,
-    "viewCount": 421,
+    "viewCount": 420,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8342,7 +8490,7 @@
     "title": "Guilty Gear Strive 5.3 Gobou Venom VS Roysol Sol High Level Gameplay",
     "publishedAt": "2026-12-10T15:19:09Z",
     "durationSec": 434,
-    "viewCount": 296,
+    "viewCount": 294,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8391,7 +8539,7 @@
     "title": "GGST ▰ Ain (#2 Ranked Ky) vs CRAW (#4 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-12-10T13:08:12Z",
     "durationSec": 814,
-    "viewCount": 3517,
+    "viewCount": 3533,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8489,7 +8637,7 @@
     "title": "GGST 🔥 #3 JOHNNY (High Tier Harry) vs #3 SLAYER (KappaChungus11) | High Level Gameplay",
     "publishedAt": "2026-12-10T12:22:27Z",
     "durationSec": 383,
-    "viewCount": 501,
+    "viewCount": 500,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8685,7 +8833,7 @@
     "title": "【くろー(Slayer スレイヤー)VS まかろん(Testament テスタメント)】#ggst No.487 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-10T10:00:05Z",
     "durationSec": 488,
-    "viewCount": 1069,
+    "viewCount": 1070,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8734,7 +8882,7 @@
     "title": "【コメコメ(Asuka 飛鳥)VS くろー(Slayer スレイヤー)】#ggst No.487 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-10T10:00:02Z",
     "durationSec": 840,
-    "viewCount": 691,
+    "viewCount": 693,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8783,7 +8931,7 @@
     "title": "GGST 🔥 #1 AXL (Pochi The Dog) vs #2 ASUKA (chocoservant) | High Level Gameplay",
     "publishedAt": "2026-12-10T08:22:02Z",
     "durationSec": 310,
-    "viewCount": 672,
+    "viewCount": 673,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8832,7 +8980,7 @@
     "title": "GGST ▰ Debu (#2 Ranked Zato) vs Isamu (#2 Ranked Venom). High Level Gameplay",
     "publishedAt": "2026-12-10T07:00:29Z",
     "durationSec": 594,
-    "viewCount": 2277,
+    "viewCount": 2280,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8930,7 +9078,7 @@
     "title": "GGST | Daru_I-No (I-No) VS seisei (Lucy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-10T03:00:28Z",
     "durationSec": 350,
-    "viewCount": 656,
+    "viewCount": 658,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -8980,7 +9128,7 @@
     "title": "GGST | Yuu (May) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-10T03:00:07Z",
     "durationSec": 458,
-    "viewCount": 1410,
+    "viewCount": 1412,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9029,7 +9177,7 @@
     "title": "GGST | amato (Faust) VS Gobou (Zato) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-10T03:00:07Z",
     "durationSec": 584,
-    "viewCount": 1019,
+    "viewCount": 1020,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9078,7 +9226,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs Toppo (#2 Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-12-10T01:00:08Z",
     "durationSec": 391,
-    "viewCount": 4540,
+    "viewCount": 4568,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9225,7 +9373,7 @@
     "title": "GGST 🔥 #1 GIOVANNA (TY) vs #2 KY (maron) | High Level Gameplay",
     "publishedAt": "2026-12-09T20:22:01Z",
     "durationSec": 230,
-    "viewCount": 392,
+    "viewCount": 393,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9274,7 +9422,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Hazen (#1 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-12-09T19:00:05Z",
     "durationSec": 494,
-    "viewCount": 4077,
+    "viewCount": 4086,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9372,7 +9520,7 @@
     "title": "Guilty Gear Strive 5.3 Matip Baiken VS ESK Anji High Level Gameplay",
     "publishedAt": "2026-12-09T15:00:01Z",
     "durationSec": 344,
-    "viewCount": 162,
+    "viewCount": 160,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9717,7 +9865,7 @@
     "title": "GGST 🔥 #1 BEDMAN (miken banchou) vs #4 ASUKA (SnowFight Bard) | High Level Gameplay",
     "publishedAt": "2026-12-09T08:22:09Z",
     "durationSec": 408,
-    "viewCount": 435,
+    "viewCount": 434,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9766,7 +9914,7 @@
     "title": "GGST ▰ MikenBancho (#1 Ranked Bedman) vs Takashi (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-09T07:00:35Z",
     "durationSec": 595,
-    "viewCount": 3352,
+    "viewCount": 3355,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -9815,7 +9963,7 @@
     "title": "GGST 🔥 #1 SIN (nif) vs #3 AXL (tapohase) | High Level Gameplay",
     "publishedAt": "2026-12-09T04:22:06Z",
     "durationSec": 330,
-    "viewCount": 672,
+    "viewCount": 670,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10011,7 +10159,7 @@
     "title": "GGST ▰ Gobou (#5 Ranked Venom) vs Daiji (#5 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-12-09T01:00:28Z",
     "durationSec": 363,
-    "viewCount": 3230,
+    "viewCount": 3236,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10060,7 +10208,7 @@
     "title": "GGST ✪ SQ (#1 Ranked Ramlethal) VS FUBUKI (#1 Ranked Testament) | GGST High Level Match Replay",
     "publishedAt": "2026-12-09T00:32:36Z",
     "durationSec": 418,
-    "viewCount": 93,
+    "viewCount": 95,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10207,7 +10355,7 @@
     "title": "GGST ▰ Tonsqi (#1 Ranked Ky) vs Mixyous (#3 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-12-08T18:15:53Z",
     "durationSec": 441,
-    "viewCount": 4433,
+    "viewCount": 4459,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10501,7 +10649,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs SnowFight Bard (#3 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-12-08T07:00:01Z",
     "durationSec": 722,
-    "viewCount": 3769,
+    "viewCount": 3747,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10697,7 +10845,7 @@
     "title": "GGST | fat (Zato) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-08T03:00:34Z",
     "durationSec": 405,
-    "viewCount": 1588,
+    "viewCount": 1590,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10795,7 +10943,7 @@
     "title": "GGST 🔥 #1 NAGORIYUKI (OneTruSnorlax) vs #2 BAIKEN (Bumwil...) | High Level Gameplay",
     "publishedAt": "2026-12-08T00:22:18Z",
     "durationSec": 346,
-    "viewCount": 698,
+    "viewCount": 697,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10844,7 +10992,7 @@
     "title": "GGST ▰ FAB (#3 Ranked Potemkin) vs CRAW (#5 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-12-08T00:20:34Z",
     "durationSec": 580,
-    "viewCount": 3205,
+    "viewCount": 3212,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -10991,7 +11139,7 @@
     "title": "GGST ▰ Reverie (#1 Ranked Bridget) vs Jack (#1 Ranked Robo-Ky). High Level Gameplay",
     "publishedAt": "2026-12-07T19:00:21Z",
     "durationSec": 844,
-    "viewCount": 4184,
+    "viewCount": 4187,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11138,7 +11286,7 @@
     "title": "GGST2.0➤Rank 1st Ramlethal / ラムレザル [ RedDitto ] vs Rank 1st BAIKEN / 梅喧 [ Bigwil ] GuiltyGear Strive",
     "publishedAt": "2026-12-07T14:00:23Z",
     "durationSec": 394,
-    "viewCount": 2806,
+    "viewCount": 2815,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11187,7 +11335,7 @@
     "title": "GGST ▰ Fubuki (#1 Ranked Testament) vs UMISHO (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-07T13:09:19Z",
     "durationSec": 1005,
-    "viewCount": 3631,
+    "viewCount": 3650,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11432,7 +11580,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Chaos) vs Black Cat (#1 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-12-07T07:00:13Z",
     "durationSec": 848,
-    "viewCount": 5063,
+    "viewCount": 5058,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11531,7 +11679,7 @@
     "title": "GGST | tatuma (Sol Badguy) VS Gobou (Venom) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-07T04:38:44Z",
     "durationSec": 544,
-    "viewCount": 3509,
+    "viewCount": 3510,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11678,7 +11826,7 @@
     "title": "GGST ▰ Bushin (#1 Ranked Slayer) vs Dabohaze (#3 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-12-07T01:00:36Z",
     "durationSec": 597,
-    "viewCount": 3626,
+    "viewCount": 3632,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -11874,7 +12022,7 @@
     "title": "GGST ▰ Kawasakana funa (#1 Ranked Baiken) vs Syo (#2 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-12-06T19:00:31Z",
     "durationSec": 313,
-    "viewCount": 5705,
+    "viewCount": 5721,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12021,7 +12169,7 @@
     "title": "GGST ▰ Gobou (#1 Ranked Venom) vs Tatuma (#4 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-12-06T13:00:29Z",
     "durationSec": 683,
-    "viewCount": 6825,
+    "viewCount": 6835,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12217,7 +12365,7 @@
     "title": "【H2O(Johnny ジョニー)VS あぜすけ(May メイ)】#ggst No.485 日曜から夜更し 🔥Season5🔥",
     "publishedAt": "2026-12-06T10:00:26Z",
     "durationSec": 631,
-    "viewCount": 144,
+    "viewCount": 142,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12413,7 +12561,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Komekome (#2 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-12-06T07:00:35Z",
     "durationSec": 366,
-    "viewCount": 3221,
+    "viewCount": 3238,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12462,7 +12610,7 @@
     "title": "GGST 🔥 #1 CHIPP (INK | smol) vs #2 KY (Calstone Light O) | High Level Gameplay",
     "publishedAt": "2026-12-06T04:22:23Z",
     "durationSec": 377,
-    "viewCount": 393,
+    "viewCount": 392,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12511,7 +12659,7 @@
     "title": "GGST | miken (Bedman) VS seisei (Happy Chaos) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-06T03:00:22Z",
     "durationSec": 519,
-    "viewCount": 752,
+    "viewCount": 754,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12560,7 +12708,7 @@
     "title": "GGST | kouhide (Giovanna) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-06T03:00:13Z",
     "durationSec": 392,
-    "viewCount": 1945,
+    "viewCount": 1946,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12609,7 +12757,7 @@
     "title": "GGST | Gobou (Venom) VS Roi (Sol Badguy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-06T03:00:00Z",
     "durationSec": 437,
-    "viewCount": 6954,
+    "viewCount": 6956,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12658,7 +12806,7 @@
     "title": "GGST ▰ Kazam (#1 Ranked Johnny) vs Domi (#5 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-12-06T01:00:04Z",
     "durationSec": 779,
-    "viewCount": 5253,
+    "viewCount": 5255,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12805,7 +12953,7 @@
     "title": "GGST 🔥 #1 MAY (RedIAmNot) vs #3 BRIDGET (macy) | High Level Gameplay",
     "publishedAt": "2026-12-05T20:22:24Z",
     "durationSec": 256,
-    "viewCount": 635,
+    "viewCount": 636,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -12854,7 +13002,7 @@
     "title": "GGST ▰ Gobou (#1 Ranked Venom) vs Bushin (#2 Ranked Leo). High Level Gameplay",
     "publishedAt": "2026-12-05T19:00:23Z",
     "durationSec": 716,
-    "viewCount": 6085,
+    "viewCount": 6086,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13001,7 +13149,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Tonsqi (#1 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-12-05T13:00:25Z",
     "durationSec": 587,
-    "viewCount": 7992,
+    "viewCount": 7993,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13295,7 +13443,7 @@
     "title": "GGST 🔥 #1 VENOM (Papaya) vs #3 LUCY (omn) | High Level Gameplay",
     "publishedAt": "2026-12-05T08:22:16Z",
     "durationSec": 311,
-    "viewCount": 426,
+    "viewCount": 428,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13344,7 +13492,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Nom (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-12-05T07:00:09Z",
     "durationSec": 481,
-    "viewCount": 5791,
+    "viewCount": 5811,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13638,7 +13786,7 @@
     "title": "GGST 🔥 #1 NAGORIYUKI (OneTruSnorlax) vs #3 LEO (Suicune) | High Level Gameplay",
     "publishedAt": "2026-12-04T20:22:16Z",
     "durationSec": 309,
-    "viewCount": 441,
+    "viewCount": 440,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13687,7 +13835,7 @@
     "title": "GGST ▰ Bigwil (#1 Ranked Baiken) vs OneTruSnorlax (#1 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-12-04T19:00:24Z",
     "durationSec": 596,
-    "viewCount": 4475,
+    "viewCount": 4477,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -13785,7 +13933,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Sol) vs Ame (#1 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-12-04T13:00:10Z",
     "durationSec": 758,
-    "viewCount": 4472,
+    "viewCount": 4473,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14030,7 +14178,7 @@
     "title": "GGST2.0➤Rank 1st ROBO-KY / ロボカイ [ Jack ] vs Rank 3rd NAGORIYUKI / 名残雪 [ Alucard ] Guilty Gear",
     "publishedAt": "2026-12-03T13:00:24Z",
     "durationSec": 626,
-    "viewCount": 1903,
+    "viewCount": 1904,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14128,7 +14276,7 @@
     "title": "GGST2.0➤Rank 5th AXL / アクセル [ Katagatame ] vs Rank 3rd SOL / ソル [ UMISHO ] Guilty Gear",
     "publishedAt": "2026-12-03T09:00:16Z",
     "durationSec": 356,
-    "viewCount": 966,
+    "viewCount": 970,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14177,7 +14325,7 @@
     "title": "GGST ▰ Gobou (#2 Ranked Goldlewis) vs Leo (#3 Ranked Faust). High Level Gameplay",
     "publishedAt": "2026-12-03T07:00:04Z",
     "durationSec": 481,
-    "viewCount": 4978,
+    "viewCount": 4983,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14472,7 +14620,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs Daru (#2 Ranked I-No). High Level Gameplay",
     "publishedAt": "2026-12-03T01:00:10Z",
     "durationSec": 343,
-    "viewCount": 7204,
+    "viewCount": 7254,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14571,7 +14719,7 @@
     "title": "GGST ▰ Totsubunger (#1 Ranked Ramlethal) vs Lasagna Slayer (#3 Ranked Venom). High Level Gameplay",
     "publishedAt": "2026-12-02T19:00:30Z",
     "durationSec": 886,
-    "viewCount": 4996,
+    "viewCount": 4999,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14719,7 +14867,7 @@
     "title": "GGST2.0➤Rank 7th Goldlewis / ゴールドルイス [ Server Admin ] vs Rank 3rd SOL / ソル [ UMISHO ] Guilty Gear",
     "publishedAt": "2026-12-02T13:00:01Z",
     "durationSec": 685,
-    "viewCount": 1206,
+    "viewCount": 1209,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14768,7 +14916,7 @@
     "title": "GGST2.0➤ Rank 1st HappyChaos / ケイオス [ seisei ] vs Rank 2nd JOHNNY / ジョニー [ Ore is LegenD. ]",
     "publishedAt": "2026-12-02T11:00:32Z",
     "durationSec": 893,
-    "viewCount": 3238,
+    "viewCount": 3244,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14817,7 +14965,7 @@
     "title": "GGST2.0➤ Rank 2nd NAGORIYUKI / 名残雪 [ BUTIGIREBEYBLADE ] vs Rank 5th FAUST / ファウスト [ Blueberry ]",
     "publishedAt": "2026-12-02T09:00:05Z",
     "durationSec": 396,
-    "viewCount": 678,
+    "viewCount": 679,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14866,7 +15014,7 @@
     "title": "GGST ▰ Nif (#1 Ranked Sin) vs Kouhide (#2 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-12-02T07:00:02Z",
     "durationSec": 339,
-    "viewCount": 3768,
+    "viewCount": 3778,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -14915,7 +15063,7 @@
     "title": "GGST | craw (Slayer) VS seisei (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-02T03:00:34Z",
     "durationSec": 325,
-    "viewCount": 1484,
+    "viewCount": 1486,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15062,7 +15210,7 @@
     "title": "GGST ▰ Gobou (#2 Ranked Goldlewis) vs Omn (#4 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-12-02T01:00:38Z",
     "durationSec": 830,
-    "viewCount": 3318,
+    "viewCount": 3324,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15356,7 +15504,7 @@
     "title": "GGST ▰ Tatuma (#2 Ranked Sol) vs CRAW (#4 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-12-01T13:00:17Z",
     "durationSec": 500,
-    "viewCount": 6787,
+    "viewCount": 6790,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15454,7 +15602,7 @@
     "title": "GGST2.0➤ Rank 1st HappyChaos / ケイオス [ seisei ] vs Rank 4th MAY / メイ [ GodHand Tomizawa/ゴッドハンド富沢 ]",
     "publishedAt": "2026-12-01T11:00:13Z",
     "durationSec": 462,
-    "viewCount": 1454,
+    "viewCount": 1455,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15699,7 +15847,7 @@
     "title": "GGST2.0➤Rank 1st Ramlethal / ラムレザル [ RedDitto ] vs Rank 4th JAM / ジャム [ Doren2k ] Guilty Gear Strive",
     "publishedAt": "2026-12-01T09:00:30Z",
     "durationSec": 443,
-    "viewCount": 1263,
+    "viewCount": 1264,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15748,7 +15896,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs CloverDragon (#3 Ranked Millia). High Level Gameplay",
     "publishedAt": "2026-12-01T07:00:06Z",
     "durationSec": 634,
-    "viewCount": 9717,
+    "viewCount": 9726,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15797,7 +15945,7 @@
     "title": "GGST 🔥 #5 LUCY (PataChu) vs #5 NAGORIYUKI (Crillou) | High Level Gameplay",
     "publishedAt": "2026-12-01T05:27:02Z",
     "durationSec": 277,
-    "viewCount": 571,
+    "viewCount": 573,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15846,7 +15994,7 @@
     "title": "GGST | FAB (Potemkin) VS SnowFightBard (Jack O) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-01T03:00:37Z",
     "durationSec": 352,
-    "viewCount": 1242,
+    "viewCount": 1240,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15895,7 +16043,7 @@
     "title": "GGST | Gobou (Goldlewis) VS Leo (Faust) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-01T03:00:18Z",
     "durationSec": 475,
-    "viewCount": 2159,
+    "viewCount": 2158,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -15945,7 +16093,7 @@
     "title": "GGST | SQ (Ramlethal) VS Manafesto (Asuka) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-12-01T03:00:00Z",
     "durationSec": 403,
-    "viewCount": 426,
+    "viewCount": 425,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -16386,7 +16534,7 @@
     "title": "GGST ▰ iDom (#1 Ranked Testament) vs Totsubunger (#3 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-11-30T13:00:36Z",
     "durationSec": 397,
-    "viewCount": 4507,
+    "viewCount": 4511,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -16877,7 +17025,7 @@
     "title": "GGST ▰ UMISHO (#3 Ranked Sol) vs Kshuewhatdamoo (#3 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-11-30T00:52:28Z",
     "durationSec": 870,
-    "viewCount": 4687,
+    "viewCount": 4690,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -16975,7 +17123,7 @@
     "title": "GGST ▰ CRAW (#2 Ranked Slayer) vs Daiji (#5 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-11-29T19:00:18Z",
     "durationSec": 440,
-    "viewCount": 4946,
+    "viewCount": 4956,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -17220,7 +17368,7 @@
     "title": "GGST2.0➤Rank 1st TESTAMENT / テスタメント [ iDom ] vs Rank 4th VENOM / ヴェノム [ cs cache instant ]",
     "publishedAt": "2026-11-29T13:15:12Z",
     "durationSec": 472,
-    "viewCount": 1496,
+    "viewCount": 1501,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -17269,7 +17417,7 @@
     "title": "GGST ▰ Andross (#1 Ranked Potemkin) vs Crillou (#4 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-11-29T13:00:24Z",
     "durationSec": 663,
-    "viewCount": 5598,
+    "viewCount": 5600,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -17318,7 +17466,7 @@
     "title": "GGST2.0➤Rank 2nd SLAYER / スレイヤー [ 9for ] vs Rank 3nd ASUKA / 飛鳥 [ MAOOOOOOOOOO ]",
     "publishedAt": "2026-11-29T12:22:59Z",
     "durationSec": 501,
-    "viewCount": 2027,
+    "viewCount": 2034,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -17515,7 +17663,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Aegis (TOP Ranked Bedman). High Level Gameplay",
     "publishedAt": "2026-11-29T07:00:20Z",
     "durationSec": 652,
-    "viewCount": 8561,
+    "viewCount": 8565,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -17957,7 +18105,7 @@
     "title": "GGST ▰ Flyinbacon (#2 Ranked Chipp) vs Reverie (#4 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-11-29T01:00:18Z",
     "durationSec": 791,
-    "viewCount": 4096,
+    "viewCount": 4094,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -18153,7 +18301,7 @@
     "title": "GGST ▰ Tyurara (#2 Ranked Ky) vs Kazusa (#3 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-28T19:00:25Z",
     "durationSec": 878,
-    "viewCount": 6550,
+    "viewCount": 6567,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -18349,7 +18497,7 @@
     "title": "GGST ▰ Tatuma (#2 Ranked Sol) vs Maoking (#3 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-11-28T12:12:29Z",
     "durationSec": 724,
-    "viewCount": 4062,
+    "viewCount": 4069,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -18545,7 +18693,7 @@
     "title": "GGST | FAB (Potemkin) VS omn (Lucy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-28T04:30:37Z",
     "durationSec": 429,
-    "viewCount": 3131,
+    "viewCount": 3132,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19085,7 +19233,7 @@
     "title": "GGST2.0➤Rank 1st ANJI / 闇慈 [ I‘m a Chuckster! ] vs Rank 2nd SOL / ソル [ UMISHO ] Guilty Gear Strive",
     "publishedAt": "2026-11-27T12:00:17Z",
     "durationSec": 874,
-    "viewCount": 1121,
+    "viewCount": 1122,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19134,7 +19282,7 @@
     "title": "GGST2.0➤Rank 1st AXL / アクセル [ TAPOHAZE/タポハゼ ] vs Rank 2nd ASUKA / 飛鳥 [ chocoservant ]",
     "publishedAt": "2026-11-27T10:30:18Z",
     "durationSec": 854,
-    "viewCount": 1297,
+    "viewCount": 1298,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19430,7 +19578,7 @@
     "title": "GGST2.0➤Rank 1st SOL / ソル [ tatuma ] vs Rank 1st SIN / シン [ GOTUGOTUMET/ゴツゴツメット ] Guilty Gear Strive",
     "publishedAt": "2026-11-27T09:00:19Z",
     "durationSec": 435,
-    "viewCount": 1849,
+    "viewCount": 1844,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19626,7 +19774,7 @@
     "title": "GGST | Kazam (Johnny) VS Peluna (Dizzy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-27T03:00:39Z",
     "durationSec": 457,
-    "viewCount": 967,
+    "viewCount": 968,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19724,7 +19872,7 @@
     "title": "GGST | miken (Robo Ky) VS As_unsung (Bedman) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-27T03:00:06Z",
     "durationSec": 416,
-    "viewCount": 675,
+    "viewCount": 676,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -19871,7 +20019,7 @@
     "title": "GGST ▰ UMISHO (#3 Ranked Sol) vs Totsubunger (#4 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-11-26T22:00:24Z",
     "durationSec": 736,
-    "viewCount": 4306,
+    "viewCount": 4307,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -20018,7 +20166,7 @@
     "title": "GGST 🔥 #1 ABA (ichi tada kuro neko) vs #2 I-NO (Daru_I-No) | High Level Gameplay",
     "publishedAt": "2026-11-26T17:33:30Z",
     "durationSec": 403,
-    "viewCount": 411,
+    "viewCount": 410,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -20166,7 +20314,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Chaos) vs CRAW (#2 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-11-26T14:09:11Z",
     "durationSec": 641,
-    "viewCount": 5895,
+    "viewCount": 5896,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -20362,7 +20510,7 @@
     "title": "GGST2.0➤Rank 2nd UNIKA / ユニカ [ CureMajesty/キュアマジェスティ ] vs Rank 3rd LUCY / ルーシー [ omn ] Guilty Gear",
     "publishedAt": "2026-11-26T11:00:01Z",
     "durationSec": 428,
-    "viewCount": 1607,
+    "viewCount": 1611,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -20607,7 +20755,7 @@
     "title": "GGST2.0➤Rank 1st BAIKEN / 梅喧 [ Bigwil ] vs Rank 1st Bridget / ブリジット [ Reverie ] Guilty Gear Strive",
     "publishedAt": "2026-11-26T09:00:02Z",
     "durationSec": 827,
-    "viewCount": 2428,
+    "viewCount": 2433,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -20901,7 +21049,7 @@
     "title": "GGST | tatuma (Sol Badguy) VS Densen (Chipp) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-26T03:00:05Z",
     "durationSec": 420,
-    "viewCount": 1532,
+    "viewCount": 1531,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21147,7 +21295,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Kazam (#3 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-25T19:00:36Z",
     "durationSec": 449,
-    "viewCount": 3913,
+    "viewCount": 3916,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21196,7 +21344,7 @@
     "title": "GGST 🔥 #1 NAGORIYUKI (Crillou) vs #4 BAIKEN (Agnes Tachyon) | High Level Gameplay",
     "publishedAt": "2026-11-25T17:33:43Z",
     "durationSec": 374,
-    "viewCount": 694,
+    "viewCount": 688,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21343,7 +21491,7 @@
     "title": "GGST ▰ SnowFight Bard (#1 Ranked Jack-O) vs Tatuma (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-25T13:15:59Z",
     "durationSec": 670,
-    "viewCount": 8795,
+    "viewCount": 8796,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21491,7 +21639,7 @@
     "title": "GGST2.0➤Rank 4th Ramlethal / ラムレザル [ totsuburger ] vs Rank 1st KY / カイ [ Tonsqi ]Guilty Gear",
     "publishedAt": "2026-11-25T10:30:32Z",
     "durationSec": 411,
-    "viewCount": 1332,
+    "viewCount": 1334,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21589,7 +21737,7 @@
     "title": "GGST2.0➤Rank 4th JAM / ジャム [ Doren2k ] vs Rank 5th I-No / イノ [ Fishy ] Guilty Gear Strive",
     "publishedAt": "2026-11-25T09:00:02Z",
     "durationSec": 586,
-    "viewCount": 1128,
+    "viewCount": 1130,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -21933,7 +22081,7 @@
     "title": "GGST ▰ Seongmin (#1 Ranked Zato) vs Tyurara (#3 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-11-24T23:00:22Z",
     "durationSec": 740,
-    "viewCount": 7287,
+    "viewCount": 7288,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22130,7 +22278,7 @@
     "title": "GGST ▰ UMISHO (#3 Ranked Sol) vs Lasagna Slayer (#5 Ranked Venom). High Level Gameplay",
     "publishedAt": "2026-11-24T14:24:08Z",
     "durationSec": 650,
-    "viewCount": 3941,
+    "viewCount": 3942,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22180,7 +22328,7 @@
     "title": "GGST2.0➤Rank 7th POTEMKIN/ ポチョムキン [ Wrathgazer ] vs Rank 2nd DIZZY / ディズィー [ Rikkumi ]Guilty Gear",
     "publishedAt": "2026-11-24T13:00:21Z",
     "durationSec": 525,
-    "viewCount": 955,
+    "viewCount": 959,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22229,7 +22377,7 @@
     "title": "GGST2.0➤Rank 3rd SIN / シン [ Hoshanon ] vs Rank 4th Millia / ミリア [ Ichiogo Kurosaki ] Guilty Gear",
     "publishedAt": "2026-11-24T11:30:10Z",
     "durationSec": 705,
-    "viewCount": 1200,
+    "viewCount": 1206,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22278,7 +22426,7 @@
     "title": "GGST2.0➤Rank 4th JOHNNY / ジョニー [ Okay_1 ] vs Rank 1st ROBO-KY / ロボカイ [ Jack ] Guilty Gear Strive",
     "publishedAt": "2026-11-24T09:42:09Z",
     "durationSec": 876,
-    "viewCount": 1946,
+    "viewCount": 1948,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22327,7 +22475,7 @@
     "title": "GGST ▰ Haruka (#3 Ranked Elphelt) vs LOX (TOP Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-11-24T07:00:39Z",
     "durationSec": 484,
-    "viewCount": 11266,
+    "viewCount": 11288,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22523,7 +22671,7 @@
     "title": "GGST ▰ Ain (#1 Ranked Ky) vs Lunpa (#3 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-11-24T01:00:17Z",
     "durationSec": 371,
-    "viewCount": 4665,
+    "viewCount": 4666,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -22622,7 +22770,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs Kazusa (#3 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-23T19:00:12Z",
     "durationSec": 373,
-    "viewCount": 7363,
+    "viewCount": 7386,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -23014,7 +23162,7 @@
     "title": "GGST ▰ Dany (TOP Ranked Ky) vs Akeno (TOP Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-11-23T07:00:14Z",
     "durationSec": 581,
-    "viewCount": 4223,
+    "viewCount": 4237,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -23161,7 +23309,7 @@
     "title": "GGST2.0➤Rank 1st UNIKA / ユニカ [ Doramon ] vs Rank 4th Goldlewis / ゴールドルイス [ GOBOU/御傍 ] Guilty Gear",
     "publishedAt": "2026-11-23T03:00:17Z",
     "durationSec": 366,
-    "viewCount": 2340,
+    "viewCount": 2342,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -23357,7 +23505,7 @@
     "title": "GGST ▰ Totsubunger (#1 Ranked May) vs UMISHO (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-23T00:40:29Z",
     "durationSec": 864,
-    "viewCount": 5350,
+    "viewCount": 5354,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -23504,7 +23652,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs TestYourLuck (TOP Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-11-22T18:20:02Z",
     "durationSec": 562,
-    "viewCount": 9785,
+    "viewCount": 9818,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -23602,7 +23750,7 @@
     "title": "GGST ▰ Kawasakana funa (#1 Ranked Baiken) vs Tatuma (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-22T12:01:29Z",
     "durationSec": 531,
-    "viewCount": 7485,
+    "viewCount": 7482,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24386,7 +24534,7 @@
     "title": "GGST ▰ Reverie (#1 Ranked Bridget) vs F. Elphelt (#4 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-11-21T07:00:13Z",
     "durationSec": 454,
-    "viewCount": 10523,
+    "viewCount": 10539,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24534,7 +24682,7 @@
     "title": "GGST | H2O (Johnny) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-21T03:00:07Z",
     "durationSec": 591,
-    "viewCount": 2537,
+    "viewCount": 2536,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24583,7 +24731,7 @@
     "title": "GGST | A black cat (ABA) VS seisei (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-21T03:00:07Z",
     "durationSec": 476,
-    "viewCount": 1221,
+    "viewCount": 1222,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24681,7 +24829,7 @@
     "title": "GGST ▰ Tyurara (#2 Ranked Ky) vs Black cat (#5 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-11-21T00:08:26Z",
     "durationSec": 731,
-    "viewCount": 5981,
+    "viewCount": 5984,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24779,7 +24927,7 @@
     "title": "GGST ▰ Mixyous (#4 Ranked Slayer) vs SQ (TOP Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-11-20T19:00:33Z",
     "durationSec": 607,
-    "viewCount": 6705,
+    "viewCount": 6707,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -24975,7 +25123,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Doram (#1 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-11-20T13:00:30Z",
     "durationSec": 505,
-    "viewCount": 6262,
+    "viewCount": 6265,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25318,7 +25466,7 @@
     "title": "GGST 🔥 #3 BEDMAN (maiken ･vantsuo) vs #4 JACK-O (haruki) | High Level Gameplay",
     "publishedAt": "2026-11-20T04:36:29Z",
     "durationSec": 520,
-    "viewCount": 1031,
+    "viewCount": 1032,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25514,7 +25662,7 @@
     "title": "GGST | seisei (Jam) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-20T03:00:09Z",
     "durationSec": 455,
-    "viewCount": 3542,
+    "viewCount": 3543,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25563,7 +25711,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs FAB (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-11-20T01:00:13Z",
     "durationSec": 764,
-    "viewCount": 4852,
+    "viewCount": 4857,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25759,7 +25907,7 @@
     "title": "GGST ▰ DeafHeaven (#2 Ranked Axl) vs UMISHO (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-19T19:00:11Z",
     "durationSec": 886,
-    "viewCount": 4761,
+    "viewCount": 4762,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25906,7 +26054,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Wattamu (#5 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-19T13:00:03Z",
     "durationSec": 984,
-    "viewCount": 8140,
+    "viewCount": 8160,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -25955,7 +26103,7 @@
     "title": "GGST 🔥 #1 GOLDLEWIS (Gobou) vs #2 VENOM (Papaya) | High Level Gameplay",
     "publishedAt": "2026-11-19T12:36:02Z",
     "durationSec": 380,
-    "viewCount": 1024,
+    "viewCount": 1025,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -26053,7 +26201,7 @@
     "title": "GGST 🔥 #2 BEDMAN (miken banchou) vs #5 DIZZY (Daiji) | High Level Gameplay",
     "publishedAt": "2026-11-19T08:36:07Z",
     "durationSec": 334,
-    "viewCount": 791,
+    "viewCount": 790,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -26200,7 +26348,7 @@
     "title": "GGST | Gobou (Goldlewis) VS Leo (Faust) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-19T03:00:36Z",
     "durationSec": 474,
-    "viewCount": 1967,
+    "viewCount": 1968,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -26397,7 +26545,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Hidden (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-11-19T01:00:06Z",
     "durationSec": 446,
-    "viewCount": 7030,
+    "viewCount": 7031,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -26838,7 +26986,7 @@
     "title": "GGST ▰ Gobou (#1 Ranked Goldlewis) vs TY (#1 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-11-18T07:16:48Z",
     "durationSec": 481,
-    "viewCount": 7903,
+    "viewCount": 7904,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -27622,7 +27770,7 @@
     "title": "GGST ▰ Dabohaze (#1 Ranked Axl) vs FAB (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-11-17T07:00:00Z",
     "durationSec": 568,
-    "viewCount": 3956,
+    "viewCount": 3953,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -28309,7 +28457,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Kazusa (#1 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-16T13:00:18Z",
     "durationSec": 752,
-    "viewCount": 8632,
+    "viewCount": 8644,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -28603,7 +28751,7 @@
     "title": "GGST ▰ Papel (#3 Ranked Asuka) vs Hidden (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-11-16T07:00:36Z",
     "durationSec": 683,
-    "viewCount": 3226,
+    "viewCount": 3225,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -29290,7 +29438,7 @@
     "title": "GGST ▰ Ooeygooeysnicker (#2 Ranked Anji) vs UMISHO (#4 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-15T13:00:12Z",
     "durationSec": 605,
-    "viewCount": 3739,
+    "viewCount": 3738,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -29731,7 +29879,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Omn (#2 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-11-15T02:00:08Z",
     "durationSec": 577,
-    "viewCount": 7118,
+    "viewCount": 7134,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -29780,7 +29928,7 @@
     "title": "GGST 🔥 #1 HAPPY CHAOS (seisei) vs #5 JAM (maoko) | High Level Gameplay",
     "publishedAt": "2026-11-15T01:25:45Z",
     "durationSec": 459,
-    "viewCount": 1791,
+    "viewCount": 1790,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -29927,7 +30075,7 @@
     "title": "GGST ▰ Tyurara (TOP Ranked Unika) vs CRAW (TOP Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-11-14T20:00:24Z",
     "durationSec": 706,
-    "viewCount": 9605,
+    "viewCount": 9606,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -30221,7 +30369,7 @@
     "title": "GGST2.0➤Rank 2nd JOHNNY / ジョニー [ H2O ] vs Rank 6th JAM / ジャム [ PAMU/パム ] Guilty Gear Strive",
     "publishedAt": "2026-11-14T11:00:19Z",
     "durationSec": 474,
-    "viewCount": 6321,
+    "viewCount": 6322,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -30760,7 +30908,7 @@
     "title": "GGST ▰ Toppo (#4 Ranked Robo-Ky) vs Wattamu (#4 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-13T19:00:35Z",
     "durationSec": 522,
-    "viewCount": 3964,
+    "viewCount": 3968,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -30907,7 +31055,7 @@
     "title": "GGST 🔥 #1 FAUST (nage) vs #2 POTEMKIN (edochin PC) | High Level Gameplay",
     "publishedAt": "2026-11-13T13:25:41Z",
     "durationSec": 419,
-    "viewCount": 565,
+    "viewCount": 566,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -31152,7 +31300,7 @@
     "title": "GGST2.0➤Rank 3rd Ramlethal / ラムレザル [ totsuburger ] vs Rank 4th KY / カイ [ Tonsqi ]Guilty Gear",
     "publishedAt": "2026-11-13T09:00:13Z",
     "durationSec": 936,
-    "viewCount": 2153,
+    "viewCount": 2152,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -31201,7 +31349,7 @@
     "title": "GGST ▰ Chocoservant (#3 Ranked Jam) vs Gobou (#4 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-11-13T08:19:59Z",
     "durationSec": 388,
-    "viewCount": 7255,
+    "viewCount": 7256,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -31446,7 +31594,7 @@
     "title": "GGST | Bigwil (Baiken) VS SQ (Ramlethal) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-13T03:00:23Z",
     "durationSec": 369,
-    "viewCount": 1172,
+    "viewCount": 1173,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -32769,7 +32917,7 @@
     "title": "GGST ▰ AZESUKE (#2 Ranked May) vs Nidaime Gen-eijin (#5 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-11-11T07:00:23Z",
     "durationSec": 344,
-    "viewCount": 5101,
+    "viewCount": 5102,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -33308,7 +33456,7 @@
     "title": "GGST ▰ Syo (#2 Ranked Lucy) vs Tatuma (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-10T14:12:18Z",
     "durationSec": 680,
-    "viewCount": 13091,
+    "viewCount": 13138,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -33651,7 +33799,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs Kouhide (#3 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-11-10T07:00:15Z",
     "durationSec": 351,
-    "viewCount": 11336,
+    "viewCount": 11347,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -33896,7 +34044,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs Yanagiba (#3 Ranked Baiken). High Level Gameplay",
     "publishedAt": "2026-11-10T00:46:03Z",
     "durationSec": 567,
-    "viewCount": 10988,
+    "viewCount": 10989,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -33945,7 +34093,7 @@
     "title": "GGST 🔥 #1 BRIDGET (Reverie) vs #1 ANJI (OoeyGooeyChewySn) | High Level Gameplay",
     "publishedAt": "2026-11-09T23:26:31Z",
     "durationSec": 467,
-    "viewCount": 561,
+    "viewCount": 562,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -33994,7 +34142,7 @@
     "title": "GGST 🔥 #1 HAPPY CHAOS (Hazen) vs #5 I-NO (Fishy) | High Level Gameplay",
     "publishedAt": "2026-11-09T19:26:28Z",
     "durationSec": 409,
-    "viewCount": 1530,
+    "viewCount": 1529,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -34239,7 +34387,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Sol) vs Caliber (#4 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-11-09T13:00:05Z",
     "durationSec": 778,
-    "viewCount": 6306,
+    "viewCount": 6309,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -34485,7 +34633,7 @@
     "title": "GGST ▰ WALTER (#1 Ranked Millia) vs Ooeygooeysnicker (#2 Ranked Anji). High Level Gameplay",
     "publishedAt": "2026-11-09T07:00:26Z",
     "durationSec": 904,
-    "viewCount": 5327,
+    "viewCount": 5328,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -35546,7 +35694,7 @@
     "title": "GGST | FAB (Potemkin) VS Leo (Faust) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-09T03:00:02Z",
     "durationSec": 473,
-    "viewCount": 3019,
+    "viewCount": 3020,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -35743,7 +35891,7 @@
     "title": "GGST ▰ Bushin (#1 Ranked Slayer) vs Dabohaze (#2 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-11-08T19:00:06Z",
     "durationSec": 549,
-    "viewCount": 4410,
+    "viewCount": 4412,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -35890,7 +36038,7 @@
     "title": "GGST ▰ Isamu (#1 Ranked Venom) vs Tatuma (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-11-08T12:16:03Z",
     "durationSec": 841,
-    "viewCount": 7800,
+    "viewCount": 7802,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36233,7 +36381,7 @@
     "title": "GGST | Gobou (Robo Ky) VS immortal LOX (Lucy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-08T03:00:03Z",
     "durationSec": 381,
-    "viewCount": 1365,
+    "viewCount": 1367,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36331,7 +36479,7 @@
     "title": "GGST ▰ Papel (#2 Ranked Asuka) vs Jack (#4 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-11-08T01:00:28Z",
     "durationSec": 656,
-    "viewCount": 7505,
+    "viewCount": 7497,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36478,7 +36626,7 @@
     "title": "GGST ▰ SnowFight Bard (#1 Ranked Jack-O) vs Wattamu (#4 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-07T18:43:11Z",
     "durationSec": 929,
-    "viewCount": 5797,
+    "viewCount": 5804,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36576,7 +36724,7 @@
     "title": "GGST2.0➤Rank 1st UNIKA / ユニカ [ doram ] vs Rank 2nd POTEMKIN / ポチョムキン [ EDOCHIN PC/えどちんPC ]",
     "publishedAt": "2026-11-07T14:00:35Z",
     "durationSec": 496,
-    "viewCount": 1816,
+    "viewCount": 1817,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36625,7 +36773,7 @@
     "title": "GGST2.0➤Rank TOP KY / カイ [ Goldtistic ] vs Rank 2nd BEDMAN? / ベッドマン [ MikenBancho/眉間番長 ]",
     "publishedAt": "2026-11-07T12:55:23Z",
     "durationSec": 1014,
-    "viewCount": 1063,
+    "viewCount": 1064,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -36871,7 +37019,7 @@
     "title": "GGST 🔥 #1 GIOVANNA (TY) vs #1 JAM (seisei) | High Level Gameplay",
     "publishedAt": "2026-11-07T03:26:43Z",
     "durationSec": 232,
-    "viewCount": 1054,
+    "viewCount": 1053,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -37559,7 +37707,7 @@
     "title": "GGST2.0➤Rank 1st JAM / ジャム [ seisei ] vs Rank 1st UNIKA / ユニカ [ DOROROM ] Guilty Gear",
     "publishedAt": "2026-11-06T09:00:27Z",
     "durationSec": 690,
-    "viewCount": 2895,
+    "viewCount": 2903,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -37608,7 +37756,7 @@
     "title": "GGST2.0➤Rank 2nd KY / カイ [ fern22 ] vs Rank 8th Ramlethal / ラムレザル [ Palm TopTiger ] Guilty Gear",
     "publishedAt": "2026-11-06T09:00:17Z",
     "durationSec": 783,
-    "viewCount": 2072,
+    "viewCount": 2074,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38148,7 +38296,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Tonsqi (#4 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-11-05T19:00:34Z",
     "durationSec": 462,
-    "viewCount": 5107,
+    "viewCount": 5110,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38295,7 +38443,7 @@
     "title": "GGST ▰ Jack (#4 Ranked Chaos) vs Lasagna Slayer (#4 Ranked Venom). High Level Gameplay",
     "publishedAt": "2026-11-05T13:00:39Z",
     "durationSec": 950,
-    "viewCount": 7978,
+    "viewCount": 7986,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38443,7 +38591,7 @@
     "title": "GGST2.0➤Rank 4th UNIKA / ユニカ [ SUTERA/すてら ] vs Rank 1st SLAYER / スレイヤー [ BUSIN/ブシン ] Guilty Gear",
     "publishedAt": "2026-11-05T11:00:45Z",
     "durationSec": 442,
-    "viewCount": 3246,
+    "viewCount": 3248,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38590,7 +38738,7 @@
     "title": "GGST ▰ Jiro (#2 Ranked Anji) vs Tights (#3 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-11-05T07:00:02Z",
     "durationSec": 492,
-    "viewCount": 5860,
+    "viewCount": 5861,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38836,7 +38984,7 @@
     "title": "GGST | doram (Unika) VS Gobou (Zato) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-05T03:00:01Z",
     "durationSec": 559,
-    "viewCount": 1462,
+    "viewCount": 1464,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -38885,7 +39033,7 @@
     "title": "GGST ▰ Bushin (#1 Ranked Slayer) vs Crash Nakamura (#1 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-11-05T00:16:59Z",
     "durationSec": 362,
-    "viewCount": 5409,
+    "viewCount": 5414,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -39375,7 +39523,7 @@
     "title": "GGST2.0➤Rank 3rd KY / カイ [ faber ] vs Rank 5th JOHNNY / ジョニー [ Kazusa0528 ] Guilty Gear",
     "publishedAt": "2026-11-04T10:30:13Z",
     "durationSec": 908,
-    "viewCount": 3002,
+    "viewCount": 3006,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -39424,7 +39572,7 @@
     "title": "GGST2.0➤Rank 8th BAIKEN / 梅喧 [ HIROAKI ] vs Rank 1st Sol / ソル [ tatuma ] GuiltyGear Strive",
     "publishedAt": "2026-11-04T09:00:07Z",
     "durationSec": 322,
-    "viewCount": 2073,
+    "viewCount": 2079,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -39816,7 +39964,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Black Cat (#4 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-11-04T00:01:19Z",
     "durationSec": 463,
-    "viewCount": 6412,
+    "viewCount": 6413,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -39963,7 +40111,7 @@
     "title": "GGST ▰ Chocoservant (#2 Ranked Asuka) vs CRAW (#4 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-11-03T19:00:19Z",
     "durationSec": 844,
-    "viewCount": 6411,
+    "viewCount": 6412,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40061,7 +40209,7 @@
     "title": "GGST2.0➤ Rank 1st MAY / メイ [ totsuburger ] vs Rank 3rd Goldlewis / ゴールドルイス [ Providence ]",
     "publishedAt": "2026-11-03T13:27:03Z",
     "durationSec": 453,
-    "viewCount": 1928,
+    "viewCount": 1929,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40159,7 +40307,7 @@
     "title": "GGST2.0➤Rank 3rd LUCY / ルーシー [ syo-----/しょーーーーー ] vs Rank 3rd JOHNNY / ジョニー [ H2O ] Guilty Gear",
     "publishedAt": "2026-11-03T10:04:18Z",
     "durationSec": 484,
-    "viewCount": 1925,
+    "viewCount": 1926,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40208,7 +40356,7 @@
     "title": "GGST ▰ Bushin (#1 Ranked Leo) vs TY (#1 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-11-03T07:00:26Z",
     "durationSec": 635,
-    "viewCount": 8597,
+    "viewCount": 8609,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40306,7 +40454,7 @@
     "title": "GGST | Daru_I-No (I-No) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-03T03:00:08Z",
     "durationSec": 412,
-    "viewCount": 1452,
+    "viewCount": 1453,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40356,7 +40504,7 @@
     "title": "GGST | Nom (May) VS Bigwil (Baiken) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-03T03:00:04Z",
     "durationSec": 434,
-    "viewCount": 855,
+    "viewCount": 856,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40454,7 +40602,7 @@
     "title": "GGST ▰ Mixyous (#1 Ranked Slayer) vs DeafHeaven (#3 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-11-02T19:00:31Z",
     "durationSec": 596,
-    "viewCount": 8060,
+    "viewCount": 8062,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40552,7 +40700,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Sol) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-11-02T13:00:38Z",
     "durationSec": 926,
-    "viewCount": 6510,
+    "viewCount": 6513,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40650,7 +40798,7 @@
     "title": "GGST2.0➤Rank 1st SLAYER / スレイヤー [ craw ] vs Rank 1st Jack-O' / ジャックオー [ SnowFight Bard ] Guilty Gear",
     "publishedAt": "2026-11-02T11:02:39Z",
     "durationSec": 664,
-    "viewCount": 3259,
+    "viewCount": 3261,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -40896,7 +41044,7 @@
     "title": "GGST | immortal LOX (Jam) VS FAB (Potemkin) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-11-02T03:15:33Z",
     "durationSec": 469,
-    "viewCount": 2785,
+    "viewCount": 2786,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -41337,7 +41485,7 @@
     "title": "Guilty Gear Strive 5.3 Bing Hua Millia VS RL Bridget High Level Gameplay",
     "publishedAt": "2026-11-01T15:00:00Z",
     "durationSec": 512,
-    "viewCount": 201,
+    "viewCount": 200,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -41582,7 +41730,7 @@
     "title": "GGST ▰ Hot Space (#3 Ranked Slayer) vs Infinitelaws (#5 Ranked Chipp). High Level Gameplay",
     "publishedAt": "2026-11-01T07:00:17Z",
     "durationSec": 399,
-    "viewCount": 4359,
+    "viewCount": 4363,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -41876,7 +42024,7 @@
     "title": "GGST ▰ Rox (#1 Ranked Bridget) vs Hazen (#1 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-11-01T01:00:09Z",
     "durationSec": 350,
-    "viewCount": 5076,
+    "viewCount": 5077,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -42023,7 +42171,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Daiji (#4 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-10-31T18:21:42Z",
     "durationSec": 333,
-    "viewCount": 3838,
+    "viewCount": 3839,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -42219,7 +42367,7 @@
     "title": "GGST ▰ UMISHO (#4 Ranked Sol) vs RedIAmNot (TOP Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-10-31T12:00:05Z",
     "durationSec": 1512,
-    "viewCount": 6390,
+    "viewCount": 6393,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -42465,7 +42613,7 @@
     "title": "GGST ▰ WALTER (#2 Ranked Millia) vs Doren2k (#4 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-10-31T07:00:02Z",
     "durationSec": 658,
-    "viewCount": 7109,
+    "viewCount": 7110,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -42710,7 +42858,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Tonsqi (#3 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-10-30T19:00:25Z",
     "durationSec": 633,
-    "viewCount": 4380,
+    "viewCount": 4381,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -42808,7 +42956,7 @@
     "title": "GGST ▰ CRAW (#1 Ranked Slayer) vs SnowFight Bard (#1 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-10-30T13:00:18Z",
     "durationSec": 660,
-    "viewCount": 9479,
+    "viewCount": 9481,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -43102,7 +43250,7 @@
     "title": "GGST ▰ Domi (#1 Ranked Sin) vs RedDitto (#3 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-10-30T07:00:02Z",
     "durationSec": 759,
-    "viewCount": 5738,
+    "viewCount": 5743,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -43494,7 +43642,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Jiro (#2 Ranked Anji). High Level Gameplay",
     "publishedAt": "2026-10-29T18:30:18Z",
     "durationSec": 820,
-    "viewCount": 11516,
+    "viewCount": 11533,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -43837,7 +43985,7 @@
     "title": "GGST2.0➤Rank TOP Ramlethal / ラムレザル [ smoccer,,, ] vs Rank 5th Giovanna / ジオヴァーナ [ Shortcake ]",
     "publishedAt": "2026-10-29T09:00:31Z",
     "durationSec": 359,
-    "viewCount": 1471,
+    "viewCount": 1477,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -43935,7 +44083,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Leo (#4 Ranked Faust). High Level Gameplay",
     "publishedAt": "2026-10-29T07:00:16Z",
     "durationSec": 454,
-    "viewCount": 5617,
+    "viewCount": 5619,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -44133,7 +44281,7 @@
     "title": "GGST 🔥 #2 DIZZY (Daiji) vs #4 ELPHELT (Lykris) | High Level Gameplay",
     "publishedAt": "2026-10-29T03:55:07Z",
     "durationSec": 259,
-    "viewCount": 722,
+    "viewCount": 723,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -44574,7 +44722,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Yamamoto (#1 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2026-10-28T12:00:06Z",
     "durationSec": 622,
-    "viewCount": 6281,
+    "viewCount": 6282,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -44868,7 +45016,7 @@
     "title": "GGST | ragkyo (Ky) VS Gobou (Zato) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-28T04:00:19Z",
     "durationSec": 401,
-    "viewCount": 1376,
+    "viewCount": 1378,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -44966,7 +45114,7 @@
     "title": "GGST ▰ Gobou (#4 Ranked Robo-Ky) vs Black cat (TOP Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-10-28T01:00:05Z",
     "durationSec": 459,
-    "viewCount": 5069,
+    "viewCount": 5071,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -45113,7 +45261,7 @@
     "title": "GGST ▰ Verix (#3 Ranked Nagoriyuki) vs Rikkumi (#3 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-10-27T19:00:15Z",
     "durationSec": 503,
-    "viewCount": 6752,
+    "viewCount": 6753,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -45801,7 +45949,7 @@
     "title": "GGST ▰ iDom (#1 Ranked Testament) vs BJDenim (#2 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2026-10-27T01:00:34Z",
     "durationSec": 666,
-    "viewCount": 13991,
+    "viewCount": 14033,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -46193,7 +46341,7 @@
     "title": "GGST2.0➤Rank 6th Goldlewis / ゴールドルイス [ Matto Dusk ] vs Rank 2nd NAGORIYUKI / 名残雪 [ Verix ]",
     "publishedAt": "2026-10-26T13:00:34Z",
     "durationSec": 347,
-    "viewCount": 1335,
+    "viewCount": 1337,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -46340,7 +46488,7 @@
     "title": "GGST2.0➤Rank 3rd KY / カイ [ Tonsqi ] vs Rank 1st ROBO-KY / ロボカイ [ Jack ] Guilty Gear Strive",
     "publishedAt": "2026-10-26T09:53:29Z",
     "durationSec": 309,
-    "viewCount": 3185,
+    "viewCount": 3186,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -46635,7 +46783,7 @@
     "title": "GGST 🔥 #1 SOL (Tatuma) vs #1 I-NO (Daru_I-No) | High Level Gameplay",
     "publishedAt": "2026-10-26T03:55:29Z",
     "durationSec": 243,
-    "viewCount": 261,
+    "viewCount": 260,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -46734,7 +46882,7 @@
     "title": "GGST ▰ Doram (#1 Ranked Unika) vs TY (#3 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-10-26T00:30:20Z",
     "durationSec": 481,
-    "viewCount": 7021,
+    "viewCount": 7022,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47077,7 +47225,7 @@
     "title": "GGST2.0➤Rank TOP NAGORIYUKI / 名残雪 [ TestYour Luck ] vs Rank 1st HappyChaos / ケイオス [ Hazen ]",
     "publishedAt": "2026-10-25T13:00:04Z",
     "durationSec": 334,
-    "viewCount": 2473,
+    "viewCount": 2477,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47126,7 +47274,7 @@
     "title": "GGST2.0➤Rank 1st A.B.A / アバ [ Beshh00 ] vs Rank 1st I-No / イノ [ Daru_I-No ] Guilty Gear Strive",
     "publishedAt": "2026-10-25T12:00:25Z",
     "durationSec": 336,
-    "viewCount": 1072,
+    "viewCount": 1073,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47225,7 +47373,7 @@
     "title": "GGST2.0➤Rank 2nd Zato=1 / ザトー [ DEBU/でぶ ] vs Rank 1st UNIKA / ユニカ [ doram ] Guilty Gear Strive",
     "publishedAt": "2026-10-25T10:33:51Z",
     "durationSec": 360,
-    "viewCount": 2820,
+    "viewCount": 2821,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47617,7 +47765,7 @@
     "title": "GGST 🔥 #1 BAIKEN (Bigwil) vs #2 ELPHELT (POPSTAR) | High Level Gameplay",
     "publishedAt": "2026-10-24T23:55:34Z",
     "durationSec": 292,
-    "viewCount": 651,
+    "viewCount": 652,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47814,7 +47962,7 @@
     "title": "GGST2.0➤Rank 2nd SOL / ソル [ Caos perfecto ] vs Rank 3rd DIZZY / ディズィー [ Rikumi ]Guilty Gear Strive",
     "publishedAt": "2026-10-24T13:00:08Z",
     "durationSec": 759,
-    "viewCount": 2156,
+    "viewCount": 2157,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -47961,7 +48109,7 @@
     "title": "GGST ▰ Zeromiku (#1 Ranked Bedman) vs Syo (#1 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-10-24T07:00:10Z",
     "durationSec": 621,
-    "viewCount": 9799,
+    "viewCount": 9800,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -48403,7 +48551,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Daru (#1 Ranked I-No). High Level Gameplay",
     "publishedAt": "2026-10-23T13:00:31Z",
     "durationSec": 674,
-    "viewCount": 12053,
+    "viewCount": 12054,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -48844,7 +48992,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Bigwil (#1 Ranked Baiken). High Level Gameplay",
     "publishedAt": "2026-10-22T19:00:29Z",
     "durationSec": 729,
-    "viewCount": 13916,
+    "viewCount": 13915,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -48991,7 +49139,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs Daru (#1 Ranked I-No). High Level Gameplay",
     "publishedAt": "2026-10-22T12:00:02Z",
     "durationSec": 965,
-    "viewCount": 15013,
+    "viewCount": 15012,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -49040,7 +49188,7 @@
     "title": "GGST 🔥 #1 ASUKA (komekome) vs #2 ZATO (Gobou) | High Level Gameplay",
     "publishedAt": "2026-10-22T11:55:04Z",
     "durationSec": 718,
-    "viewCount": 2456,
+    "viewCount": 2458,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -50744,7 +50892,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs FAB (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-10-21T11:47:29Z",
     "durationSec": 805,
-    "viewCount": 10859,
+    "viewCount": 10860,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -50842,7 +50990,7 @@
     "title": "GGST2.0➤Rank 2nd VENOM / ヴェノム [ isami/勇 ] vs Rank 2nd Giovanna / ジオヴァーナ [ TY ] Guilty Gear Strive",
     "publishedAt": "2026-10-21T09:00:31Z",
     "durationSec": 406,
-    "viewCount": 2225,
+    "viewCount": 2226,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -51038,7 +51186,7 @@
     "title": "GGST | Gobou (Zato) VS Urei (Leo) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-21T04:15:08Z",
     "durationSec": 481,
-    "viewCount": 1837,
+    "viewCount": 1838,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -51087,7 +51235,7 @@
     "title": "GGST | TY (Giovanna) VS doram (Unika) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-21T04:00:23Z",
     "durationSec": 601,
-    "viewCount": 2501,
+    "viewCount": 2505,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -52067,7 +52215,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Seisei (#1 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-10-19T13:00:29Z",
     "durationSec": 710,
-    "viewCount": 13101,
+    "viewCount": 13097,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -52460,7 +52608,7 @@
     "title": "GGST ▰ Takashi (#3 Ranked Sol) vs FAB (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-10-19T01:00:11Z",
     "durationSec": 564,
-    "viewCount": 6757,
+    "viewCount": 6758,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -52852,7 +53000,7 @@
     "title": "GGST2.0➤Rank 2nd Jack-O' / ジャックオー [ Nitoro's №1 fan ] vs Rank 1st SOL / ソル [ Caos perfecto ]",
     "publishedAt": "2026-10-18T13:00:17Z",
     "durationSec": 423,
-    "viewCount": 2482,
+    "viewCount": 2484,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -53293,7 +53441,7 @@
     "title": "GGST2.0➤Rank 4th MAY / メイ [ YUU/ゆう ] vs Rank 3rd A.B.A / アバ [ black cat/一只黑猫 ] Guilty Gear Strive",
     "publishedAt": "2026-10-18T03:00:00Z",
     "durationSec": 400,
-    "viewCount": 2966,
+    "viewCount": 2967,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -53539,7 +53687,7 @@
     "title": "GGST ▰ Stealthy (#1 Ranked Venom) vs Hazen (#4 Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-10-17T19:00:21Z",
     "durationSec": 431,
-    "viewCount": 5785,
+    "viewCount": 5784,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -54078,7 +54226,7 @@
     "title": "GGST 🔥 #1 FAUST (nage) vs #3 ASUKA (chocoservant) | High Level Gameplay",
     "publishedAt": "2026-10-17T03:55:34Z",
     "durationSec": 455,
-    "viewCount": 537,
+    "viewCount": 538,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -54127,7 +54275,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Macho (TOP Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-10-17T01:00:01Z",
     "durationSec": 481,
-    "viewCount": 6201,
+    "viewCount": 6203,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -54323,7 +54471,7 @@
     "title": "GGST ▰ Fern22 (#1 Ranked Ky) vs Dany (TOP Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-10-16T19:00:01Z",
     "durationSec": 331,
-    "viewCount": 7803,
+    "viewCount": 7802,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -55647,7 +55795,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs TY (#1 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-10-14T13:00:30Z",
     "durationSec": 779,
-    "viewCount": 21619,
+    "viewCount": 21643,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -56431,7 +56579,7 @@
     "title": "GGST ▰ Syo (#1 Ranked Lucy) vs CRAW (#4 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-10-13T21:00:14Z",
     "durationSec": 350,
-    "viewCount": 13771,
+    "viewCount": 13772,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -56529,7 +56677,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Beshh00 (#1 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-10-13T14:19:56Z",
     "durationSec": 481,
-    "viewCount": 13181,
+    "viewCount": 13184,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -57117,7 +57265,7 @@
     "title": "GGST ▰ TY (#1 Ranked Slayer) vs Gobou (#2 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-10-12T19:00:12Z",
     "durationSec": 601,
-    "viewCount": 8406,
+    "viewCount": 8404,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -57313,7 +57461,7 @@
     "title": "Guilty Gear Strive 5.3 Nage Faust VS Seisei ABA High Level Gameplay",
     "publishedAt": "2026-10-12T14:00:24Z",
     "durationSec": 349,
-    "viewCount": 178,
+    "viewCount": 177,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -57362,7 +57510,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs H2O (#2 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-10-12T13:00:15Z",
     "durationSec": 950,
-    "viewCount": 10399,
+    "viewCount": 10392,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -57607,7 +57755,7 @@
     "title": "GGST ▰ Watermelon Soda (#3 Ranked Giovanna) vs Dany (#5 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-10-12T07:00:07Z",
     "durationSec": 481,
-    "viewCount": 9530,
+    "viewCount": 9539,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -57803,7 +57951,7 @@
     "title": "GGST | Andross (Potemkin) VS Vlink (Chipp) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-12T06:00:04Z",
     "durationSec": 377,
-    "viewCount": 2785,
+    "viewCount": 2787,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -58539,7 +58687,7 @@
     "title": "GGST | tatuma (Sol Badguy) VS konan_kudo (Axl Low) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-11T04:30:23Z",
     "durationSec": 414,
-    "viewCount": 2287,
+    "viewCount": 2288,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -58735,7 +58883,7 @@
     "title": "GGST ▰ Fern22 (#2 Ranked Ky) vs Doren2k (#5 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-10-11T01:00:21Z",
     "durationSec": 398,
-    "viewCount": 5438,
+    "viewCount": 5439,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -59029,7 +59177,7 @@
     "title": "GGST2.0➤Rank 1st SOL / ソル [ rTsuku ] vs Rank 1st POTEMKIN / ポチョムキン [ Andross ] Guilty Gear Strive",
     "publishedAt": "2026-10-10T12:00:22Z",
     "durationSec": 833,
-    "viewCount": 1961,
+    "viewCount": 1962,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -59862,7 +60010,7 @@
     "title": "Guilty Gear Strive 5.3 Umeso Venom VS Beshh00 ABA High Level Gameplay",
     "publishedAt": "2026-10-09T14:49:13Z",
     "durationSec": 448,
-    "viewCount": 401,
+    "viewCount": 400,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -60156,7 +60304,7 @@
     "title": "GGST ▰ Yuu (#1 Ranked May) vs Komekome (#1 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-10-09T07:00:11Z",
     "durationSec": 443,
-    "viewCount": 9606,
+    "viewCount": 9618,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -60499,7 +60647,7 @@
     "title": "GGST ✪ HARUKI (#2 Ranked Jack-O) VS DAIJI (#3 Ranked Dizzy) | GGST High Level Match Replay",
     "publishedAt": "2026-10-08T23:13:02Z",
     "durationSec": 393,
-    "viewCount": 3848,
+    "viewCount": 3851,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -60891,7 +61039,7 @@
     "title": "GGST2.0➤Rank 2nd TESTAMENT / テスタメント [ Phaxy ] vs Rank 2nd Elphelt / エルフェルト [ POPST☆R ] Guilty Gear",
     "publishedAt": "2026-10-08T12:30:00Z",
     "durationSec": 704,
-    "viewCount": 1408,
+    "viewCount": 1409,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -61675,7 +61823,7 @@
     "title": "GGST2.0➤Rank 2nd POTEMKIN / ポチョムキン [ EDOCHIN PC/えどちんPC ] vs Rank 3rd Bridget / ブリジット [ いいざかひろのり]",
     "publishedAt": "2026-10-07T13:30:32Z",
     "durationSec": 460,
-    "viewCount": 1266,
+    "viewCount": 1267,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -61773,7 +61921,7 @@
     "title": "GGST2.0➤Rank 3rd LEO / レオ [ BUSIN/ブシン ] vs Rank 2nd SIN/シン [ GOTUGOTUMETTO/ゴツゴツメット ]",
     "publishedAt": "2026-10-07T12:00:29Z",
     "durationSec": 314,
-    "viewCount": 1914,
+    "viewCount": 1916,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -61822,7 +61970,7 @@
     "title": "GGST 🔥 #1 TESTAMENT (iDom) vs #2 BRIDGET (Reverie) | High Level Gameplay",
     "publishedAt": "2026-10-07T11:49:36Z",
     "durationSec": 405,
-    "viewCount": 2210,
+    "viewCount": 2211,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -61871,7 +62019,7 @@
     "title": "GGST2.0➤Rank 6th Jack-O'/ジャックオー [ APOLLO ] vs Rank 6th Ramlethal/ラムレザル [ Valantine/バランタイン ]",
     "publishedAt": "2026-10-07T11:05:57Z",
     "durationSec": 389,
-    "viewCount": 2766,
+    "viewCount": 2767,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -62313,7 +62461,7 @@
     "title": "GGST ▰ Dany (#4 Ranked Ky) vs Onda (TOP Ranked Robo-Ky). High Level Gameplay",
     "publishedAt": "2026-10-06T23:00:12Z",
     "durationSec": 394,
-    "viewCount": 11305,
+    "viewCount": 11314,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -62460,7 +62608,7 @@
     "title": "GGST ▰ Beshh00 (#2 Ranked A.B.A) vs FAB (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-10-06T14:30:19Z",
     "durationSec": 907,
-    "viewCount": 10675,
+    "viewCount": 10676,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -62705,7 +62853,7 @@
     "title": "GGST ▰ Daiji (#3 Ranked Dizzy) vs Lunpa (#3 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-10-06T07:00:23Z",
     "durationSec": 352,
-    "viewCount": 11302,
+    "viewCount": 11304,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -63000,7 +63148,7 @@
     "title": "GGST ▰ SnowFight Bard (#1 Ranked Jack-O) vs Mugi (#3 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-10-06T01:43:04Z",
     "durationSec": 811,
-    "viewCount": 12512,
+    "viewCount": 12514,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -63393,7 +63541,7 @@
     "title": "GGST2.0➤Rank 2nd UNIKA / ユニカ [ CureMajesty/キュアマジェスティ ] vs Rank 1st Elphelt / エルフェルト [ YAMAMOTO/山本 ]",
     "publishedAt": "2026-10-05T12:00:25Z",
     "durationSec": 884,
-    "viewCount": 2859,
+    "viewCount": 2861,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -64080,7 +64228,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Nage (#1 Ranked Faust). High Level Gameplay",
     "publishedAt": "2026-10-04T19:00:02Z",
     "durationSec": 446,
-    "viewCount": 7742,
+    "viewCount": 7747,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -64472,7 +64620,7 @@
     "title": "GGST2.0➤Rank 2nd Bridget / ブリジット [ Reveie ] vs Rank 1st TESTAMENT / テスタメント [ iDon ] Guilty Gear",
     "publishedAt": "2026-10-04T10:00:09Z",
     "durationSec": 373,
-    "viewCount": 2527,
+    "viewCount": 2530,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -64717,7 +64865,7 @@
     "title": "GGST | GcYoshi13 (Bedman) VS Rezzy (Ramlethal) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-04T04:30:24Z",
     "durationSec": 432,
-    "viewCount": 876,
+    "viewCount": 877,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65061,7 +65209,7 @@
     "title": "GGST ✪ SEISEI (#1 Ranked A.B.A) VS SYO (#1 Ranked Lucy) | GGST High Level Match Replay",
     "publishedAt": "2026-10-03T23:00:40Z",
     "durationSec": 544,
-    "viewCount": 499,
+    "viewCount": 500,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65257,7 +65405,7 @@
     "title": "GGST2.0➤Rank 2nd A.B.A / アバ [ seisei ]vs Rank 1st Elphelt / エルフェルト [ YAMAMOTO/山本 ] Guilty Gear",
     "publishedAt": "2026-10-03T12:45:09Z",
     "durationSec": 901,
-    "viewCount": 2691,
+    "viewCount": 2692,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65355,7 +65503,7 @@
     "title": "GGST2.0➤Rank 2nd TESTAMENT / テスタメント [ iDOm ] vs Rank 2nd A.B.A / アバ [ Genocide Jack ] Guilty Gear",
     "publishedAt": "2026-10-03T07:59:57Z",
     "durationSec": 809,
-    "viewCount": 4529,
+    "viewCount": 4534,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65453,7 +65601,7 @@
     "title": "GGST | Urei (Leo) VS AZESUKE (May) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-10-03T03:00:15Z",
     "durationSec": 411,
-    "viewCount": 928,
+    "viewCount": 929,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65698,7 +65846,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs MikenBancho (#2 Ranked Bedman). High Level Gameplay",
     "publishedAt": "2026-10-02T15:02:37Z",
     "durationSec": 707,
-    "viewCount": 17305,
+    "viewCount": 17344,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -65845,7 +65993,7 @@
     "title": "GGST ▰ HOS1NO (#1 Ranked Goldlewis) vs Maron (#3 Ranked Testament). High Level Gameplay",
     "publishedAt": "2026-10-02T08:00:07Z",
     "durationSec": 279,
-    "viewCount": 6649,
+    "viewCount": 6652,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -67365,7 +67513,7 @@
     "title": "GGST2.0➤ Rank 2nd JOHNNY / ジョニー [ H2O ] vs Rank 1st ASUKA / 飛鳥 [ CureMajesty/キュアマジェスティ ]",
     "publishedAt": "2026-09-30T12:00:13Z",
     "durationSec": 477,
-    "viewCount": 1536,
+    "viewCount": 1537,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -68101,7 +68249,7 @@
     "title": "GGST2.0➤Rank 1st JAM / ジャム [ seisei ] vs Rank 3rd FAUST / ファウスト [ Blueberry Shake/ブルーベリーシェイク ]",
     "publishedAt": "2026-09-29T13:36:54Z",
     "durationSec": 388,
-    "viewCount": 1385,
+    "viewCount": 1386,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -69082,7 +69230,7 @@
     "title": "GGST2.0➤Rank 3rd BAIKEN / 梅喧 [ firework / 花火師 ] vs Rank 6th Ramlethal / ラムレザル [ Valantine/バランタイン ]",
     "publishedAt": "2026-09-28T12:32:06Z",
     "durationSec": 735,
-    "viewCount": 3632,
+    "viewCount": 3633,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -70062,7 +70210,7 @@
     "title": "GGST ▰ TY (#1 Ranked Giovanna) vs Mugi (#2 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-09-27T07:00:29Z",
     "durationSec": 368,
-    "viewCount": 8582,
+    "viewCount": 8585,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -72024,7 +72172,7 @@
     "title": "GGST ▰ RedDitto (#1 Ranked Ramlethal) vs Phaxy (#1 Ranked Testament). High Level Gameplay",
     "publishedAt": "2026-09-25T07:00:16Z",
     "durationSec": 663,
-    "viewCount": 19499,
+    "viewCount": 19505,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -72465,7 +72613,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Komekome (#1 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-09-24T20:27:19Z",
     "durationSec": 584,
-    "viewCount": 11401,
+    "viewCount": 11413,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -73200,7 +73348,7 @@
     "title": "GGST | seisei (ABA) VS H20 (Johnny) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-09-24T03:00:30Z",
     "durationSec": 482,
-    "viewCount": 1167,
+    "viewCount": 1170,
     "season": 5,
     "patch": "2.03",
     "sides": [
@@ -74720,7 +74868,7 @@
     "title": "GGST ▰ Tatuma (#2 Ranked Sol) vs APOLLO (#2 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-09-22T12:04:48Z",
     "durationSec": 452,
-    "viewCount": 7293,
+    "viewCount": 7294,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -74769,7 +74917,7 @@
     "title": "GGST2.0➤Rank 1st Elphelt / エルフェルト [ YAMAMOTO/山本 ]vs Rank 3rd SOL / ソル [ tatuma ] Guilty Gear Strive",
     "publishedAt": "2026-09-22T11:00:39Z",
     "durationSec": 722,
-    "viewCount": 11884,
+    "viewCount": 11896,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -75112,7 +75260,7 @@
     "title": "GGST ▰ TY (#1 Ranked Slayer) vs Daru (#1 Ranked I-No). High Level Gameplay",
     "publishedAt": "2026-09-22T07:00:05Z",
     "durationSec": 499,
-    "viewCount": 8032,
+    "viewCount": 8028,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -76778,7 +76926,7 @@
     "title": "GGST ▰ Xavi (#1 Ranked Ky) vs Hoshanon (TOP Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-09-20T19:00:10Z",
     "durationSec": 633,
-    "viewCount": 6972,
+    "viewCount": 6975,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -77121,7 +77269,7 @@
     "title": "GGST2.0➤Rank 3rd Zato=1 / ザトー [ tights/タイツ ] vs Rank 2nd Bridget / ブリジット [ IIZAKA HIRONORI/いいざかひろのり]",
     "publishedAt": "2026-09-20T11:30:29Z",
     "durationSec": 600,
-    "viewCount": 2644,
+    "viewCount": 2645,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -77415,7 +77563,7 @@
     "title": "GGST ▰ Omn (#1 Ranked Lucy) vs Yuu (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-09-20T07:00:07Z",
     "durationSec": 642,
-    "viewCount": 12270,
+    "viewCount": 12271,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -78249,7 +78397,7 @@
     "title": "GGST ▰ SnowFight Bard (#1 Ranked Jack-O) vs FAB (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-09-18T23:00:19Z",
     "durationSec": 519,
-    "viewCount": 3832,
+    "viewCount": 3833,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -78788,7 +78936,7 @@
     "title": "GGST ▰ Rox (#1 Ranked Bridget) vs Pearlbot (#2 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-09-18T07:00:29Z",
     "durationSec": 497,
-    "viewCount": 6827,
+    "viewCount": 6829,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -80259,7 +80407,7 @@
     "title": "GGST ▰ Phaxy (#1 Ranked Testament) vs UMISHO (#4 Ranked Leo). High Level Gameplay",
     "publishedAt": "2026-09-16T02:30:02Z",
     "durationSec": 470,
-    "viewCount": 4413,
+    "viewCount": 4414,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -81485,7 +81633,7 @@
     "title": "GGST ▰ TY (#1 Ranked Giovanna) vs FAB (#2 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-09-14T07:00:34Z",
     "durationSec": 389,
-    "viewCount": 6445,
+    "viewCount": 6447,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -81926,7 +82074,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Tyurara (#2 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-09-13T19:00:34Z",
     "durationSec": 371,
-    "viewCount": 5774,
+    "viewCount": 5775,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -83251,7 +83399,7 @@
     "title": "GGST ▰ Komekome (#1 Ranked Asuka) vs Mugi (#2 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-09-12T07:00:07Z",
     "durationSec": 472,
-    "viewCount": 6335,
+    "viewCount": 6336,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -84381,7 +84529,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs Tatuma (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-09-10T21:00:21Z",
     "durationSec": 356,
-    "viewCount": 15279,
+    "viewCount": 15283,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -84577,7 +84725,7 @@
     "title": "GGST ▰ Tyurara (#2 Ranked Ky) vs Komekome (#3 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-09-10T15:21:25Z",
     "durationSec": 662,
-    "viewCount": 6785,
+    "viewCount": 6786,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -85410,7 +85558,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs Tyurara (#2 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-09-09T20:00:06Z",
     "durationSec": 563,
-    "viewCount": 10350,
+    "viewCount": 10352,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -85606,7 +85754,7 @@
     "title": "GGST2.0➤Rank 1st TESTAMENT / テスタメント [ Phaxy ] vs Rank 1st Robo-Ky / ロボカイ [ Jack ] GuiltyGear",
     "publishedAt": "2026-09-09T13:30:36Z",
     "durationSec": 776,
-    "viewCount": 3430,
+    "viewCount": 3431,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -86782,7 +86930,7 @@
     "title": "GGST ▰ Jack (#2 Ranked Robo-Ky) vs Xavi (TOP Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-09-08T13:00:33Z",
     "durationSec": 481,
-    "viewCount": 6790,
+    "viewCount": 6791,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -87273,7 +87421,7 @@
     "title": "GGST ▰ Rox (#1 Ranked Bridget) vs Fourhops (#4 Ranked Baiken). High Level Gameplay",
     "publishedAt": "2026-09-08T07:00:32Z",
     "durationSec": 596,
-    "viewCount": 5060,
+    "viewCount": 5061,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -88503,7 +88651,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Phaxy (#1 Ranked Testament). High Level Gameplay",
     "publishedAt": "2026-09-07T01:00:11Z",
     "durationSec": 767,
-    "viewCount": 12243,
+    "viewCount": 12244,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -90466,7 +90614,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Domi (#5 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-09-04T19:00:23Z",
     "durationSec": 747,
-    "viewCount": 7830,
+    "viewCount": 7831,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -91593,7 +91741,7 @@
     "title": "GGST ▰ Andross (#1 Ranked Potemkin) vs Crillou (#2 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-09-03T13:00:14Z",
     "durationSec": 497,
-    "viewCount": 9732,
+    "viewCount": 9726,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -91642,7 +91790,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs SnowFight Bard (#1 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-09-03T07:00:15Z",
     "durationSec": 873,
-    "viewCount": 23274,
+    "viewCount": 23280,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -91985,7 +92133,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Chaos) vs Papel (#5 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-09-02T16:25:50Z",
     "durationSec": 488,
-    "viewCount": 6486,
+    "viewCount": 6487,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -92279,7 +92427,7 @@
     "title": "GGST ▰ WALTER (#1 Ranked Chipp) vs Asta (TOP Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-09-02T07:00:28Z",
     "durationSec": 532,
-    "viewCount": 5459,
+    "viewCount": 5461,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -92868,7 +93016,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Chaos) vs Tonsqi (TOP Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-09-01T12:38:56Z",
     "durationSec": 597,
-    "viewCount": 14481,
+    "viewCount": 14480,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -93015,7 +93163,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs TY (#1 Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-09-01T07:00:21Z",
     "durationSec": 421,
-    "viewCount": 6906,
+    "viewCount": 6908,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -93505,7 +93653,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Proto (#5 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-08-31T15:00:25Z",
     "durationSec": 338,
-    "viewCount": 6174,
+    "viewCount": 6176,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -93652,7 +93800,7 @@
     "title": "GGST ▰ Dany (#2 Ranked Ky) vs Aspen (TOP Ranked Millia). High Level Gameplay",
     "publishedAt": "2026-08-31T09:00:07Z",
     "durationSec": 388,
-    "viewCount": 7134,
+    "viewCount": 7135,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -94438,7 +94586,7 @@
     "title": "GGST2.0➤Rank 2nd HappyChaos / ケイオス [ Jack ] vs Rank 4th LUCY / ルーシー [ JoeOfAllTrades ] Guilty Gear",
     "publishedAt": "2026-08-30T09:00:28Z",
     "durationSec": 427,
-    "viewCount": 5224,
+    "viewCount": 5225,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -94634,7 +94782,7 @@
     "title": "GGST | Fauts (Faust) VS iDom (Testament) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-08-30T03:00:34Z",
     "durationSec": 509,
-    "viewCount": 1283,
+    "viewCount": 1285,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -94831,7 +94979,7 @@
     "title": "GGST ▰ H2O (#2 Ranked Johnny) vs Proto (#5 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-08-30T01:00:23Z",
     "durationSec": 606,
-    "viewCount": 7059,
+    "viewCount": 7060,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -95126,7 +95274,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Komekome (#2 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-08-29T13:30:11Z",
     "durationSec": 481,
-    "viewCount": 8162,
+    "viewCount": 8163,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -95616,7 +95764,7 @@
     "title": "GGST ▰ Kawasakana funa (#2 Ranked Baiken) vs Lunpa (#4 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-08-29T00:46:20Z",
     "durationSec": 646,
-    "viewCount": 5214,
+    "viewCount": 5215,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -95861,7 +96009,7 @@
     "title": "GGST ▰ CRAW (#1 Ranked Slayer) vs Takashi (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-08-28T13:00:07Z",
     "durationSec": 555,
-    "viewCount": 9001,
+    "viewCount": 9002,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -95910,7 +96058,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Lasagna Slayer (#4 Ranked Goldlewis). High Level Gameplay",
     "publishedAt": "2026-08-28T07:00:07Z",
     "durationSec": 488,
-    "viewCount": 8220,
+    "viewCount": 8221,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -96352,7 +96500,7 @@
     "title": "GGST 🔥 #2 I-NO (Kshuewhatdamoo) vs #4 GOLDLEWIS (Lasanga Slayer) | High Level Gameplay",
     "publishedAt": "2026-08-27T15:23:52Z",
     "durationSec": 255,
-    "viewCount": 272,
+    "viewCount": 273,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -96598,7 +96746,7 @@
     "title": "GGST 🔥 #2 UNIKA (jinin neko neko) vs #3 GIOVANNA (kouhide) | High Level Gameplay",
     "publishedAt": "2026-08-27T08:03:11Z",
     "durationSec": 261,
-    "viewCount": 390,
+    "viewCount": 391,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -97236,7 +97384,7 @@
     "title": "GGST 🔥 #3 LEO (Urei) vs #6 POTEMKIN (FAB) | High Level Gameplay",
     "publishedAt": "2026-08-26T08:03:23Z",
     "durationSec": 280,
-    "viewCount": 476,
+    "viewCount": 478,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -97432,7 +97580,7 @@
     "title": "GGST 🔥 #1 CHIPP (WALTER) vs #4 GOLDLEWIS (Lasanga Slayer) | High Level Gameplay",
     "publishedAt": "2026-08-25T20:00:36Z",
     "durationSec": 426,
-    "viewCount": 1775,
+    "viewCount": 1776,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -98071,7 +98219,7 @@
     "title": "GGST 🔥 #1 LEO (Joto) vs #5 BAIKEN (Gap Youkai) | High Level Gameplay",
     "publishedAt": "2026-08-25T03:00:07Z",
     "durationSec": 380,
-    "viewCount": 399,
+    "viewCount": 400,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -98611,7 +98759,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs Nidaime Gen-eijin (#2 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-08-24T07:00:24Z",
     "durationSec": 693,
-    "viewCount": 8463,
+    "viewCount": 8464,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -98709,7 +98857,7 @@
     "title": "GGST ▰ Bushin (#1 Ranked Slayer) vs Ain (#2 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-08-24T02:00:35Z",
     "durationSec": 398,
-    "viewCount": 9284,
+    "viewCount": 9294,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -98856,7 +99004,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Chaos) vs Joe Brownie (#5 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-08-23T15:17:24Z",
     "durationSec": 656,
-    "viewCount": 11504,
+    "viewCount": 11505,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -100475,7 +100623,7 @@
     "title": "GGST ▰ TY (#2 Ranked Chipp) vs 9 (#4 Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-08-22T08:00:29Z",
     "durationSec": 377,
-    "viewCount": 7099,
+    "viewCount": 7102,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -100916,7 +101064,7 @@
     "title": "GGST ▰ Rox (#2 Ranked Bridget) vs Jack (#3 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-08-21T14:00:18Z",
     "durationSec": 602,
-    "viewCount": 4768,
+    "viewCount": 4770,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -102904,7 +103052,7 @@
     "title": "GGST 🔥 #1 GIOVANNA (TY) vs #4 AXL (DiraeSDD) | High Level Gameplay",
     "publishedAt": "2026-08-19T10:43:48Z",
     "durationSec": 175,
-    "viewCount": 597,
+    "viewCount": 598,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -103002,7 +103150,7 @@
     "title": "GGST ▰ RedDitto (#1 Ranked Ramlethal) vs Koa (#2 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-08-19T07:00:13Z",
     "durationSec": 681,
-    "viewCount": 12028,
+    "viewCount": 12027,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -103590,7 +103738,7 @@
     "title": "GGST 🔥 #2 VENOM (Papaya) vs #7 KY (Ain) | High Level Gameplay",
     "publishedAt": "2026-08-18T14:43:50Z",
     "durationSec": 378,
-    "viewCount": 239,
+    "viewCount": 238,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -103885,7 +104033,7 @@
     "title": "GGST 🔥 #1 CHIPP (TY) vs #5 KY (komekome) | High Level Gameplay",
     "publishedAt": "2026-08-18T06:44:00Z",
     "durationSec": 331,
-    "viewCount": 1663,
+    "viewCount": 1662,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -104032,7 +104180,7 @@
     "title": "GGST | Daru_I-NO (I-No) VS chocoservant (Asuka) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-08-18T03:00:13Z",
     "durationSec": 408,
-    "viewCount": 695,
+    "viewCount": 694,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -104082,7 +104230,7 @@
     "title": "GGST 🔥 #3 MAY (AZESUKE) vs #3 LUCY (Hello) | High Level Gameplay",
     "publishedAt": "2026-08-18T02:43:22Z",
     "durationSec": 236,
-    "viewCount": 199,
+    "viewCount": 198,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -104229,7 +104377,7 @@
     "title": "GGST 🔥 #3 KY (Tonsqi) vs #4 AXL (Katagatame) | High Level Gameplay",
     "publishedAt": "2026-08-17T22:43:42Z",
     "durationSec": 414,
-    "viewCount": 775,
+    "viewCount": 776,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -104425,7 +104573,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Slayer) vs Ain (TOP Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-08-17T14:48:41Z",
     "durationSec": 830,
-    "viewCount": 10891,
+    "viewCount": 10892,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -105258,7 +105406,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Proto (#2 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-08-16T12:18:13Z",
     "durationSec": 748,
-    "viewCount": 9685,
+    "viewCount": 9687,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -106338,7 +106486,7 @@
     "title": "GGST 🔥 #1 JAM (seisei) vs #2 ASUKA (chocoservant) | High Level Gameplay",
     "publishedAt": "2026-08-14T19:26:17Z",
     "durationSec": 373,
-    "viewCount": 701,
+    "viewCount": 700,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -106681,7 +106829,7 @@
     "title": "GGST ▰ TY (#1 Ranked Giovanna) vs Seisei (#5 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-08-14T07:30:28Z",
     "durationSec": 536,
-    "viewCount": 5449,
+    "viewCount": 5451,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -107024,7 +107172,7 @@
     "title": "GGST ▰ RedDitto (#1 Ranked Ramlethal) vs UMISHO (TOP Ranked Leo). High Level Gameplay",
     "publishedAt": "2026-08-14T01:42:13Z",
     "durationSec": 497,
-    "viewCount": 6223,
+    "viewCount": 6226,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -107808,7 +107956,7 @@
     "title": "GGST ▰ Phaxy (#1 Ranked Testament) vs Hazen (#3 Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-08-13T01:00:39Z",
     "durationSec": 740,
-    "viewCount": 8791,
+    "viewCount": 8794,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -107955,7 +108103,7 @@
     "title": "GGST 🔥 #3 BRIDGET (RL) vs #7 BRIDGET (SimpleLife) | High Level Gameplay",
     "publishedAt": "2026-08-12T19:26:17Z",
     "durationSec": 365,
-    "viewCount": 163,
+    "viewCount": 164,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -109523,7 +109671,7 @@
     "title": "GGST 🔥 #1 MILLIA (Acnologia) vs #3 ASUKA (Playvery Badly) | High Level Gameplay",
     "publishedAt": "2026-08-10T15:26:26Z",
     "durationSec": 408,
-    "viewCount": 249,
+    "viewCount": 251,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -110699,7 +110847,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs MikenBancho (#1 Ranked Bedman). High Level Gameplay",
     "publishedAt": "2026-08-09T00:27:23Z",
     "durationSec": 411,
-    "viewCount": 5417,
+    "viewCount": 5422,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -110945,7 +111093,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Dabohaze (#1 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-08-08T13:00:43Z",
     "durationSec": 677,
-    "viewCount": 7110,
+    "viewCount": 7112,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -111192,7 +111340,7 @@
     "title": "GGST 🔥 #2 FAUST (WIP|Leo.) vs #3 ELPHELT (haruka) | High Level Gameplay",
     "publishedAt": "2026-08-08T10:44:12Z",
     "durationSec": 438,
-    "viewCount": 442,
+    "viewCount": 443,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -111291,7 +111439,7 @@
     "title": "GGST 🔥 #1 BEDMAN (miken banchou -miken-) vs #3 POTEMKIN (FAB) | High Level Gameplay",
     "publishedAt": "2026-08-08T06:44:35Z",
     "durationSec": 407,
-    "viewCount": 260,
+    "viewCount": 261,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -112126,7 +112274,7 @@
     "title": "GGST ▰ Hello (#2 Ranked Lucy) vs Jiro (#2 Ranked Anji). High Level Gameplay",
     "publishedAt": "2026-08-07T07:00:03Z",
     "durationSec": 641,
-    "viewCount": 2864,
+    "viewCount": 2865,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -112322,7 +112470,7 @@
     "title": "GGST | GcYoshi13 (Bedman) VS Boat (Baiken) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-08-07T03:00:00Z",
     "durationSec": 470,
-    "viewCount": 643,
+    "viewCount": 644,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -112469,7 +112617,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs Yamamoto (#1 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2026-08-07T01:00:05Z",
     "durationSec": 276,
-    "viewCount": 6380,
+    "viewCount": 6381,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -112815,7 +112963,7 @@
     "title": "GGST ▰ Tyurara (#1 Ranked Ky) vs Yato_mkin (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-08-06T13:00:24Z",
     "durationSec": 585,
-    "viewCount": 5368,
+    "viewCount": 5370,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -114679,7 +114827,7 @@
     "title": "GGST ▰ TY (#1 Ranked Giovanna) vs Takashi (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-08-04T01:00:00Z",
     "durationSec": 357,
-    "viewCount": 8012,
+    "viewCount": 8017,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -114875,7 +115023,7 @@
     "title": "GGST ▰ Nom (#1 Ranked May) vs Fern22 (#4 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-08-03T19:00:10Z",
     "durationSec": 645,
-    "viewCount": 6286,
+    "viewCount": 6287,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -115218,7 +115366,7 @@
     "title": "GGST ▰ Doram (#1 Ranked Unika) vs CAFFEINE (#1 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-08-03T07:00:21Z",
     "durationSec": 1031,
-    "viewCount": 5626,
+    "viewCount": 5627,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -115463,7 +115611,7 @@
     "title": "GGST ▰ Edotin (#1 Ranked Potemkin) vs SnowFight Bard (#2 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-08-03T01:00:31Z",
     "durationSec": 518,
-    "viewCount": 4392,
+    "viewCount": 4393,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -117768,7 +117916,7 @@
     "title": "GGST ▰ Phaxy (#1 Ranked Testament) vs Tonsqi (#2 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-07-31T02:00:27Z",
     "durationSec": 692,
-    "viewCount": 7905,
+    "viewCount": 7906,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -117915,7 +118063,7 @@
     "title": "GGST ✪ JOSIE (#5 Ranked Baiken) VS RABBIT (#1 Ranked Bridget) | GGST High Level Match Replay",
     "publishedAt": "2026-07-30T22:33:05Z",
     "durationSec": 482,
-    "viewCount": 950,
+    "viewCount": 952,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -118847,7 +118995,7 @@
     "title": "GGST ▰ Seisei (#1 Ranked Jam) vs CRAW (#3 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-07-30T02:00:26Z",
     "durationSec": 558,
-    "viewCount": 5481,
+    "viewCount": 5480,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -120416,7 +120564,7 @@
     "title": "GGST ▰ Revill (#3 Ranked Elphelt) vs WantedFranky (#5 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-07-28T07:00:26Z",
     "durationSec": 655,
-    "viewCount": 4688,
+    "viewCount": 4689,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -121544,7 +121692,7 @@
     "title": "GGST | Dizzy (Millia) VS RedDitto (Ramlethal) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-07-27T03:00:18Z",
     "durationSec": 448,
-    "viewCount": 982,
+    "viewCount": 983,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -121594,7 +121742,7 @@
     "title": "GGST 🔥 #2 BAIKEN (Bigwil) vs #6 LEO (NitroNY) | High Level Gameplay",
     "publishedAt": "2026-07-27T02:44:29Z",
     "durationSec": 238,
-    "viewCount": 361,
+    "viewCount": 362,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -121692,7 +121840,7 @@
     "title": "GGST ▰ Doram (#1 Ranked Unika) vs TY (#2 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-07-27T00:25:26Z",
     "durationSec": 376,
-    "viewCount": 5360,
+    "viewCount": 5366,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -122673,7 +122821,7 @@
     "title": "GGST 5.1 AZESUKE May VS Seisei Lucy #ggst #ggsthq #guiltygearstrive #guiltygear #ggstmay #ggstlucy",
     "publishedAt": "2026-07-25T20:46:07Z",
     "durationSec": 39,
-    "viewCount": 2750,
+    "viewCount": 2749,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -131306,7 +131454,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs AZESUKE (#3 Ranked May). High Level Gameplay",
     "publishedAt": "2026-07-17T07:00:18Z",
     "durationSec": 536,
-    "viewCount": 6211,
+    "viewCount": 6213,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -131601,7 +131749,7 @@
     "title": "GGST 🔥 #1 UNIKA (Ame) vs #1 DIZZY (Peluna) | High Level Gameplay",
     "publishedAt": "2026-07-17T02:44:26Z",
     "durationSec": 474,
-    "viewCount": 1629,
+    "viewCount": 1631,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -132189,7 +132337,7 @@
     "title": "GGST2.0➤Rank 1st Jack-O' / ジャックオー [ CAFFEINE ] vs Rank 4th JAM / ジャム [ YAGI/ヤギ ] Guilty Gear Strive",
     "publishedAt": "2026-07-16T09:00:21Z",
     "durationSec": 415,
-    "viewCount": 4832,
+    "viewCount": 4833,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -132483,7 +132631,7 @@
     "title": "GGST | TestYourLuck (Nagoriyuki) VS Peluna (Dizzy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-07-16T03:00:19Z",
     "durationSec": 413,
-    "viewCount": 1012,
+    "viewCount": 1011,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -133857,7 +134005,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Kshuewhatdamoo (#5 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-07-14T13:28:46Z",
     "durationSec": 748,
-    "viewCount": 13268,
+    "viewCount": 13271,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -136114,7 +136262,7 @@
     "title": "GGST 5.2 Kazunoko Robo Ky VS Mikaze Faust #ggst #ggsthq #guiltygearstrive #guiltygear #ggstroboky",
     "publishedAt": "2026-07-11T21:28:05Z",
     "durationSec": 77,
-    "viewCount": 3014,
+    "viewCount": 3013,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -140428,7 +140576,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Robo-Ky) vs Kshuewhatdamoo (#1 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-07-08T02:30:21Z",
     "durationSec": 661,
-    "viewCount": 9683,
+    "viewCount": 9684,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -141016,7 +141164,7 @@
     "title": "GGST2.0➤Rank 4th ASUKA / 飛鳥 [ Macho ] vs Rank 1st ROBO-KY / ロボカイ [ Jack ] Guilty Gear",
     "publishedAt": "2026-07-07T12:29:27Z",
     "durationSec": 490,
-    "viewCount": 5616,
+    "viewCount": 5617,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -142291,7 +142439,7 @@
     "title": "GGST ▰ Kayos (#2 Ranked Robo-Ky) vs Tiger_Pop (TOP Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-07-06T12:21:11Z",
     "durationSec": 452,
-    "viewCount": 6311,
+    "viewCount": 6310,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -143320,7 +143468,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs FAB (#4 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-07-05T15:00:37Z",
     "durationSec": 418,
-    "viewCount": 2681,
+    "viewCount": 2680,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -145087,7 +145235,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs Seisei (#1 Ranked Robo-Ky). High Level Gameplay",
     "publishedAt": "2026-07-04T15:00:33Z",
     "durationSec": 549,
-    "viewCount": 37663,
+    "viewCount": 37666,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -145432,7 +145580,7 @@
     "title": "GGST2.0➤Rank 4th HappyChaos / ケイオス [ GOTUGOTUMET/ゴツゴツメット ] vs DAY 2 ROBO-KY/ ロボカイ [ black cat/一只黑猫 ]",
     "publishedAt": "2026-07-04T09:00:37Z",
     "durationSec": 386,
-    "viewCount": 3503,
+    "viewCount": 3502,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -146118,7 +146266,7 @@
     "title": "GGST2.0➤DAY 8th Millia / ミリア [ Glyph Bandit ] vs DAY 2 ROBO-KY / ロボカイ [ mixyous ] Guilty Gear Strive",
     "publishedAt": "2026-07-03T23:00:35Z",
     "durationSec": 372,
-    "viewCount": 4948,
+    "viewCount": 4949,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -146216,7 +146364,7 @@
     "title": "GGST 5 2 Tyurara Robo Ky VS Noodle Jam #ggst #ggsthq #guiltygearstrive #guiltygear #ggstroboky",
     "publishedAt": "2026-07-03T21:45:47Z",
     "durationSec": 54,
-    "viewCount": 3197,
+    "viewCount": 3198,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -146461,7 +146609,7 @@
     "title": "GGST ▰ Mixyous (TOP Ranked Robo-Ky) vs Alpha (TOP Ranked Millia). High Level Gameplay",
     "publishedAt": "2026-07-03T19:00:17Z",
     "durationSec": 365,
-    "viewCount": 3553,
+    "viewCount": 3554,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -147539,7 +147687,7 @@
     "title": "GGST2.0➤Rank TOP SIN KISKE / シン [ Ayashiro ] vs DAY 1 Robo-KY / ロボカイ [ ROBO-PANYA/ロボパン屋 ]",
     "publishedAt": "2026-07-03T03:00:22Z",
     "durationSec": 477,
-    "viewCount": 2947,
+    "viewCount": 2946,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -149158,7 +149306,7 @@
     "title": "GGST ▰ Syo (#1 Ranked Lucy) vs Gobou (TOP Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-07-02T02:00:03Z",
     "durationSec": 384,
-    "viewCount": 12203,
+    "viewCount": 12204,
     "season": 5,
     "patch": "2.02",
     "sides": [
@@ -150285,7 +150433,7 @@
     "title": "GGST ▰ Dabohaze (#1 Ranked Axl) vs FAB (#4 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-06-30T19:30:24Z",
     "durationSec": 714,
-    "viewCount": 3001,
+    "viewCount": 3000,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -150481,7 +150629,7 @@
     "title": "GGST ▰ Sanakan (#2 Ranked Chaos) vs 9 (#5 Ranked Sin). High Level Gameplay",
     "publishedAt": "2026-06-30T13:05:40Z",
     "durationSec": 356,
-    "viewCount": 5016,
+    "viewCount": 5015,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -150677,7 +150825,7 @@
     "title": "GGST2.0➤Rank 1st Bridget / ブリジット [ Riburi ] vs Rank 1st TESTAMENT / テスタメント [ Phaxy ] Guilty Gear",
     "publishedAt": "2026-06-30T09:00:11Z",
     "durationSec": 722,
-    "viewCount": 2439,
+    "viewCount": 2441,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -151069,7 +151217,7 @@
     "title": "GGST ▰ TY (#2 Ranked Slayer) vs COCO (#5 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-06-29T19:00:34Z",
     "durationSec": 668,
-    "viewCount": 11721,
+    "viewCount": 11713,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -152196,7 +152344,7 @@
     "title": "GGST2.0➤Rank TOP JAM / 紗夢 [ Doren2k ] vs Rank 3rd FAUST / ファウスト [ Odriman ] GuiltyGearStrive",
     "publishedAt": "2026-06-28T13:00:16Z",
     "durationSec": 873,
-    "viewCount": 1554,
+    "viewCount": 1557,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -152343,7 +152491,7 @@
     "title": "GGST2.0➤Rank 1st SIN / シン [ Hoshanon ] vs Rank 1st Bridget / ブリジット [ Riburi ] Guilty Gear Strive",
     "publishedAt": "2026-06-28T09:00:17Z",
     "durationSec": 827,
-    "viewCount": 2706,
+    "viewCount": 2707,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -153423,7 +153571,7 @@
     "title": "GGST2.0➤Rank 2nd POTEMKIN / ポチョムキン [ Yato_mkin ] vs Rank 2nd SIN / シン [ TYURARA/ちゅらら ] Guilty Gear",
     "publishedAt": "2026-06-27T03:00:08Z",
     "durationSec": 425,
-    "viewCount": 2661,
+    "viewCount": 2662,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -157494,7 +157642,7 @@
     "title": "GGST2.0➤Rank TOP NAGORIYUKI / 名残雪 [ COCO ] vs Rank 1st VENOM / ヴェノム [ isami/勇 ] Guilty Gear Strive",
     "publishedAt": "2026-06-23T09:00:19Z",
     "durationSec": 669,
-    "viewCount": 3754,
+    "viewCount": 3755,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -157592,7 +157740,7 @@
     "title": "GGST ▰ Nage (#1 Ranked Faust) vs Tyurara (#3 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-06-23T07:00:28Z",
     "durationSec": 482,
-    "viewCount": 4810,
+    "viewCount": 4809,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -160872,7 +161020,7 @@
     "title": "GGST High Level Gameplay | #1 RANKED RAMLETHAL (Red Ditto) vs HIGH RANK UNIKA (Domi)",
     "publishedAt": "2026-06-22T05:01:37Z",
     "durationSec": 321,
-    "viewCount": 783,
+    "viewCount": 784,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -161314,7 +161462,7 @@
     "title": "GGST2.0➤Rank 4th Bridget / ブリジット [ SimpleLife ] vs Rank 1st UNIKA / ユニカ [ doram ] Guilty Gear Strive",
     "publishedAt": "2026-06-21T13:00:07Z",
     "durationSec": 413,
-    "viewCount": 3502,
+    "viewCount": 3504,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -162541,7 +162689,7 @@
     "title": "GGST2.0➤Rank 1st Ramlethal / ラムレザル [ RedDitto ] vs Rank 2nd Goldlewis / ゴールドルイス [ Lasagna Slayer ]",
     "publishedAt": "2026-06-20T11:00:23Z",
     "durationSec": 431,
-    "viewCount": 947,
+    "viewCount": 948,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -164216,7 +164364,7 @@
     "title": "GGST High Level Gameplay | #1 RANKED DIZZY (Peluna) vs #3 RANKED MAY (Nom)",
     "publishedAt": "2026-06-19T04:00:53Z",
     "durationSec": 335,
-    "viewCount": 466,
+    "viewCount": 467,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -166129,7 +166277,7 @@
     "title": "GGST ▰ Tatuma (#2 Ranked Sol) vs Tyurara (#2 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-06-17T18:30:25Z",
     "durationSec": 698,
-    "viewCount": 15164,
+    "viewCount": 15167,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -166374,7 +166522,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Chaos) vs Hazen (#2 Ranked Chaos). High Level Gameplay",
     "publishedAt": "2026-06-17T12:26:32Z",
     "durationSec": 746,
-    "viewCount": 4528,
+    "viewCount": 4530,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -172221,7 +172369,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Unika) vs KingAfrica4 (#2 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-06-13T07:00:01Z",
     "durationSec": 715,
-    "viewCount": 10920,
+    "viewCount": 10921,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -172270,7 +172418,7 @@
     "title": "GGST High Level Gameplay | #1 RANKED DIZZY (Peluna) vs HIGH RANK ANJI (Nyu Scissors)",
     "publishedAt": "2026-06-13T06:05:29Z",
     "durationSec": 225,
-    "viewCount": 550,
+    "viewCount": 551,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -172908,7 +173056,7 @@
     "title": "GGST ▰ Dany (#1 Ranked Ky) vs Kazam (#1 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-06-12T19:00:31Z",
     "durationSec": 580,
-    "viewCount": 9254,
+    "viewCount": 9255,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -173251,7 +173399,7 @@
     "title": "GGST ▰ Takashi (#1 Ranked Sol) vs Nage (#1 Ranked Faust). High Level Gameplay",
     "publishedAt": "2026-06-12T07:00:11Z",
     "durationSec": 713,
-    "viewCount": 7603,
+    "viewCount": 7602,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -178991,7 +179139,7 @@
     "title": "GGST2.0➤Rank 1st NAGOROYUKI / 名残雪 [ Verix ] vs Rank 2nd POTEMKIN / ポチョムキン [ Andross ] Guilty Gear",
     "publishedAt": "2026-06-07T11:00:34Z",
     "durationSec": 420,
-    "viewCount": 1604,
+    "viewCount": 1606,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -180706,7 +180854,7 @@
     "title": "GGST High Level Gameplay | #1 RANKED DIZZY (Peluna) vs HIGH RANK AXL (Rock)",
     "publishedAt": "2026-06-06T01:45:16Z",
     "durationSec": 327,
-    "viewCount": 844,
+    "viewCount": 845,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -182913,7 +183061,7 @@
     "title": "GGST ▰ KingAfrica4 (#1 Ranked Jack-O) vs Zaye (#3 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-06-04T01:00:25Z",
     "durationSec": 904,
-    "viewCount": 10260,
+    "viewCount": 10261,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -186002,7 +186150,7 @@
     "title": "GGST2.0➤Rank 3rd UNIKA / ユニカ [ The System ] vs Rank 3rd KY / カイ [ Fern22 ] Guilty Gear Strive",
     "publishedAt": "2026-05-31T13:00:14Z",
     "durationSec": 736,
-    "viewCount": 11974,
+    "viewCount": 11977,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -186738,7 +186886,7 @@
     "title": "GGST High Level Gameplay | #5 RANKED HAPPY CHAOS (sanakan) vs #2 RANKED FAUST (Yoble)",
     "publishedAt": "2026-05-31T01:38:25Z",
     "durationSec": 477,
-    "viewCount": 589,
+    "viewCount": 591,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -187131,7 +187279,7 @@
     "title": "GGST ▰ Tatuma (#1 Ranked Sol) vs FAB (TOP Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-05-30T14:06:34Z",
     "durationSec": 586,
-    "viewCount": 4309,
+    "viewCount": 4308,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -187278,7 +187426,7 @@
     "title": "GGST2.0➤Rank 5th NAGOROYUKI / 名残雪 [ SOL★mugi ] vs Rank 2nd AXL / アクセル [ TAPOHAZE/タポハゼ ] Guilty Gear",
     "publishedAt": "2026-05-30T13:00:03Z",
     "durationSec": 430,
-    "viewCount": 1924,
+    "viewCount": 1925,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -187475,7 +187623,7 @@
     "title": "GGST ▰ TY (#1 Ranked Chipp) vs Chocoservant (#1 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-05-30T07:00:10Z",
     "durationSec": 719,
-    "viewCount": 5461,
+    "viewCount": 5466,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -188210,7 +188358,7 @@
     "title": "(OLD) Guilty Gear Strive Roysol Bridget VS Akihiro Baiken High Level Gameplay",
     "publishedAt": "2026-05-29T08:00:37Z",
     "durationSec": 328,
-    "viewCount": 136,
+    "viewCount": 137,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -193904,7 +194052,7 @@
     "title": "GGST2.0➤Rank 1st Zato=1 / ザトー [ C ] vs Rank 1st SLAYER / スレイヤー [ slykatari ] Guilty Gear",
     "publishedAt": "2026-05-24T03:00:19Z",
     "durationSec": 351,
-    "viewCount": 3546,
+    "viewCount": 3547,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -194492,7 +194640,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Chaos) vs Cloned (TOP Ranked Slayer). High Level Gameplay",
     "publishedAt": "2026-05-23T13:00:31Z",
     "durationSec": 314,
-    "viewCount": 12246,
+    "viewCount": 12247,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -195473,7 +195621,7 @@
     "title": "GGST High Level Gameplay | #1 RANKED HAPPY CHAOS (Jack) vs #2 RANKED GIOVANNA (Zatanna)",
     "publishedAt": "2026-05-22T15:29:00Z",
     "durationSec": 403,
-    "viewCount": 2841,
+    "viewCount": 2842,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -196896,7 +197044,7 @@
     "title": "GGST ✪ FUTA ELPHELT (#3 Ranked Jack-O) VS PELUNA (#1 Ranked Dizzy) | GGST High Level Match Replay",
     "publishedAt": "2026-05-21T12:30:10Z",
     "durationSec": 403,
-    "viewCount": 12407,
+    "viewCount": 12408,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -197341,7 +197489,7 @@
     "title": "GGST ▰ GcYoshi13 (#1 Ranked Bedman) vs Rox (#1 Ranked Bridget). High Level Gameplay",
     "publishedAt": "2026-05-21T07:00:02Z",
     "durationSec": 423,
-    "viewCount": 12275,
+    "viewCount": 12274,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -198027,7 +198175,7 @@
     "title": "GGST High Level Gameplay | HIGH LEVEL ELPHELT (Baaru) vs HIGH RANK POTEMKIN (Yato_ mkin)",
     "publishedAt": "2026-05-20T19:16:37Z",
     "durationSec": 347,
-    "viewCount": 175,
+    "viewCount": 182,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -200578,7 +200726,7 @@
     "title": "GGST 2.01 ▰ Tatuma (#1 Ranked Sol) vs TY (#1 Ranked Chipp). High Level Gameplay",
     "publishedAt": "2026-05-18T13:00:06Z",
     "durationSec": 370,
-    "viewCount": 7881,
+    "viewCount": 7882,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -202049,7 +202197,7 @@
     "title": "GGST2.0➤Rank 2nd JOHNNY / ジョニー [ Kazam ] vs Rank 4th VENOM / ヴェノム [ Lasagna Stinger ] Guilty Gear",
     "publishedAt": "2026-05-17T03:00:39Z",
     "durationSec": 867,
-    "viewCount": 3244,
+    "viewCount": 3245,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -205595,7 +205743,7 @@
     "title": "GGST 2.00 ▰ Tyurara (#1 Ranked Ky) vs TY (#1 Ranked Chipp). High Level Gameplay",
     "publishedAt": "2026-05-14T07:00:22Z",
     "durationSec": 504,
-    "viewCount": 12061,
+    "viewCount": 12062,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -205791,7 +205939,7 @@
     "title": "GGST | HOS1NO (Goldlewis) VS STEVEN (Sol Badguy) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-05-14T03:00:47Z",
     "durationSec": 591,
-    "viewCount": 2133,
+    "viewCount": 2134,
     "season": 5,
     "patch": "2.01",
     "sides": [
@@ -206183,7 +206331,7 @@
     "title": "GGST High Level Gameplay | #2 RANKED JOHNNY (Kazam) vs #2 RANKED FAUST (Odriguy)",
     "publishedAt": "2026-05-13T19:36:36Z",
     "durationSec": 501,
-    "viewCount": 495,
+    "viewCount": 496,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -206967,7 +207115,7 @@
     "title": "GGST | DN7 (Jam) VS Gobou (Venom) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-05-13T03:00:27Z",
     "durationSec": 413,
-    "viewCount": 2525,
+    "viewCount": 2526,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -207016,7 +207164,7 @@
     "title": "GGST | Hazen (Happy Chaos) VS SQ (Ramlethal) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-05-13T03:00:12Z",
     "durationSec": 391,
-    "viewCount": 1911,
+    "viewCount": 1912,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -207114,7 +207262,7 @@
     "title": "GGST 2.00 ▰ slykatari (#1 Ranked Slayer) vs Pedrito (#3 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-05-13T02:00:17Z",
     "durationSec": 832,
-    "viewCount": 8606,
+    "viewCount": 8607,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -208488,7 +208636,7 @@
     "title": "GGST 2.00 ▰ Ame (#1 Ranked Unika) vs Papel (#2 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-05-12T01:00:17Z",
     "durationSec": 976,
-    "viewCount": 10438,
+    "viewCount": 10436,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -210253,7 +210401,7 @@
     "title": "GGST High Level Gameplay | #3 RANKED CHIPP (UzQueen) vs HIGH RANK LUCY (shiyo ichiichi)",
     "publishedAt": "2026-05-10T00:54:59Z",
     "durationSec": 272,
-    "viewCount": 1101,
+    "viewCount": 1102,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -210694,7 +210842,7 @@
     "title": "GGST2.0➤Rank 1st Bridget / ブリジット [ Daydreamer ] vs Rank 2nd LEO / レオ [ UMISHO ] Guilty Gear Strive",
     "publishedAt": "2026-05-09T13:00:41Z",
     "durationSec": 520,
-    "viewCount": 1313,
+    "viewCount": 1314,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -211331,7 +211479,7 @@
     "title": "GGST2.0➤Rank 1st JOHNNY / ジョニー [ Johnny ] vs Rank 4th Ramlethal / ラムレザル [ TickleMonsterRam ]",
     "publishedAt": "2026-05-09T03:00:04Z",
     "durationSec": 354,
-    "viewCount": 2359,
+    "viewCount": 2360,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -212606,7 +212754,7 @@
     "title": "GGST High Level Gameplay | HIGH LEVEL FAUST (nage) vs HIGH RANK ZATO (tights)",
     "publishedAt": "2026-05-08T02:01:34Z",
     "durationSec": 463,
-    "viewCount": 843,
+    "viewCount": 844,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -213292,7 +213440,7 @@
     "title": "GGST2.0➤Rank 1st Bridget / ブリジット [ Nozomi Kirifuji ] vs Rank 2nd TESTAMENT / テスタメント [ iDom ]",
     "publishedAt": "2026-05-07T11:29:18Z",
     "durationSec": 374,
-    "viewCount": 774,
+    "viewCount": 773,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -214223,7 +214371,7 @@
     "title": "GGST2.0➤Rank TOP JOHNNY / ジョニー [ Okay_1 ] vs Rank 1st SLAYER / スレイヤー [ mixyous ] Guilty Gear Strive",
     "publishedAt": "2026-05-06T09:01:07Z",
     "durationSec": 885,
-    "viewCount": 4465,
+    "viewCount": 4464,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -216038,7 +216186,7 @@
     "title": "GGST2.0➤Rank 2nd TESTAMENT / テスタメント [ MARON/マロン ] vs Rank 8th JAM / 紗夢 [ EGO|DN7 ] GGST2.0",
     "publishedAt": "2026-05-04T12:30:33Z",
     "durationSec": 420,
-    "viewCount": 2200,
+    "viewCount": 2202,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -218587,7 +218735,7 @@
     "title": "GGST 2.00 ▰ Tyurara (#2 Ranked Sin) vs Maron (#3 Ranked Testament). High Level Gameplay",
     "publishedAt": "2026-05-02T07:00:00Z",
     "durationSec": 764,
-    "viewCount": 10025,
+    "viewCount": 10026,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -219029,7 +219177,7 @@
     "title": "GGST 2.00 ▰ Tatuma (#1 Ranked Sol) vs Doram (#1 Ranked Unika). High Level Gameplay",
     "publishedAt": "2026-05-02T01:00:00Z",
     "durationSec": 601,
-    "viewCount": 26278,
+    "viewCount": 26271,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -224476,7 +224624,7 @@
     "title": "GGST2.0➤Rank 1st JOHNNY / ジョニー [ Johnny ] vs Rank 4th Ramlethal / ラムレザル [ TickleMonsterRam ]",
     "publishedAt": "2026-04-28T11:00:04Z",
     "durationSec": 739,
-    "viewCount": 5038,
+    "viewCount": 5039,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -224771,7 +224919,7 @@
     "title": "GGST | Yoble (Faust) VS Gobou (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-28T03:00:33Z",
     "durationSec": 459,
-    "viewCount": 4526,
+    "viewCount": 4527,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -225115,7 +225263,7 @@
     "title": "GGST 2.00 ▰ Verix (#1 Ranked Nagoriyuki) vs Zando (#1 Ranked Chipp). High Level Gameplay",
     "publishedAt": "2026-04-27T21:00:00Z",
     "durationSec": 678,
-    "viewCount": 14058,
+    "viewCount": 14062,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -225901,7 +226049,7 @@
     "title": "GGST2.0➤Rank 1st SOL / ソル [ tutuma ] vs Rank 1st UNIKA / ユニカ [ doram ] Guilty Gear Strive",
     "publishedAt": "2026-04-27T11:00:20Z",
     "durationSec": 597,
-    "viewCount": 8026,
+    "viewCount": 8029,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -226048,7 +226196,7 @@
     "title": "GGST2.0➤Rank 1st TESTAMENT / テスタメント [ MARON/マロン ] vs Rank 2nd A.B.A / アバ [ Beshh00 ] Guilty Gear",
     "publishedAt": "2026-04-27T09:00:29Z",
     "durationSec": 418,
-    "viewCount": 2801,
+    "viewCount": 2802,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -226097,7 +226245,7 @@
     "title": "GGST 2.00 ▰ Omn (#1 Ranked Lucy) vs Beshh00 (#2 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2026-04-27T07:00:00Z",
     "durationSec": 569,
-    "viewCount": 66780,
+    "viewCount": 66782,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -226293,7 +226441,7 @@
     "title": "GGST | Marron (testament) VS Beshh00 (ABA) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-27T03:00:35Z",
     "durationSec": 376,
-    "viewCount": 2336,
+    "viewCount": 2337,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -226441,7 +226589,7 @@
     "title": "GGST 2.00 ▰ Gobou (#1 Ranked Jam) vs Doram (#2 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-04-26T23:00:14Z",
     "durationSec": 465,
-    "viewCount": 18457,
+    "viewCount": 18460,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -227274,7 +227422,7 @@
     "title": "GGST2.0➤Rank 2nd POTEMKIN / ポチョムキン [ Yato_mkin* ] vs Rank 3rd ANJI / 闇慈 [ Jiro ] Guilty Gear Strive",
     "publishedAt": "2026-04-26T11:00:37Z",
     "durationSec": 346,
-    "viewCount": 2402,
+    "viewCount": 2403,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -228893,7 +229041,7 @@
     "title": "GGST 2.00 ▰ Tsuchiya (#1 Ranked Millia) vs DarkNecro (#5 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2026-04-25T07:00:00Z",
     "durationSec": 546,
-    "viewCount": 11566,
+    "viewCount": 11568,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -230419,7 +230567,7 @@
     "title": "GGST | Gobou (Jam) VS Beshh00 (ABA) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-24T03:00:28Z",
     "durationSec": 364,
-    "viewCount": 4046,
+    "viewCount": 4047,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -231353,7 +231501,7 @@
     "title": "GGST 2.00 ▰ RedDitto (#1 Ranked Ramlethal) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-04-23T11:05:04Z",
     "durationSec": 620,
-    "viewCount": 22300,
+    "viewCount": 22308,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -232138,7 +232286,7 @@
     "title": "GGST2.0➤Rank 1st BEDMNA? / ベッドマン [ Carbattery ] vs Rank 1st JAM / 紗夢 [ RYUUUUUUJINNNN!! ]",
     "publishedAt": "2026-04-22T13:00:35Z",
     "durationSec": 413,
-    "viewCount": 2871,
+    "viewCount": 2872,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -232580,7 +232728,7 @@
     "title": "GGST 2.00 ▰ ACNO (#2 Ranked Jam) vs Shangbadung (#4 Ranked Baiken). High Level Gameplay",
     "publishedAt": "2026-04-22T03:00:00Z",
     "durationSec": 587,
-    "viewCount": 14843,
+    "viewCount": 14844,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -233119,7 +233267,7 @@
     "title": "GGST High Level Gameplay | HIGH LEVEL NAGORIYUKI (Hotashi) vs HIGH RANK CHIPP (Marvelo)",
     "publishedAt": "2026-04-21T23:14:19Z",
     "durationSec": 337,
-    "viewCount": 1520,
+    "viewCount": 1521,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -234970,7 +235118,7 @@
     "title": "GGST2.0➤Rank 1st Ramlethal / ラムレザル [ RedDitto ] vs Rank 1st Bridget / ブリジット [ Nozomi Kirifuji ]",
     "publishedAt": "2026-04-21T10:39:59Z",
     "durationSec": 457,
-    "viewCount": 6836,
+    "viewCount": 6837,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -235412,7 +235560,7 @@
     "title": "GGST 2.00 ▰ Komekome (#1 Ranked Asuka) vs FAB (#4 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2026-04-21T03:00:00Z",
     "durationSec": 708,
-    "viewCount": 10412,
+    "viewCount": 10414,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -236248,7 +236396,7 @@
     "title": "GGST2.0➤Rank 1st SLAYER / スレイヤー [ Carl Culver‘s ] vs Rank 5th KY / カイ [ EL MAZA ] Guilty Gear Strive",
     "publishedAt": "2026-04-20T11:01:19Z",
     "durationSec": 450,
-    "viewCount": 3043,
+    "viewCount": 3044,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -236983,7 +237131,7 @@
     "title": "GGST High Level Gameplay | TOP BAIKEN (IndoorTurtle) vs CHIPP (Equisdeneutro)",
     "publishedAt": "2026-04-19T16:11:19Z",
     "durationSec": 353,
-    "viewCount": 759,
+    "viewCount": 758,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -237477,7 +237625,7 @@
     "title": "GGST | kouhide (Giovanna) VS seisei (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-19T04:00:43Z",
     "durationSec": 326,
-    "viewCount": 5337,
+    "viewCount": 5338,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -237722,7 +237870,7 @@
     "title": "GGST 2.00 ▰ Peluna (#1 Ranked Dizzy) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-04-19T00:00:00Z",
     "durationSec": 514,
-    "viewCount": 16934,
+    "viewCount": 16935,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -237869,7 +238017,7 @@
     "title": "GGST 2.00 ▰ Mixyous (#1 Ranked Slayer) vs Dany (#5 Ranked Ky). High Level Gameplay",
     "publishedAt": "2026-04-18T20:00:00Z",
     "durationSec": 448,
-    "viewCount": 22859,
+    "viewCount": 22862,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -239242,7 +239390,7 @@
     "title": "GGST 2.00 ▰ Andross (#1 Ranked Potemkin) vs Setchi (#4 Ranked Zato). High Level Gameplay",
     "publishedAt": "2026-04-17T19:00:00Z",
     "durationSec": 530,
-    "viewCount": 8551,
+    "viewCount": 8552,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -243561,7 +243709,7 @@
     "title": "GGST 2.00 ▰ Jack (#3 Ranked Happy Chaos) vs Courier Six (TOP Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-04-14T15:08:27Z",
     "durationSec": 382,
-    "viewCount": 18201,
+    "viewCount": 18202,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -245426,7 +245574,7 @@
     "title": "GGST 2.00 ▰ Yamamoto (#1 Ranked Elphelt) vs Seisei (#2 Ranked Jam). High Level Gameplay",
     "publishedAt": "2026-04-13T07:00:00Z",
     "durationSec": 357,
-    "viewCount": 29399,
+    "viewCount": 29398,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -246360,7 +246508,7 @@
     "title": "GGST 2.00 ▰ Kayos (#2 Ranked Jam) vs Andross (TOP Ranked Leo). High Level Gameplay",
     "publishedAt": "2026-04-12T12:30:55Z",
     "durationSec": 757,
-    "viewCount": 14059,
+    "viewCount": 14058,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -246899,7 +247047,7 @@
     "title": "GGST 2.00 ▰ Hoshanon (#2 Ranked Sin) vs Jack (TOP Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-04-12T01:30:00Z",
     "durationSec": 438,
-    "viewCount": 19859,
+    "viewCount": 19858,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -247242,7 +247390,7 @@
     "title": "GGST 2.00 ▰ Kayos (#1 Ranked Jam) vs Willyrex (TOP Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-04-11T21:30:00Z",
     "durationSec": 325,
-    "viewCount": 18846,
+    "viewCount": 18847,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -247635,7 +247783,7 @@
     "title": "GGST2.0➤Rank 5th KY / カイ [ TYURARA/ちゅらら ] vs Rank 6th JAM / 紗夢 [ YAMAMOTO/山本 ] Guilty Gear",
     "publishedAt": "2026-04-11T13:10:20Z",
     "durationSec": 390,
-    "viewCount": 11658,
+    "viewCount": 11659,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -248371,7 +248519,7 @@
     "title": "GGST 2.00 ▰ Black Cat (#3 Ranked A.B.A) vs Sasaki (TOP Ranked Giovanna). High Level Gameplay",
     "publishedAt": "2026-04-11T00:00:00Z",
     "durationSec": 334,
-    "viewCount": 21945,
+    "viewCount": 21944,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -248469,7 +248617,7 @@
     "title": "GGST High Level Gameplay | TOP DIZZY (Daiji) vs SOL (nojima)",
     "publishedAt": "2026-04-10T20:26:57Z",
     "durationSec": 224,
-    "viewCount": 1034,
+    "viewCount": 1035,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -249108,7 +249256,7 @@
     "title": "GGST | AZESUKE (May) VS DN7 (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-10T13:30:52Z",
     "durationSec": 331,
-    "viewCount": 8338,
+    "viewCount": 8337,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -249402,7 +249550,7 @@
     "title": "GGST 2.00 ▰ Baaru (Jam) vs Kim (TOP Ranked Chipp). High Level Gameplay",
     "publishedAt": "2026-04-10T11:08:24Z",
     "durationSec": 364,
-    "viewCount": 9690,
+    "viewCount": 9691,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -249745,7 +249893,7 @@
     "title": "GGST 2.00 ▰ Yamamoto (#1 Ranked Elphelt) vs Komekome (#5 Ranked Asuka). High Level Gameplay",
     "publishedAt": "2026-04-10T05:00:00Z",
     "durationSec": 442,
-    "viewCount": 16032,
+    "viewCount": 16030,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -249990,7 +250138,7 @@
     "title": "GGST | Nyan (Dizzy) VS DN7 (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-10T03:49:31Z",
     "durationSec": 410,
-    "viewCount": 22324,
+    "viewCount": 22322,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -251019,7 +251167,7 @@
     "title": "GGST | Ichika (Unika) VS Izumos Lightning (Jam) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-04-09T14:49:27Z",
     "durationSec": 452,
-    "viewCount": 44626,
+    "viewCount": 44627,
     "season": 5,
     "patch": "2.00",
     "sides": [
@@ -253913,7 +254061,7 @@
     "title": "GGST ▰ Doram (#1 Ranked Unika) vs SnowFight Bard (#1 Ranked Jack-O). High Level Gameplay",
     "publishedAt": "2026-04-06T07:00:00Z",
     "durationSec": 471,
-    "viewCount": 6706,
+    "viewCount": 6705,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -258571,7 +258719,7 @@
     "title": "GGST ▰ Phaxy (#1 Ranked Testament) vs Uwabami (#2 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2026-04-01T23:32:10Z",
     "durationSec": 562,
-    "viewCount": 11290,
+    "viewCount": 11291,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -269261,7 +269409,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Nom (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-03-22T01:00:00Z",
     "durationSec": 391,
-    "viewCount": 3253,
+    "viewCount": 3254,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -276916,7 +277064,7 @@
     "title": "GGST ▰ Tonsqi (#1 Ranked Ky) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2026-03-14T19:00:00Z",
     "durationSec": 613,
-    "viewCount": 4746,
+    "viewCount": 4745,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -287217,7 +287365,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs Dabohaze (#1 Ranked Axl). High Level Gameplay",
     "publishedAt": "2026-03-03T01:00:00Z",
     "durationSec": 527,
-    "viewCount": 4199,
+    "viewCount": 4200,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -288757,7 +288905,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs Tatuma (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-02-27T13:14:58Z",
     "durationSec": 904,
-    "viewCount": 15143,
+    "viewCount": 15141,
     "season": 4,
     "patch": "1.52",
     "sides": [
@@ -291311,7 +291459,7 @@
     "title": "GGST➤Rank 6th HappyChaos / ケイオス [ DALMATIANMINAMI/ダルメシアン南島 ] vs Rank 1st Axl / アクセル [ TAPOHAZE/タポハゼ]",
     "publishedAt": "2026-02-23T09:23:46Z",
     "durationSec": 541,
-    "viewCount": 816,
+    "viewCount": 817,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -292635,7 +292783,7 @@
     "title": "GGST ▰ Joe Brownie (#2 Ranked Jack-O) vs BjDenim (#5 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2026-02-20T08:00:00Z",
     "durationSec": 363,
-    "viewCount": 3197,
+    "viewCount": 3196,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -293176,7 +293324,7 @@
     "title": "GGST ▰ Tiger_Pop (#1 Ranked A.B.A) vs Carbattery (#2 Ranked Bedman). High Level Gameplay",
     "publishedAt": "2026-02-19T07:00:00Z",
     "durationSec": 858,
-    "viewCount": 6568,
+    "viewCount": 6569,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -293863,7 +294011,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Chipp) vs Zaye (#2 Ranked Lucy). High Level Gameplay",
     "publishedAt": "2026-02-18T07:00:00Z",
     "durationSec": 750,
-    "viewCount": 5435,
+    "viewCount": 5437,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -294157,7 +294305,7 @@
     "title": "GGST ▰ Mixyous (#1 Ranked Slayer) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-02-17T13:39:33Z",
     "durationSec": 709,
-    "viewCount": 8438,
+    "viewCount": 8440,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -310205,7 +310353,7 @@
     "title": "GGST➤Rank 3rd SLAYER / スレイヤー [ mixyous ] vs Rank 3rd Goldlewis / ゴールドルイス [ NBNHMR ] Guilty Gear",
     "publishedAt": "2026-01-22T11:00:43Z",
     "durationSec": 427,
-    "viewCount": 1224,
+    "viewCount": 1225,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -316482,7 +316630,7 @@
     "title": "GGST ▰ Verix (#1 Ranked Nagoriyuki) vs Raf (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2026-01-09T14:30:31Z",
     "durationSec": 379,
-    "viewCount": 6890,
+    "viewCount": 6891,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -317266,7 +317414,7 @@
     "title": "GGST | KingAfrica4 (Jack O) VS Hotashi (Nagoriyuki) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2026-01-08T03:00:40Z",
     "durationSec": 332,
-    "viewCount": 695,
+    "viewCount": 696,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -318197,7 +318345,7 @@
     "title": "GGST ▰ Tsuchiya (#1 Ranked Millia) vs Yamamoto (#1 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2026-01-06T11:00:06Z",
     "durationSec": 624,
-    "viewCount": 22254,
+    "viewCount": 22253,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -318344,7 +318492,7 @@
     "title": "GGST ▰ Tiger_Pop (#1 Ranked A.B.A) vs Rox (#1 Ranked Bridget). High Level Gameplay",
     "publishedAt": "2026-01-06T03:00:48Z",
     "durationSec": 760,
-    "viewCount": 10652,
+    "viewCount": 10653,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -320355,7 +320503,7 @@
     "title": "GGST ▰ Mixyous (#1 Ranked Slayer) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2026-01-02T18:24:30Z",
     "durationSec": 604,
-    "viewCount": 10947,
+    "viewCount": 10951,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -324916,7 +325064,7 @@
     "title": "GGST ▰ Yamamoto (#1 Ranked Elphelt) vs COCO (#2 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2025-12-25T19:00:08Z",
     "durationSec": 317,
-    "viewCount": 9674,
+    "viewCount": 9675,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -325504,7 +325652,7 @@
     "title": "GGST ▰ RedIAmNot (#1 Ranked Goldlewis) vs UMISHO (#1 Ranked Chipp). High Level Gameplay",
     "publishedAt": "2025-12-24T07:00:29Z",
     "durationSec": 963,
-    "viewCount": 4492,
+    "viewCount": 4494,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -327073,7 +327221,7 @@
     "title": "GGST ▰ Rox (#1 Ranked Bridget) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2025-12-21T07:01:00Z",
     "durationSec": 381,
-    "viewCount": 16603,
+    "viewCount": 16607,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -329133,7 +329281,7 @@
     "title": "GGST ▰ Zaye (#1 Ranked Lucy) vs Peluna (#1 Ranked Dizzy). High Level Gameplay",
     "publishedAt": "2025-12-16T23:00:33Z",
     "durationSec": 504,
-    "viewCount": 175733,
+    "viewCount": 175850,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -331240,7 +331388,7 @@
     "title": "GGST➤Rank 1st AXL / アクセル [ Kidney Slicer ] vs Rank 2nd SLAYER / スレイヤー [ 3BATS ] Guilty Gear Strive",
     "publishedAt": "2025-12-14T09:41:44Z",
     "durationSec": 740,
-    "viewCount": 1647,
+    "viewCount": 1649,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -332122,7 +332270,7 @@
     "title": "GGST ▰ Andross (#1 Ranked Potemkin) vs Carbattery (#1 Ranked Bedman). High Level Gameplay",
     "publishedAt": "2025-12-12T11:00:13Z",
     "durationSec": 601,
-    "viewCount": 4256,
+    "viewCount": 4257,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -333103,7 +333251,7 @@
     "title": "GGST ▰ Gobou (#1 Ranked Asuka) vs Daru (#1 Ranked I-No). High Level Gameplay",
     "publishedAt": "2025-12-10T19:30:07Z",
     "durationSec": 326,
-    "viewCount": 9910,
+    "viewCount": 9909,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -333887,7 +334035,7 @@
     "title": "GGST ▰ Nub (#1 Ranked Ky) vs Jack (#3 Ranked Sol). High Level Gameplay",
     "publishedAt": "2025-12-09T14:30:34Z",
     "durationSec": 789,
-    "viewCount": 8546,
+    "viewCount": 8545,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -345670,7 +345818,7 @@
     "title": "GGST | Peluna (Dizzy) VS PalmTopTiger (Ramlethal) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2025-11-20T03:00:46Z",
     "durationSec": 411,
-    "viewCount": 919,
+    "viewCount": 920,
     "season": 4,
     "patch": "1.51",
     "sides": [
@@ -367298,7 +367446,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs Nage (#1 Ranked Faust). High Level Gameplay",
     "publishedAt": "2025-10-16T07:00:45Z",
     "durationSec": 715,
-    "viewCount": 9213,
+    "viewCount": 9219,
     "season": 4,
     "patch": "1.50",
     "sides": [
@@ -371431,7 +371579,7 @@
     "title": "GGST➤Rank 1st LOCY / ルーシー [ Choomba ] vs Rank 1st HappyChaos / ケイオス [ Jack ]",
     "publishedAt": "2025-10-09T11:01:08Z",
     "durationSec": 401,
-    "viewCount": 6635,
+    "viewCount": 6636,
     "season": 4,
     "patch": "1.50",
     "sides": [
@@ -371923,7 +372071,7 @@
     "title": "GGST ▰ Hagyara (#1 Ranked Jack-O) vs Komekome (#2 Ranked Unika). High Level Gameplay",
     "publishedAt": "2025-10-08T23:36:15Z",
     "durationSec": 703,
-    "viewCount": 15469,
+    "viewCount": 15470,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -372903,7 +373051,7 @@
     "title": "GGST ▰ Andross (#1 Ranked Potemkin) vs rTsuku (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2025-10-07T14:40:27Z",
     "durationSec": 537,
-    "viewCount": 6689,
+    "viewCount": 6690,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -376286,7 +376434,7 @@
     "title": "GGST ▰ Beshh00 (#1 Ranked A.B.A) vs Yuu (#3 Ranked May). High Level Gameplay",
     "publishedAt": "2025-10-02T12:22:23Z",
     "durationSec": 640,
-    "viewCount": 15249,
+    "viewCount": 15250,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -378835,7 +378983,7 @@
     "title": "GGST ▰ Lakey (#1 Ranked Baiken) vs Hazen (TOP Ranked Sin). High Level Gameplay",
     "publishedAt": "2025-09-28T23:00:35Z",
     "durationSec": 609,
-    "viewCount": 26495,
+    "viewCount": 26496,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -382949,7 +383097,7 @@
     "title": "GGST ▰ Zaye (#1 Ranked Lucy) vs Cloned (#4 Ranked Slayer). High Level Gameplay",
     "publishedAt": "2025-09-23T15:00:45Z",
     "durationSec": 439,
-    "viewCount": 38244,
+    "viewCount": 38249,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -383537,7 +383685,7 @@
     "title": "GGST ▰ Gobou (#1 Ranked Asuka) vs Beshh00 (#1 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2025-09-22T19:00:49Z",
     "durationSec": 1169,
-    "viewCount": 47269,
+    "viewCount": 47270,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -383978,7 +384126,7 @@
     "title": "GGST ▰ Zaye (#1 Ranked Lucy) vs iDom (#4 Ranked Testament). High Level Gameplay",
     "publishedAt": "2025-09-22T03:00:52Z",
     "durationSec": 701,
-    "viewCount": 13073,
+    "viewCount": 13072,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -386528,7 +386676,7 @@
     "title": "GGST ▰ Nage (#1 Ranked Faust) vs Yamamoto (#2 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2025-09-18T07:00:00Z",
     "durationSec": 406,
-    "viewCount": 18376,
+    "viewCount": 18377,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -392614,7 +392762,7 @@
     "title": "GGST ▰ Leffen (#2 Ranked Chaos) vs Totsubunger (#4 Ranked Sol). High Level Gameplay",
     "publishedAt": "2025-09-09T23:00:48Z",
     "durationSec": 587,
-    "viewCount": 5348,
+    "viewCount": 5345,
     "season": 4,
     "patch": "1.49",
     "sides": [
@@ -397785,7 +397933,7 @@
     "title": "GGST ▰ Razzo (#1 Ranked Lucy) vs Papple (#5 Ranked Faust). High Level Gameplay",
     "publishedAt": "2025-09-06T07:00:24Z",
     "durationSec": 360,
-    "viewCount": 3632,
+    "viewCount": 3631,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -400043,7 +400191,7 @@
     "title": "Guilty Gear Strive Kizzie Kay Unika VS Stankboys Lucy High Level Gameplay",
     "publishedAt": "2025-09-02T18:00:16Z",
     "durationSec": 372,
-    "viewCount": 388,
+    "viewCount": 390,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -400681,7 +400829,7 @@
     "title": "GGST ▰ Jonathan Tene (#1 Ranked Zato) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2025-09-02T03:00:18Z",
     "durationSec": 314,
-    "viewCount": 13446,
+    "viewCount": 13447,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -401861,7 +402009,7 @@
     "title": "GGST➤Rank 1st Bridget / ブリジット [ Riburi ] vs Rank 1st LUCY / ルーシー [ Xion ] GuiltyGear Strive",
     "publishedAt": "2025-08-31T13:00:59Z",
     "durationSec": 525,
-    "viewCount": 3280,
+    "viewCount": 3279,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -403285,7 +403433,7 @@
     "title": "GGST ▰ Jack (#1 Ranked Happy Chaos) vs Dany (#1 Ranked Ky). High Level Gameplay",
     "publishedAt": "2025-08-29T21:00:57Z",
     "durationSec": 822,
-    "viewCount": 23104,
+    "viewCount": 23105,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -405692,7 +405840,7 @@
     "title": "GGST ▰ Symphuukai (#1 Ranked Unika) vs UMISHO (#2 Ranked Sol). High Level Gameplay",
     "publishedAt": "2025-08-27T15:12:58Z",
     "durationSec": 291,
-    "viewCount": 20498,
+    "viewCount": 20493,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -406329,7 +406477,7 @@
     "title": "GGST ▰ Dany (#1 Ranked Ky) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2025-08-26T18:01:02Z",
     "durationSec": 481,
-    "viewCount": 18910,
+    "viewCount": 18909,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -406427,7 +406575,7 @@
     "title": "GGST ▰ Realize [UMISHO?] (#1 Ranked Lucy) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2025-08-26T14:30:32Z",
     "durationSec": 460,
-    "viewCount": 21003,
+    "viewCount": 21009,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -407556,7 +407704,7 @@
     "title": "GGST ▰ Peluna (#1 Ranked Dizzy) vs Totsubunger (#1 Ranked May). High Level Gameplay",
     "publishedAt": "2025-08-25T09:00:43Z",
     "durationSec": 570,
-    "viewCount": 28098,
+    "viewCount": 28099,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -408046,7 +408194,7 @@
     "title": "GGST ▰ Tiger_Pop (#1 Ranked Happy Chaos) vs Verix (#1 Ranked Nagoriyuki). High Level Gameplay",
     "publishedAt": "2025-08-25T00:00:08Z",
     "durationSec": 325,
-    "viewCount": 19483,
+    "viewCount": 19481,
     "season": 4,
     "patch": "1.48",
     "sides": [
@@ -411528,7 +411676,7 @@
     "title": "GGST➤Rank 1st HappyChaos / ケイオス [ Hazen ] vs Rank 1st Jack-O' /ジャックオー [ KingAfrica ] Guilty Gear",
     "publishedAt": "2025-08-20T12:37:16Z",
     "durationSec": 367,
-    "viewCount": 7591,
+    "viewCount": 7593,
     "season": 4,
     "patch": "1.47",
     "sides": [
@@ -412312,7 +412460,7 @@
     "title": "GGST | cgm (Testament) VS Beshh00 (ABA) | Guilty Gear Strive High level gameplay",
     "publishedAt": "2025-08-19T03:00:46Z",
     "durationSec": 633,
-    "viewCount": 4280,
+    "viewCount": 4281,
     "season": 4,
     "patch": "1.47",
     "sides": [
@@ -427216,7 +427364,7 @@
     "title": "GGST ▰ WiFi warrior (#2 Ranked Axl) vs Koa (#2 Ranked A.B.A). High Level Gameplay",
     "publishedAt": "2025-07-24T02:18:30Z",
     "durationSec": 459,
-    "viewCount": 10521,
+    "viewCount": 10522,
     "season": 4,
     "patch": "1.47",
     "sides": [
@@ -437812,7 +437960,7 @@
     "title": "GGST ▰ Sgt.Frogger (#1 Ranked Elphelt) vs TechAMEK (#5 Ranked Unika). High Level Gameplay",
     "publishedAt": "2025-07-04T10:49:10Z",
     "durationSec": 318,
-    "viewCount": 18110,
+    "viewCount": 18112,
     "season": 4,
     "patch": "1.47",
     "sides": [
@@ -438792,7 +438940,7 @@
     "title": "GGST ▰ Slash (#1 Ranked May) vs Crillou (#1 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2025-07-02T08:51:17Z",
     "durationSec": 557,
-    "viewCount": 21731,
+    "viewCount": 21730,
     "season": 4,
     "patch": "1.47",
     "sides": [
@@ -460430,7 +460578,7 @@
     "title": "GGST➤Rank 5th Axl / アクセル [ TAPOHAZE/タポハゼ ] vs Day 2 UNIKA / ユニカ [ DALMATIANMINAMIJIMA/ダルメシアン南島 ]",
     "publishedAt": "2025-05-29T03:01:00Z",
     "durationSec": 497,
-    "viewCount": 2388,
+    "viewCount": 2389,
     "season": 4,
     "patch": "1.46",
     "sides": [
@@ -474796,7 +474944,7 @@
     "title": "GGST ▰ Daru (#1 Ranked I-No) vs El Maza | Dany (#2 Ranked Sin). High Level Gameplay",
     "publishedAt": "2025-05-12T21:06:47Z",
     "durationSec": 488,
-    "viewCount": 8064,
+    "viewCount": 8065,
     "season": 4,
     "patch": "1.45",
     "sides": [
@@ -480338,7 +480486,7 @@
     "title": "GGST➤Rank 4th FAUST / ファウスト [ Leo ] vs Rank 1st HappyChaos / ケイオス [ DALMATIANMINAMIJIMA ]",
     "publishedAt": "2025-05-04T09:00:45Z",
     "durationSec": 848,
-    "viewCount": 4166,
+    "viewCount": 4167,
     "season": 4,
     "patch": "1.45",
     "sides": [
@@ -533549,7 +533697,7 @@
     "title": "GGST ▰ Verix (#1 Ranked Nagoriyuki) vs CUENCA5 (#4 Ranked I-No). High Level Gameplay",
     "publishedAt": "2025-02-26T03:00:26Z",
     "durationSec": 309,
-    "viewCount": 4239,
+    "viewCount": 4241,
     "season": 4,
     "patch": "1.43",
     "sides": [
@@ -565693,7 +565841,7 @@
     "title": "GGST➤Rank 1st Bridget / ブリジット [ MOKEMOKE/もけもけ ] vs Rank TOP DIZZY / ディズィー [ MAKKIi/まっきぃ ]",
     "publishedAt": "2025-01-10T03:00:17Z",
     "durationSec": 389,
-    "viewCount": 17018,
+    "viewCount": 17019,
     "season": 4,
     "patch": "1.43",
     "sides": [
@@ -567606,7 +567754,7 @@
     "title": "GGST ▰ WALTER (#1 Ranked Millia) vs Digblig (#4 Ranked Bridget). High Level Gameplay",
     "publishedAt": "2025-01-06T09:25:28Z",
     "durationSec": 557,
-    "viewCount": 10046,
+    "viewCount": 10045,
     "season": 4,
     "patch": "1.43",
     "sides": [
@@ -598568,7 +598716,7 @@
     "title": "GGST ▰ NITRONY (#1 Ranked Jack-O) vs Ame (#1 Ranked Elphelt). High Level Gameplay",
     "publishedAt": "2024-11-25T10:09:39Z",
     "durationSec": 690,
-    "viewCount": 64148,
+    "viewCount": 64152,
     "season": 4,
     "patch": "1.41",
     "sides": [
@@ -609263,7 +609411,7 @@
     "title": "GGST ▰ ITH (#1 Ranked Baiken) vs Kazam (#4 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2024-11-13T14:29:58Z",
     "durationSec": 283,
-    "viewCount": 9955,
+    "viewCount": 9954,
     "season": 4,
     "patch": "1.40",
     "sides": [
@@ -612844,7 +612992,7 @@
     "title": "GGST ▰ Kayos (#1 Ranked Dizzy) vs Andross (#1 Ranked Potemkin). High Level Gameplay",
     "publishedAt": "2024-11-09T01:13:54Z",
     "durationSec": 473,
-    "viewCount": 78964,
+    "viewCount": 78973,
     "season": 4,
     "patch": "1.40",
     "sides": [
@@ -654845,7 +654993,7 @@
     "title": "GGST ▰ Sgt.Frogger (#2 Ranked Elphelt) vs Naru (#3 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2024-09-06T19:41:29Z",
     "durationSec": 573,
-    "viewCount": 5255,
+    "viewCount": 5254,
     "season": 3,
     "patch": "1.39",
     "sides": [
@@ -658511,7 +658659,7 @@
     "title": "GGST ▰ Razzo (#4 Ranked Slayer) vs Vanswarm (TOP Ranked Millia). High Level Gameplay",
     "publishedAt": "2024-09-02T11:01:29Z",
     "durationSec": 286,
-    "viewCount": 5359,
+    "viewCount": 5360,
     "season": 3,
     "patch": "1.39",
     "sides": [
@@ -670272,7 +670420,7 @@
     "title": "GGST ▰ Tsuboi (#3 Ranked Chipp) vs Dabohaze (#4 Ranked Axl). High Level Gameplay",
     "publishedAt": "2024-08-18T10:18:23Z",
     "durationSec": 687,
-    "viewCount": 4906,
+    "viewCount": 4907,
     "season": 3,
     "patch": "1.39",
     "sides": [
@@ -692312,7 +692460,7 @@
     "title": "GGST ▰ Winty Guitar (#1 Ranked Baiken) vs VOID (#5 Ranked Happy Chaos). High Level Gameplay",
     "publishedAt": "2024-07-22T00:59:33Z",
     "durationSec": 527,
-    "viewCount": 5361,
+    "viewCount": 5362,
     "season": 3,
     "patch": "1.38",
     "sides": [
@@ -714775,7 +714923,7 @@
     "title": "Guilty Gear Strive Mocchi Slayer VS Charuto Axl #guiltygear #guiltygearstrive #fgc #shorts",
     "publishedAt": "2024-06-26T18:56:08Z",
     "durationSec": 60,
-    "viewCount": 490,
+    "viewCount": 491,
     "season": 3,
     "patch": "1.37",
     "sides": [
@@ -716228,7 +716376,7 @@
     "title": "GGST ▰ Tsuboi (#5 Ranked Chipp) vs Umeso (TOP Ranked Slayer). High Level Gameplay",
     "publishedAt": "2024-06-25T19:39:57Z",
     "durationSec": 352,
-    "viewCount": 9495,
+    "viewCount": 9496,
     "season": 3,
     "patch": "1.37",
     "sides": [
@@ -721669,7 +721817,7 @@
     "title": "GGST ▰ Supernoon (#1 Ranked Bridget) vs Yata (TOP Ranked Slayer). High Level Gameplay",
     "publishedAt": "2024-06-20T19:14:40Z",
     "durationSec": 385,
-    "viewCount": 35222,
+    "viewCount": 35223,
     "season": 3,
     "patch": "1.37",
     "sides": [
@@ -744709,7 +744857,7 @@
     "title": "GGST ▰ UMISHO (Sol) vs HorHez (Leo). High Level Gameplay",
     "publishedAt": "2024-05-24T20:51:27Z",
     "durationSec": 511,
-    "viewCount": 7019,
+    "viewCount": 7020,
     "season": 3,
     "patch": "1.36",
     "sides": [
@@ -773568,7 +773716,7 @@
     "title": "GGST ▰ Gobou (A.B.A) vs Skyvault (Elphelt). High Level Gameplay",
     "publishedAt": "2024-04-05T14:12:01Z",
     "durationSec": 393,
-    "viewCount": 124049,
+    "viewCount": 124054,
     "season": 3,
     "patch": "1.36",
     "sides": [
@@ -795988,7 +796136,7 @@
     "title": "GGST ▰ NITRONY (#1 Ranked Giovanna) vs Resil (Bedman). High Level Gameplay",
     "publishedAt": "2024-02-21T03:00:16Z",
     "durationSec": 649,
-    "viewCount": 5310,
+    "viewCount": 5316,
     "season": 3,
     "patch": "1.34",
     "sides": [
@@ -797999,7 +798147,7 @@
     "title": "GGST ▰ Supernoon (#1 Ranked Bridget) vs RedDitto (#1 Ranked Ramlethal). High Level Gameplay",
     "publishedAt": "2024-02-15T03:00:04Z",
     "durationSec": 647,
-    "viewCount": 34158,
+    "viewCount": 34156,
     "season": 3,
     "patch": "1.34",
     "sides": [
@@ -800288,7 +800436,7 @@
     "title": "GGST ▰ CAFFEINE (#3 Ranked Jack-O) vs Gunso (TOP Ranked Johnny). High Level Gameplay",
     "publishedAt": "2024-02-11T03:00:39Z",
     "durationSec": 386,
-    "viewCount": 14844,
+    "viewCount": 14845,
     "season": 3,
     "patch": "1.34",
     "sides": [
@@ -816768,7 +816916,7 @@
     "title": "GGST➤ Rank 2nd ASUKA /飛鳥 [ GOBOU/御傍 ] vs Rank TOP ELPHELT /エルフェルト [ HappyGRJ ] Guilty Gear Strive",
     "publishedAt": "2024-01-13T13:00:35Z",
     "durationSec": 791,
-    "viewCount": 106714,
+    "viewCount": 106718,
     "season": 3,
     "patch": "1.34",
     "sides": [
@@ -856564,7 +856712,7 @@
     "title": "GGST ▰ UMISHO (#1 Ranked Sol) vs Kazam (#2 Ranked Johnny). High Level Gameplay",
     "publishedAt": "2023-10-31T16:00:21Z",
     "durationSec": 793,
-    "viewCount": 17818,
+    "viewCount": 17817,
     "season": 3,
     "patch": "1.31",
     "sides": [
@@ -897070,7 +897218,7 @@
     "title": "GGST ▰ Mocchi (Sol) vs Tegre (Potemkin). Guilty Gear Strive High Level Gameplay",
     "publishedAt": "2023-07-25T15:18:53Z",
     "durationSec": 438,
-    "viewCount": 5043,
+    "viewCount": 5045,
     "season": 2,
     "patch": "1.28",
     "sides": [
@@ -1028653,7 +1028801,7 @@
     "title": "GGST ▰ TY (#1 Ranked Giovanna) vs Mocchi (#2 Ranked Sol). Guilty Gear Strive",
     "publishedAt": "2022-09-11T16:07:59Z",
     "durationSec": 692,
-    "viewCount": 9849,
+    "viewCount": 9850,
     "season": 2,
     "patch": "1.21",
     "sides": [
@@ -1248216,7 +1248364,7 @@
     "title": "GGST ▰ ごーやーまん (#1 Ranked I-No) vs ゆずよし (May). Guilty Gear Strive",
     "publishedAt": "2021-10-10T14:00:24Z",
     "durationSec": 422,
-    "viewCount": 2988,
+    "viewCount": 2987,
     "season": 1,
     "patch": "1.09",
     "sides": [
@@ -1249373,7 +1249521,7 @@
     "title": "GGST ▰ ノリィ (Highest level Giovanna) vs 잉카자몽 (Sol). Guilty Gear Strive",
     "publishedAt": "2021-10-01T21:15:01Z",
     "durationSec": 693,
-    "viewCount": 3141,
+    "viewCount": 3142,
     "season": 1,
     "patch": "1.09",
     "sides": [
