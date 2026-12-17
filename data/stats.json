@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 26462,
+    "replays": 26494,
     "characters": 35,
-    "players": 6786,
+    "players": 6793,
     "byPatch": {
       "2020-04-18": 74,
       "2020-10-11": 3,
@@ -53,44 +53,44 @@
       "2.01": 1156,
       "2.02": 1547,
       "2.03": 1328,
-      "2.04": 169
+      "2.04": 201
     }
   },
   "characterUsage": {
-    "i-no": 1644,
-    "ragna-the-bloodedge": 128,
+    "ragna-the-bloodedge": 148,
+    "potemkin": 3289,
+    "johnny": 1504,
+    "zato-1": 1608,
+    "i-no": 1648,
+    "axl-low": 1783,
+    "sol-badguy": 3372,
+    "baiken": 1675,
+    "jam-kuradoberi": 692,
+    "unika": 762,
+    "faust": 1610,
+    "giovanna": 1936,
+    "venom": 874,
+    "ky-kiske": 2375,
+    "anji-mito": 1269,
+    "may": 1634,
+    "chipp-zanuff": 1661,
+    "ramlethal-valentine": 2234,
+    "queen-dizzy": 1038,
+    "bridget": 1213,
+    "lucy": 671,
+    "robo-ky": 514,
     "bedman": 1100,
-    "potemkin": 3284,
     "asuka-r": 1343,
-    "may": 1633,
     "testament": 1791,
-    "anji-mito": 1267,
-    "bridget": 1212,
     "slayer": 1647,
-    "faust": 1609,
     "nagoriyuki": 2608,
-    "axl-low": 1781,
-    "jam-kuradoberi": 688,
-    "sol-badguy": 3368,
     "sin-kiske": 955,
     "jack-o": 1280,
-    "zato-1": 1606,
     "aba": 1323,
-    "venom": 872,
-    "unika": 760,
-    "robo-ky": 513,
-    "baiken": 1673,
     "happy-chaos": 1796,
-    "lucy": 670,
-    "queen-dizzy": 1037,
     "leo-whitefang": 1585,
-    "ky-kiske": 2373,
-    "giovanna": 1933,
-    "ramlethal-valentine": 2232,
     "millia-rage": 1541,
-    "johnny": 1503,
     "elphelt-valentine": 1156,
-    "chipp-zanuff": 1660,
     "goldlewis-dickinson": 1533
   },
   "byPatchUsage": {
@@ -1386,40 +1386,40 @@
       "unika": 76
     },
     "2.04": {
-      "i-no": 10,
-      "ragna-the-bloodedge": 128,
+      "ragna-the-bloodedge": 148,
+      "potemkin": 23,
+      "johnny": 7,
+      "zato-1": 10,
+      "i-no": 14,
+      "axl-low": 10,
+      "sol-badguy": 23,
+      "baiken": 5,
+      "jam-kuradoberi": 13,
+      "unika": 8,
+      "faust": 3,
+      "giovanna": 4,
+      "venom": 11,
+      "ky-kiske": 3,
+      "anji-mito": 8,
+      "may": 8,
+      "chipp-zanuff": 2,
+      "ramlethal-valentine": 6,
+      "queen-dizzy": 7,
+      "bridget": 7,
+      "lucy": 2,
+      "robo-ky": 6,
       "bedman": 9,
-      "potemkin": 18,
       "asuka-r": 7,
-      "may": 7,
       "testament": 4,
-      "anji-mito": 6,
-      "bridget": 6,
       "slayer": 2,
-      "faust": 2,
       "nagoriyuki": 12,
-      "axl-low": 8,
-      "jam-kuradoberi": 9,
-      "sol-badguy": 19,
       "sin-kiske": 4,
       "jack-o": 7,
-      "zato-1": 8,
       "aba": 3,
-      "venom": 9,
-      "unika": 6,
-      "robo-ky": 5,
-      "baiken": 3,
       "happy-chaos": 13,
-      "lucy": 1,
-      "queen-dizzy": 6,
       "leo-whitefang": 5,
-      "ky-kiske": 1,
-      "giovanna": 1,
-      "ramlethal-valentine": 4,
       "millia-rage": 2,
-      "johnny": 6,
       "elphelt-valentine": 5,
-      "chipp-zanuff": 1,
       "goldlewis-dickinson": 1
     }
   },
@@ -1452,88 +1452,31 @@
     "866": {
       "sin-kiske": 1
     },
-    "daru-i-no": {
-      "i-no": 271,
-      "aba": 1
-    },
-    "seisei": {
-      "ragna-the-bloodedge": 29,
-      "happy-chaos": 36,
-      "jam-kuradoberi": 98,
-      "lucy": 30,
-      "aba": 27,
-      "slayer": 46,
-      "ramlethal-valentine": 1,
-      "johnny": 1,
-      "leo-whitefang": 13,
-      "robo-ky": 25,
-      "asuka-r": 11,
-      "nagoriyuki": 2,
-      "sin-kiske": 10,
-      "unika": 7,
-      "venom": 3,
-      "queen-dizzy": 10
-    },
-    "miken": {
-      "bedman": 44,
-      "robo-ky": 2,
-      "nagoriyuki": 2
-    },
-    "chunky-helmet": {
-      "ragna-the-bloodedge": 1,
-      "ramlethal-valentine": 1
-    },
-    "kaz": {
-      "ragna-the-bloodedge": 1,
-      "nagoriyuki": 6
-    },
-    "fab": {
-      "potemkin": 1371,
-      "johnny": 1
-    },
-    "gcyoshi": {
-      "bedman": 58,
-      "anji-mito": 4,
-      "slayer": 2
-    },
-    "manafesto": {
-      "asuka-r": 8
-    },
-    "azesuke": {
-      "may": 215
-    },
-    "gobou": {
-      "ragna-the-bloodedge": 22,
-      "venom": 175,
-      "zato-1": 157,
-      "robo-ky": 106,
-      "goldlewis-dickinson": 127,
-      "unika": 42,
-      "jam-kuradoberi": 89,
-      "aba": 129,
-      "asuka-r": 259,
+    "umisho": {
+      "ragna-the-bloodedge": 12,
+      "sol-badguy": 190,
+      "leo-whitefang": 22,
       "nagoriyuki": 1,
-      "lucy": 4,
-      "queen-dizzy": 3,
-      "slayer": 7,
-      "elphelt-valentine": 2,
-      "johnny": 8,
-      "bedman": 3
+      "ramlethal-valentine": 3,
+      "sin-kiske": 23,
+      "chipp-zanuff": 26,
+      "happy-chaos": 117,
+      "lucy": 2,
+      "may": 15,
+      "slayer": 6,
+      "axl-low": 3,
+      "aba": 5,
+      "ky-kiske": 3,
+      "asuka-r": 3,
+      "bridget": 1,
+      "baiken": 5
     },
-    "dark-necro": {
-      "ragna-the-bloodedge": 1,
-      "nagoriyuki": 45,
-      "robo-ky": 5,
-      "lucy": 22,
-      "unika": 3,
-      "giovanna": 1,
-      "bedman": 1
-    },
-    "nao": {
-      "testament": 2
+    "aboii": {
+      "potemkin": 73,
+      "goldlewis-dickinson": 1
     },
     "kazunoko": {
-      "ragna-the-bloodedge": 6,
+      "ragna-the-bloodedge": 9,
       "zato-1": 15,
       "robo-ky": 8,
       "jam-kuradoberi": 20,
@@ -1553,12 +1496,320 @@
       "testament": 9,
       "ky-kiske": 16
     },
-    "ooeygooeychewysn": {
-      "anji-mito": 54
+    "h20": {
+      "johnny": 38
+    },
+    "cassandra-gemini": {
+      "zato-1": 1
+    },
+    "eden-cuenca5": {
+      "i-no": 2
+    },
+    "katagatame": {
+      "axl-low": 24
+    },
+    "daru-i-no": {
+      "i-no": 272,
+      "aba": 1
+    },
+    "andross": {
+      "potemkin": 167,
+      "anji-mito": 5,
+      "leo-whitefang": 8,
+      "slayer": 6,
+      "sol-badguy": 3
+    },
+    "himalayan-beast": {
+      "ragna-the-bloodedge": 1
+    },
+    "tatuma": {
+      "sol-badguy": 740,
+      "nagoriyuki": 1,
+      "giovanna": 1
+    },
+    "fireworker": {
+      "baiken": 3
+    },
+    "tiger-pop": {
+      "jam-kuradoberi": 4,
+      "jack-o": 3,
+      "aba": 36,
+      "happy-chaos": 45,
+      "millia-rage": 1,
+      "johnny": 2,
+      "queen-dizzy": 1,
+      "goldlewis-dickinson": 3,
+      "sol-badguy": 1,
+      "sin-kiske": 1,
+      "testament": 1
+    },
+    "nage": {
+      "ragna-the-bloodedge": 5,
+      "faust": 247,
+      "robo-ky": 3,
+      "unika": 1,
+      "venom": 2,
+      "slayer": 6,
+      "aba": 1,
+      "asuka-r": 1
+    },
+    "altwaltz": {
+      "unika": 2
+    },
+    "leo": {
+      "faust": 68
+    },
+    "yamamoto": {
+      "ragna-the-bloodedge": 3,
+      "elphelt-valentine": 104,
+      "bridget": 19,
+      "sin-kiske": 2,
+      "robo-ky": 1,
+      "jam-kuradoberi": 1
+    },
+    "mon-guide-my-dp": {
+      "giovanna": 1
+    },
+    "seisei": {
+      "ragna-the-bloodedge": 32,
+      "happy-chaos": 36,
+      "jam-kuradoberi": 98,
+      "lucy": 30,
+      "aba": 27,
+      "slayer": 46,
+      "ramlethal-valentine": 1,
+      "johnny": 1,
+      "leo-whitefang": 13,
+      "robo-ky": 25,
+      "asuka-r": 11,
+      "nagoriyuki": 2,
+      "sin-kiske": 10,
+      "unika": 7,
+      "venom": 3,
+      "queen-dizzy": 10
+    },
+    "daru": {
+      "i-no": 418
+    },
+    "gobou": {
+      "venom": 177,
+      "ragna-the-bloodedge": 23,
+      "zato-1": 157,
+      "robo-ky": 106,
+      "goldlewis-dickinson": 127,
+      "unika": 42,
+      "jam-kuradoberi": 89,
+      "aba": 129,
+      "asuka-r": 259,
+      "nagoriyuki": 1,
+      "lucy": 4,
+      "queen-dizzy": 3,
+      "slayer": 7,
+      "elphelt-valentine": 2,
+      "johnny": 8,
+      "bedman": 3
+    },
+    "ragkyo": {
+      "ky-kiske": 4,
+      "ragna-the-bloodedge": 1,
+      "sin-kiske": 1
+    },
+    "cure-majesty": {
+      "ragna-the-bloodedge": 1,
+      "lucy": 3,
+      "asuka-r": 1
+    },
+    "fab": {
+      "potemkin": 1372,
+      "johnny": 1
+    },
+    "jiro": {
+      "anji-mito": 166,
+      "venom": 2,
+      "slayer": 2
+    },
+    "may": {
+      "may": 3
+    },
+    "jorge-yokohama": {
+      "giovanna": 1
+    },
+    "deafheaven": {
+      "axl-low": 55
+    },
+    "anagura": {
+      "baiken": 2
+    },
+    "esk": {
+      "anji-mito": 48,
+      "slayer": 2
+    },
+    "ayan": {
+      "jam-kuradoberi": 11,
+      "leo-whitefang": 2
+    },
+    "doram": {
+      "unika": 120,
+      "ramlethal-valentine": 75,
+      "queen-dizzy": 21,
+      "jack-o": 1,
+      "elphelt-valentine": 2
+    },
+    "scripter322": {
+      "ragna-the-bloodedge": 4,
+      "sol-badguy": 5,
+      "robo-ky": 2,
+      "jam-kuradoberi": 6,
+      "venom": 8
+    },
+    "kaelus": {
+      "chipp-zanuff": 2
+    },
+    "ty": {
+      "ragna-the-bloodedge": 1,
+      "giovanna": 197,
+      "sol-badguy": 27,
+      "slayer": 168,
+      "chipp-zanuff": 75,
+      "sin-kiske": 7,
+      "ky-kiske": 1,
+      "elphelt-valentine": 1,
+      "lucy": 1,
+      "nagoriyuki": 1,
+      "ramlethal-valentine": 1
+    },
+    "yulin": {
+      "ramlethal-valentine": 1
+    },
+    "rikkumi": {
+      "queen-dizzy": 19
+    },
+    "alexiad": {
+      "ramlethal-valentine": 1
+    },
+    "zaye": {
+      "jam-kuradoberi": 15,
+      "lucy": 36,
+      "i-no": 17
+    },
+    "fishy": {
+      "i-no": 25
+    },
+    "komekome": {
+      "ragna-the-bloodedge": 3,
+      "unika": 41,
+      "asuka-r": 113,
+      "sol-badguy": 1,
+      "lucy": 16,
+      "ky-kiske": 2,
+      "robo-ky": 7,
+      "may": 2,
+      "jam-kuradoberi": 1,
+      "venom": 3,
+      "johnny": 1,
+      "i-no": 1
     },
     "reverie": {
-      "bridget": 33,
+      "bridget": 34,
       "unika": 2
+    },
+    "climbatize": {
+      "ragna-the-bloodedge": 2,
+      "sol-badguy": 25,
+      "venom": 1,
+      "queen-dizzy": 1,
+      "slayer": 3,
+      "ramlethal-valentine": 2,
+      "johnny": 15,
+      "bedman": 1,
+      "sin-kiske": 1,
+      "ky-kiske": 1,
+      "testament": 5,
+      "baiken": 2
+    },
+    "laouling": {
+      "jam-kuradoberi": 2
+    },
+    "patachu": {
+      "lucy": 14,
+      "sin-kiske": 18,
+      "elphelt-valentine": 3,
+      "chipp-zanuff": 3
+    },
+    "cozyfgc": {
+      "zato-1": 1
+    },
+    "kouhide": {
+      "giovanna": 502,
+      "ragna-the-bloodedge": 1,
+      "lucy": 14,
+      "robo-ky": 6,
+      "jam-kuradoberi": 2,
+      "queen-dizzy": 6,
+      "unika": 3,
+      "elphelt-valentine": 1,
+      "chipp-zanuff": 1
+    },
+    "yagi": {
+      "ragna-the-bloodedge": 1,
+      "jam-kuradoberi": 4,
+      "ky-kiske": 6
+    },
+    "jack": {
+      "robo-ky": 98,
+      "happy-chaos": 167,
+      "unika": 21,
+      "sin-kiske": 6,
+      "goldlewis-dickinson": 1,
+      "sol-badguy": 12,
+      "slayer": 10,
+      "johnny": 1
+    },
+    "totsubunger": {
+      "sol-badguy": 53,
+      "ramlethal-valentine": 9,
+      "may": 52,
+      "goldlewis-dickinson": 1,
+      "happy-chaos": 1
+    },
+    "miken": {
+      "bedman": 44,
+      "robo-ky": 2,
+      "nagoriyuki": 2
+    },
+    "chunky-helmet": {
+      "ragna-the-bloodedge": 1,
+      "ramlethal-valentine": 1
+    },
+    "kaz": {
+      "ragna-the-bloodedge": 1,
+      "nagoriyuki": 6
+    },
+    "gcyoshi": {
+      "bedman": 58,
+      "anji-mito": 4,
+      "slayer": 2
+    },
+    "manafesto": {
+      "asuka-r": 8
+    },
+    "azesuke": {
+      "may": 215
+    },
+    "dark-necro": {
+      "ragna-the-bloodedge": 1,
+      "nagoriyuki": 45,
+      "robo-ky": 5,
+      "lucy": 22,
+      "unika": 3,
+      "giovanna": 1,
+      "bedman": 1
+    },
+    "nao": {
+      "testament": 2
+    },
+    "ooeygooeychewysn": {
+      "anji-mito": 54
     },
     "diaphone": {
       "ragna-the-bloodedge": 2,
@@ -1584,48 +1835,11 @@
     "craw": {
       "slayer": 39
     },
-    "yamamoto": {
-      "ragna-the-bloodedge": 2,
-      "elphelt-valentine": 104,
-      "bridget": 19,
-      "sin-kiske": 2,
-      "robo-ky": 1,
-      "jam-kuradoberi": 1
-    },
-    "leo": {
-      "faust": 67
-    },
-    "andross": {
-      "potemkin": 164,
-      "anji-mito": 5,
-      "leo-whitefang": 8,
-      "slayer": 6,
-      "sol-badguy": 3
-    },
     "all-in-miyama": {
       "nagoriyuki": 1
     },
     "snic": {
       "axl-low": 6
-    },
-    "umisho": {
-      "ragna-the-bloodedge": 8,
-      "sol-badguy": 190,
-      "leo-whitefang": 22,
-      "nagoriyuki": 1,
-      "ramlethal-valentine": 3,
-      "sin-kiske": 23,
-      "chipp-zanuff": 26,
-      "happy-chaos": 117,
-      "lucy": 2,
-      "may": 15,
-      "slayer": 6,
-      "axl-low": 3,
-      "aba": 5,
-      "ky-kiske": 3,
-      "asuka-r": 3,
-      "bridget": 1,
-      "baiken": 5
     },
     "doren2k": {
       "jam-kuradoberi": 47,
@@ -1633,25 +1847,6 @@
       "elphelt-valentine": 20,
       "baiken": 1,
       "giovanna": 2
-    },
-    "tatuma": {
-      "sol-badguy": 737,
-      "nagoriyuki": 1,
-      "giovanna": 1
-    },
-    "komekome": {
-      "ragna-the-bloodedge": 2,
-      "unika": 41,
-      "asuka-r": 113,
-      "sol-badguy": 1,
-      "lucy": 16,
-      "ky-kiske": 2,
-      "robo-ky": 7,
-      "may": 2,
-      "jam-kuradoberi": 1,
-      "venom": 3,
-      "johnny": 1,
-      "i-no": 1
     },
     "skoll": {
       "sin-kiske": 2
@@ -1662,19 +1857,6 @@
     },
     "asura": {
       "anji-mito": 3
-    },
-    "tiger-pop": {
-      "jack-o": 3,
-      "jam-kuradoberi": 3,
-      "aba": 36,
-      "happy-chaos": 45,
-      "millia-rage": 1,
-      "johnny": 2,
-      "queen-dizzy": 1,
-      "goldlewis-dickinson": 3,
-      "sol-badguy": 1,
-      "sin-kiske": 1,
-      "testament": 1
     },
     "せろみく": {
       "bedman": 69
@@ -1711,30 +1893,6 @@
     "tights": {
       "zato-1": 157
     },
-    "climbatize": {
-      "ragna-the-bloodedge": 1,
-      "sol-badguy": 25,
-      "venom": 1,
-      "queen-dizzy": 1,
-      "slayer": 3,
-      "ramlethal-valentine": 2,
-      "johnny": 15,
-      "bedman": 1,
-      "sin-kiske": 1,
-      "ky-kiske": 1,
-      "testament": 5,
-      "baiken": 2
-    },
-    "laouling": {
-      "jam-kuradoberi": 1
-    },
-    "doram": {
-      "unika": 119,
-      "ramlethal-valentine": 75,
-      "queen-dizzy": 21,
-      "jack-o": 1,
-      "elphelt-valentine": 2
-    },
     "coco": {
       "nagoriyuki": 37,
       "sin-kiske": 4,
@@ -1751,9 +1909,6 @@
     "lasagna-slayer": {
       "venom": 26,
       "goldlewis-dickinson": 37
-    },
-    "fireworker": {
-      "baiken": 2
     },
     "sanakan": {
       "happy-chaos": 60,
@@ -1774,25 +1929,6 @@
       "johnny": 3,
       "jack-o": 5,
       "bridget": 4
-    },
-    "scripter322": {
-      "ragna-the-bloodedge": 3,
-      "sol-badguy": 5,
-      "robo-ky": 2,
-      "jam-kuradoberi": 6,
-      "venom": 8
-    },
-    "patachu": {
-      "lucy": 13,
-      "sin-kiske": 18,
-      "elphelt-valentine": 3,
-      "chipp-zanuff": 3
-    },
-    "eden-cuenca5": {
-      "i-no": 1
-    },
-    "daru": {
-      "i-no": 417
     },
     "ozai-sol": {
       "ragna-the-bloodedge": 1
@@ -1826,26 +1962,11 @@
     "urei": {
       "leo-whitefang": 79
     },
-    "nage": {
-      "ragna-the-bloodedge": 4,
-      "faust": 247,
-      "robo-ky": 3,
-      "unika": 1,
-      "venom": 2,
-      "slayer": 6,
-      "aba": 1,
-      "asuka-r": 1
-    },
     "mikaze": {
       "faust": 32
     },
     "tapohaze": {
       "axl-low": 22
-    },
-    "jiro": {
-      "anji-mito": 165,
-      "venom": 2,
-      "slayer": 2
     },
     "tapohase": {
       "axl-low": 71
@@ -1869,18 +1990,6 @@
     },
     "dezmondtheduckra": {
       "venom": 1
-    },
-    "ty": {
-      "giovanna": 197,
-      "sol-badguy": 27,
-      "slayer": 168,
-      "chipp-zanuff": 75,
-      "sin-kiske": 7,
-      "ky-kiske": 1,
-      "elphelt-valentine": 1,
-      "lucy": 1,
-      "nagoriyuki": 1,
-      "ramlethal-valentine": 1
     },
     "chocoservant": {
       "asuka-r": 121,
@@ -1973,9 +2082,6 @@
       "ragna-the-bloodedge": 1,
       "ky-kiske": 1
     },
-    "fishy": {
-      "i-no": 24
-    },
     "gcyoshi13": {
       "bedman": 181,
       "anji-mito": 7,
@@ -2037,9 +2143,6 @@
     "phase-v": {
       "ragna-the-bloodedge": 1
     },
-    "altwaltz": {
-      "unika": 1
-    },
     "kaen-neko-rin": {
       "queen-dizzy": 2
     },
@@ -2065,11 +2168,6 @@
     "sol-mugi": {
       "nagoriyuki": 13,
       "slayer": 1
-    },
-    "ragkyo": {
-      "ragna-the-bloodedge": 1,
-      "ky-kiske": 2,
-      "sin-kiske": 1
     },
     "revo-roi": {
       "sol-badguy": 2
@@ -2186,17 +2284,6 @@
     "mrmudkip": {
       "chipp-zanuff": 10
     },
-    "kouhide": {
-      "ragna-the-bloodedge": 1,
-      "lucy": 14,
-      "giovanna": 501,
-      "robo-ky": 6,
-      "jam-kuradoberi": 2,
-      "queen-dizzy": 6,
-      "unika": 3,
-      "elphelt-valentine": 1,
-      "chipp-zanuff": 1
-    },
     "kuragechan": {
       "ragna-the-bloodedge": 1
     },
@@ -2289,16 +2376,6 @@
     "mogu3mei": {
       "happy-chaos": 22
     },
-    "jack": {
-      "robo-ky": 97,
-      "happy-chaos": 167,
-      "unika": 21,
-      "sin-kiske": 6,
-      "goldlewis-dickinson": 1,
-      "sol-badguy": 12,
-      "slayer": 10,
-      "johnny": 1
-    },
     "madchu": {
       "asuka-r": 2,
       "may": 1
@@ -2373,9 +2450,6 @@
       "slayer": 23,
       "sol-badguy": 3
     },
-    "anagura": {
-      "baiken": 1
-    },
     "high-tier-harry": {
       "johnny": 1
     },
@@ -2427,17 +2501,6 @@
     },
     "matip": {
       "baiken": 7,
-      "happy-chaos": 1
-    },
-    "esk": {
-      "anji-mito": 47,
-      "slayer": 2
-    },
-    "totsubunger": {
-      "ramlethal-valentine": 9,
-      "may": 52,
-      "sol-badguy": 52,
-      "goldlewis-dickinson": 1,
       "happy-chaos": 1
     },
     "mikenbanchou": {
@@ -2676,9 +2739,6 @@
     "macy": {
       "bridget": 2
     },
-    "katagatame": {
-      "axl-low": 23
-    },
     "dainsleif": {
       "millia-rage": 37
     },
@@ -2830,9 +2890,6 @@
     "maoooooooooo": {
       "asuka-r": 3
     },
-    "h20": {
-      "johnny": 37
-    },
     "zato-van": {
       "asuka-r": 24,
       "unika": 1,
@@ -2918,16 +2975,9 @@
     "bernkastel": {
       "sol-badguy": 7
     },
-    "yagi": {
-      "jam-kuradoberi": 4,
-      "ky-kiske": 6
-    },
     "tutiya": {
       "giovanna": 1,
       "millia-rage": 3
-    },
-    "rikkumi": {
-      "queen-dizzy": 18
     },
     "agnes-tachyon": {
       "baiken": 6
@@ -3107,9 +3157,6 @@
       "jack-o": 38,
       "elphelt-valentine": 2,
       "unika": 2
-    },
-    "deafheaven": {
-      "axl-low": 54
     },
     "mika": {
       "ramlethal-valentine": 2
@@ -3485,10 +3532,6 @@
     "pietaa": {
       "lucy": 15,
       "aba": 3
-    },
-    "ayan": {
-      "jam-kuradoberi": 10,
-      "leo-whitefang": 2
     },
     "indeed": {
       "goldlewis-dickinson": 2
@@ -4260,9 +4303,6 @@
       "ky-kiske": 1,
       "sin-kiske": 1
     },
-    "kaelus": {
-      "chipp-zanuff": 1
-    },
     "sayo": {
       "lucy": 4
     },
@@ -4840,11 +4880,6 @@
     },
     "goplayabaroblox": {
       "leo-whitefang": 2
-    },
-    "zaye": {
-      "jam-kuradoberi": 14,
-      "lucy": 36,
-      "i-no": 17
     },
     "tun": {
       "nagoriyuki": 1
@@ -6276,10 +6311,6 @@
     },
     "kan": {
       "slayer": 49
-    },
-    "cure-majesty": {
-      "lucy": 3,
-      "asuka-r": 1
     },
     "nanati": {
       "zato-1": 1
@@ -8769,10 +8800,6 @@
     "myloo": {
       "venom": 1,
       "axl-low": 6
-    },
-    "aboii": {
-      "potemkin": 72,
-      "goldlewis-dickinson": 1
     },
     "ezakil7-7": {
       "potemkin": 1
@@ -12397,9 +12424,6 @@
     },
     "brat": {
       "testament": 1
-    },
-    "may": {
-      "may": 2
     },
     "coverring": {
       "baiken": 1

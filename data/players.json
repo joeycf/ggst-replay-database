@@ -934,6 +934,10 @@
     "handle": "AlexDaLyin"
   },
   {
+    "id": "alexiad",
+    "handle": "ALEXIAD"
+  },
+  {
     "id": "alexnomas",
     "handle": "AlexNomas"
   },
@@ -3683,6 +3687,10 @@
     "handle": "Casper"
   },
   {
+    "id": "cassandra-gemini",
+    "handle": "Cassandra Gemini"
+  },
+  {
     "id": "casual-hc",
     "handle": "Casual HC"
   },
@@ -4738,6 +4746,10 @@
   {
     "id": "cozmo",
     "handle": "Cozmo"
+  },
+  {
+    "id": "cozyfgc",
+    "handle": "CozyFGC"
   },
   {
     "id": "cpt-bones",
@@ -10715,6 +10727,10 @@
     "handle": "Hima"
   },
   {
+    "id": "himalayan-beast",
+    "handle": "Himalayan Beast"
+  },
+  {
     "id": "hime",
     "handle": "Hime"
   },
@@ -12802,6 +12818,10 @@
   {
     "id": "jool",
     "handle": "Jool"
+  },
+  {
+    "id": "jorge-yokohama",
+    "handle": "Jorge Yokohama"
   },
   {
     "id": "jose-brownie",
@@ -17600,6 +17620,10 @@
   {
     "id": "momokan",
     "handle": "momokan"
+  },
+  {
+    "id": "mon-guide-my-dp",
+    "handle": "MON GUIDE MY DP"
   },
   {
     "id": "mongi",
@@ -22768,7 +22792,12 @@
   },
   {
     "id": "rikkumi",
-    "handle": "Rikkumi"
+    "handle": "Rikkumi",
+    "extra": {
+      "aliases": [
+        "RIKKUMI"
+      ]
+    }
   },
   {
     "id": "rikumi",
@@ -31180,6 +31209,10 @@
   {
     "id": "yukoncornelius",
     "handle": "YukonCornelius"
+  },
+  {
+    "id": "yulin",
+    "handle": "Yulin"
   },
   {
     "id": "yumegiwa",
