@@ -9293,6 +9293,10 @@
     }
   },
   {
+    "id": "gobu-saki-bara",
+    "handle": "gobu saki bara"
+  },
+  {
     "id": "gobuu",
     "handle": "Gobuu"
   },
@@ -9493,7 +9497,8 @@
     "extra": {
       "aliases": [
         "goran",
-        "GORAN/御覧"
+        "GORAN/御覧",
+        "GORAN"
       ]
     }
   },
@@ -11380,6 +11385,10 @@
   {
     "id": "i-no-s-tier",
     "handle": "I-No S Tier"
+  },
+  {
+    "id": "i-still-love-you",
+    "handle": "I still love you"
   },
   {
     "id": "ialreadylaust",
@@ -13301,6 +13310,10 @@
   {
     "id": "kal",
     "handle": "Kal"
+  },
+  {
+    "id": "kal-thebloodrage",
+    "handle": "Kal TheBloodRage"
   },
   {
     "id": "kaliope",
@@ -16378,6 +16391,7 @@
     "handle": "maoko",
     "extra": {
       "aliases": [
+        "Maoko",
         "MAOKO"
       ]
     }
@@ -18694,6 +18708,10 @@
   {
     "id": "neos",
     "handle": "Neos"
+  },
+  {
+    "id": "neosketch",
+    "handle": "NeoSketch"
   },
   {
     "id": "neoui-gieok",
