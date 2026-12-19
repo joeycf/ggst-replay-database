@@ -9762,6 +9762,10 @@
     "handle": "GTO"
   },
   {
+    "id": "gtr",
+    "handle": "GTR"
+  },
+  {
     "id": "guardcrush",
     "handle": "Guardcrush"
   },
@@ -25940,6 +25944,10 @@
     "handle": "Spidey Mikey"
   },
   {
+    "id": "spike",
+    "handle": "SPIKE"
+  },
+  {
     "id": "spiltcheese",
     "handle": "Spiltcheese"
   },
@@ -32335,6 +32343,10 @@
   {
     "id": "ツカハラ",
     "handle": "ツカハラ"
+  },
+  {
+    "id": "つきた",
+    "handle": "つきだ"
   },
   {
     "id": "つはい",
