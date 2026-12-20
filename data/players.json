@@ -11775,6 +11775,10 @@
     "handle": "INOHA GLAZER"
   },
   {
+    "id": "inori-tsumayoji",
+    "handle": "Inori tsumayoji"
+  },
+  {
     "id": "inoru",
     "handle": "Inoru"
   },
@@ -19604,6 +19608,10 @@
     "handle": "Oakiess"
   },
   {
+    "id": "obey-your-master",
+    "handle": "Obey your master"
+  },
+  {
     "id": "oblivion",
     "handle": "Oblivion",
     "extra": {
@@ -21850,8 +21858,10 @@
   {
     "id": "ragkyo",
     "handle": "ragkyo",
-    "featured": true,
     "extra": {
+      "aliases": [
+        "Ragkyo"
+      ],
       "titles": [
         {
           "event": "FightClub Championship VI Nansha",
@@ -21860,7 +21870,8 @@
           "url": "https://liquipedia.net/fighters/FightClub_Championship/6/Nansha/GGST"
         }
       ]
-    }
+    },
+    "featured": true
   },
   {
     "id": "ragna",
@@ -31207,6 +31218,10 @@
   {
     "id": "yukapero",
     "handle": "Yukapero"
+  },
+  {
+    "id": "yukari",
+    "handle": "yukari"
   },
   {
     "id": "yuki",
