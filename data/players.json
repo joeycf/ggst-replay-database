@@ -20874,6 +20874,10 @@
     "handle": "Phos"
   },
   {
+    "id": "phosphate",
+    "handle": "Phosphate"
+  },
+  {
     "id": "phtis-mbardo",
     "handle": "PHTIS@mbardo"
   },
@@ -22626,6 +22630,10 @@
     "handle": "Reti"
   },
   {
+    "id": "retired-dreamer",
+    "handle": "Retired Dreamer"
+  },
+  {
     "id": "retukaioh",
     "handle": "RETUKAIOH/列海王"
   },
@@ -24038,6 +24046,10 @@
         "SeiSei"
       ]
     }
+  },
+  {
+    "id": "seisel",
+    "handle": "seisel"
   },
   {
     "id": "seiya",
@@ -31060,7 +31072,12 @@
   },
   {
     "id": "yoru",
-    "handle": "yoru"
+    "handle": "yoru",
+    "extra": {
+      "aliases": [
+        "YORU"
+      ]
+    }
   },
   {
     "id": "yosep",
