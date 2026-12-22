@@ -8740,6 +8740,10 @@
     }
   },
   {
+    "id": "gamira",
+    "handle": "Gamira"
+  },
+  {
     "id": "gamiria",
     "handle": "Gamiria",
     "extra": {
@@ -19922,6 +19926,10 @@
     }
   },
   {
+    "id": "oni-jujiro",
+    "handle": "Oni Jujiro"
+  },
+  {
     "id": "oni-lapriz",
     "handle": "ONi Lapriz",
     "extra": {
@@ -21259,6 +21267,10 @@
   {
     "id": "poncho",
     "handle": "Poncho"
+  },
+  {
+    "id": "ponews",
+    "handle": "Ponews"
   },
   {
     "id": "pontyai-tyuwatana",
@@ -24249,6 +24261,10 @@
   {
     "id": "sflsoap",
     "handle": "SFLSoap"
+  },
+  {
+    "id": "sg",
+    "handle": "SG"
   },
   {
     "id": "sgifto73",
