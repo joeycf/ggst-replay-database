@@ -556,6 +556,10 @@
     "handle": "Abyss"
   },
   {
+    "id": "abyssairaf",
+    "handle": "Abyssairaf"
+  },
+  {
     "id": "acanofpatience",
     "handle": "aCanofPatience"
   },
@@ -4372,6 +4376,10 @@
         }
       ]
     }
+  },
+  {
+    "id": "claudioz1",
+    "handle": "ClaudioZ1"
   },
   {
     "id": "clean-hit",
@@ -9760,6 +9768,10 @@
   {
     "id": "gsta777",
     "handle": "Gsta777"
+  },
+  {
+    "id": "gt-r",
+    "handle": "GT-R"
   },
   {
     "id": "gto",
@@ -19657,6 +19669,10 @@
     "handle": "OddToaster"
   },
   {
+    "id": "oddyt1",
+    "handle": "OddyT1"
+  },
+  {
     "id": "odebu",
     "handle": "Odebu"
   },
@@ -21073,6 +21089,10 @@
   {
     "id": "plaha",
     "handle": "Plaha"
+  },
+  {
+    "id": "planisphere",
+    "handle": "Planisphere"
   },
   {
     "id": "plantainpapi",
@@ -22774,6 +22794,10 @@
   {
     "id": "rhavik",
     "handle": "Rhavik"
+  },
+  {
+    "id": "rhcpipes",
+    "handle": "RHCPipes"
   },
   {
     "id": "rhy",
@@ -31101,7 +31125,12 @@
   },
   {
     "id": "yoshi",
-    "handle": "Yoshi"
+    "handle": "Yoshi",
+    "extra": {
+      "aliases": [
+        "YOSHI"
+      ]
+    }
   },
   {
     "id": "yoshihide",
@@ -32821,6 +32850,10 @@
     "handle": "万年初戦敗退男"
   },
   {
+    "id": "久し鰤",
+    "handle": "久し鰤"
+  },
+  {
     "id": "二代目ウマーマン",
     "handle": "二代目ウマーマン"
   },
@@ -33064,6 +33097,10 @@
   {
     "id": "筋肉質な骸骨",
     "handle": "筋肉質な骸骨"
+  },
+  {
+    "id": "紅桜",
+    "handle": "紅桜_"
   },
   {
     "id": "紐ヘンキ",
