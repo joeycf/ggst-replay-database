@@ -2186,6 +2186,10 @@
     "handle": "Bass"
   },
   {
+    "id": "baster",
+    "handle": "Baster"
+  },
+  {
     "id": "bastion",
     "handle": "Bastion"
   },
@@ -6609,7 +6613,12 @@
   },
   {
     "id": "doran",
-    "handle": "doran"
+    "handle": "doran",
+    "extra": {
+      "aliases": [
+        "DORAN"
+      ]
+    }
   },
   {
     "id": "doran2k",
@@ -6676,6 +6685,10 @@
   {
     "id": "dout",
     "handle": "dout"
+  },
+  {
+    "id": "dovahtare",
+    "handle": "Dovahtare"
   },
   {
     "id": "doyouevenlift",
@@ -7767,6 +7780,10 @@
   {
     "id": "eyes-open",
     "handle": "EYES OPEN"
+  },
+  {
+    "id": "ez-dude",
+    "handle": "EZ$Dude"
   },
   {
     "id": "ezakil7-7",
@@ -10609,6 +10626,10 @@
   {
     "id": "heretokillchaos",
     "handle": "HereToKillChaos"
+  },
+  {
+    "id": "hermpike",
+    "handle": "Hermpike"
   },
   {
     "id": "herta",
@@ -16172,6 +16193,10 @@
     "handle": "Maelwran"
   },
   {
+    "id": "maestro-oscar",
+    "handle": "Maestro_Oscar"
+  },
+  {
     "id": "mafoxy",
     "handle": "Mafoxy"
   },
@@ -17698,6 +17723,10 @@
   {
     "id": "monsewa",
     "handle": "Monsewa"
+  },
+  {
+    "id": "monster",
+    "handle": "Monster"
   },
   {
     "id": "monster-zero",
@@ -19295,6 +19324,10 @@
   {
     "id": "noktronthehutt",
     "handle": "NoktronTheHutt"
+  },
+  {
+    "id": "nol-s",
+    "handle": "NoL.s"
   },
   {
     "id": "noly",
@@ -23562,6 +23595,10 @@
     "handle": "sagami mita"
   },
   {
+    "id": "saifa",
+    "handle": "Saifa"
+  },
+  {
     "id": "saint",
     "handle": "Saint"
   },
@@ -24525,6 +24562,10 @@
   {
     "id": "shijo",
     "handle": "Shijo"
+  },
+  {
+    "id": "shiloh",
+    "handle": "Shiloh"
   },
   {
     "id": "shimamura",
@@ -28362,7 +28403,12 @@
   },
   {
     "id": "tonsqi",
-    "handle": "Tonsqi"
+    "handle": "Tonsqi",
+    "extra": {
+      "aliases": [
+        "TONSQI"
+      ]
+    }
   },
   {
     "id": "tonsqui",

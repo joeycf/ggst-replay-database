@@ -1778,5 +1778,73 @@
     "title": "GGST ✪ FUBUKI (#1 Ranked Testament) VS JIKISHIRONE (#5 Ranked Ramlet) | GGST High Level Match Replay",
     "publishedAt": "2026-05-23T19:13:30Z",
     "durationSec": 400
+  },
+  {
+    "id": "zBZbUlkp4Sk",
+    "kind": "fighter-named-handle",
+    "channel": "ggstBattleCollection",
+    "title": "GGST2.0➤Rank 4th JAM / ジャム [ Jam Sensei ] vs Rank 1st RAGNA / ラグナ [ UMISHO ] GuiltyGear",
+    "publishedAt": "2026-12-24T13:30:23Z",
+    "durationSec": 877,
+    "held": [
+      {
+        "side": 0,
+        "handle": "Jam Sensei",
+        "player": "jam-sensei",
+        "resolvesTo": [
+          "jam-kuradoberi"
+        ]
+      }
+    ],
+    "record": {
+      "id": "zBZbUlkp4Sk",
+      "channel": "ggstBattleCollection",
+      "intake": "ggstBattleCollection",
+      "title": "GGST2.0➤Rank 4th JAM / ジャム [ Jam Sensei ] vs Rank 1st RAGNA / ラグナ [ UMISHO ] GuiltyGear",
+      "publishedAt": "2026-12-24T13:30:23Z",
+      "durationSec": 877,
+      "viewCount": 36,
+      "season": 5,
+      "patch": "2.04",
+      "sides": [
+        {
+          "player": "jam-sensei",
+          "handle": "Jam Sensei",
+          "characters": [
+            "jam-kuradoberi"
+          ],
+          "provenance": {
+            "tier": "title",
+            "tiers": [
+              "title"
+            ],
+            "fromTitle": [
+              "jam-kuradoberi"
+            ],
+            "slotOrder": "chars-outside",
+            "tieBroken": true,
+            "complete": true
+          }
+        },
+        {
+          "player": "umisho",
+          "handle": "UMISHO",
+          "characters": [
+            "ragna-the-bloodedge"
+          ],
+          "provenance": {
+            "tier": "title",
+            "tiers": [
+              "title"
+            ],
+            "fromTitle": [
+              "ragna-the-bloodedge"
+            ],
+            "slotOrder": "chars-outside",
+            "complete": true
+          }
+        }
+      ]
+    }
   }
 ]
