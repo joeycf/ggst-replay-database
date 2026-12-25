@@ -3318,6 +3318,10 @@
     "handle": "BUNBUN"
   },
   {
+    "id": "bunpa",
+    "handle": "BUNPA"
+  },
+  {
     "id": "buns",
     "handle": "Buns"
   },
@@ -10841,6 +10845,7 @@
     "extra": {
       "aliases": [
         "HIROAKI",
+        "hiroaki",
         "HIROAKI/ひろあき"
       ]
     }
@@ -13326,7 +13331,12 @@
   },
   {
     "id": "kaito",
-    "handle": "Kaito"
+    "handle": "Kaito",
+    "extra": {
+      "aliases": [
+        "kaito"
+      ]
+    }
   },
   {
     "id": "kaitoudandy",
@@ -24783,7 +24793,12 @@
   },
   {
     "id": "shokushu",
-    "handle": "shokushu"
+    "handle": "shokushu",
+    "extra": {
+      "aliases": [
+        "Shokushu"
+      ]
+    }
   },
   {
     "id": "shoo",
