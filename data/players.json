@@ -2013,10 +2013,10 @@
   },
   {
     "id": "baikenhain",
-    "handle": "Baikenhain",
+    "handle": "baikenhain",
     "extra": {
       "aliases": [
-        "baikenhain",
+        "Baikenhain",
         "BaikenHain"
       ]
     }
@@ -3374,8 +3374,8 @@
     "handle": "Bushin",
     "extra": {
       "aliases": [
-        "bushin",
-        "BUSHIN"
+        "BUSHIN",
+        "bushin"
       ],
       "titles": [
         {
@@ -30941,7 +30941,12 @@
   },
   {
     "id": "yamamoyo",
-    "handle": "YAMAMOYO"
+    "handle": "YAMAMOYO",
+    "extra": {
+      "aliases": [
+        "YAMAMOYO/山本"
+      ]
+    }
   },
   {
     "id": "yamane-chan",
