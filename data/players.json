@@ -7567,7 +7567,12 @@
   },
   {
     "id": "eruku",
-    "handle": "eruku"
+    "handle": "eruku",
+    "extra": {
+      "aliases": [
+        "ERUKU/エルク"
+      ]
+    }
   },
   {
     "id": "erukuchan",
@@ -8951,6 +8956,10 @@
     "handle": "GENE"
   },
   {
+    "id": "general-aji",
+    "handle": "General Aji"
+  },
+  {
     "id": "generic-soda",
     "handle": "Generic_Soda"
   },
@@ -10291,8 +10300,8 @@
     "handle": "haruka",
     "extra": {
       "aliases": [
-        "HARUKA/はるか",
-        "Haruka"
+        "Haruka",
+        "HARUKA/はるか"
       ]
     }
   },
@@ -32546,6 +32555,10 @@
   {
     "id": "トシンちゃん",
     "handle": "ドシンちゃん"
+  },
+  {
+    "id": "トトコ砂漠",
+    "handle": "ドドコ砂漠"
   },
   {
     "id": "とりるのりお",
