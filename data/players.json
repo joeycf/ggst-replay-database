@@ -1628,7 +1628,12 @@
   },
   {
     "id": "aston-machan",
-    "handle": "ASTON MACHAN"
+    "handle": "Aston Machan",
+    "extra": {
+      "aliases": [
+        "ASTON MACHAN"
+      ]
+    }
   },
   {
     "id": "astral",

@@ -8,7 +8,7 @@ fighter filed as a person: a `sides` override in data/overrides.json (resolvedBy
 
 # GGST pipeline report
 
-- **26730** published records · **6832** players · **35** fighters
+- **26744** published records · **6832** players · **35** fighters
 - **845** mirror match(es) (3.2%) — the stat unit is side appearances, so each adds 2 to one character (scripts/stats.ts)
 - **220** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -26,12 +26,12 @@ is only ever visible as a smaller `raw` count — which is what the collapse gua
 
 | intake | source | raw | Strive-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | ggHighLevel | 6317 | 6259 | 6170 | 6170 | 3 (120s) | 0 | 86 |
-| guiltyGearReplays | guiltyGearReplays | 3928 | 3692 | 3468 | 3468 | 35 (120s) | 0 | 188 |
-| ggstBattleCollection | ggstBattleCollection | 3718 | 2830 | 2506 | 2505 | 122 (120s) | 0 | 79 |
-| ggstHq | ggstHq | 3275 | 3269 | 2924 | 2924 | 4 (30s) | 1 | 221 |
-| ggstHighRank | ggstHighRank | 2135 | 2131 | 2091 | 2091 | 0 (120s) | 0 | 40 |
-| yumegiwa | yumegiwa | 3864 | 1500 | 1063 | 1063 | 39 (120s) | 0 | 14 |
+| ggHighLevel | ggHighLevel | 6321 | 6263 | 6174 | 6174 | 3 (120s) | 0 | 86 |
+| guiltyGearReplays | guiltyGearReplays | 3931 | 3695 | 3471 | 3471 | 35 (120s) | 0 | 188 |
+| ggstBattleCollection | ggstBattleCollection | 3720 | 2831 | 2507 | 2506 | 122 (120s) | 0 | 79 |
+| ggstHq | ggstHq | 3276 | 3270 | 2925 | 2925 | 4 (30s) | 1 | 221 |
+| ggstHighRank | ggstHighRank | 2140 | 2136 | 2096 | 2096 | 0 (120s) | 0 | 40 |
+| yumegiwa | yumegiwa | 3869 | 1500 | 1063 | 1063 | 39 (120s) | 0 | 14 |
 | guiltyGearVods | guiltyGearVods | 195 | 195 | 188 | 188 | 0 (120s) | 0 | 6 |
 | ggstLowLevel _(frozen)_ | ggstLowLevel | — | — | — | 19 | — | — | — |
 | replayTheater _(index, cursor)_ | replayTheater | — | — | — | 8302 | — | — | — |
@@ -57,10 +57,10 @@ that name a parser problem are `no-char`, `no-handle` and `slot-ambiguous`.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel | 58 | 0 | 0 | 3 | 3 | 0 | 14 | 69 | 0 | 0 |
 | guiltyGearReplays | 236 | 0 | 0 | 35 | 1 | 0 | 58 | 130 | 0 | 0 |
-| ggstBattleCollection | 888 | 0 | 0 | 122 | 137 | 0 | 0 | 65 | 0 | 0 |
+| ggstBattleCollection | 889 | 0 | 0 | 122 | 137 | 0 | 0 | 65 | 0 | 0 |
 | ggstHq | 6 | 0 | 1 | 4 | 134 | 0 | 103 | 101 | 2 | 0 |
 | ggstHighRank | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 39 | 0 | 0 |
-| yumegiwa | 2364 | 0 | 0 | 39 | 358 | 0 | 37 | 3 | 0 | 0 |
+| yumegiwa | 2369 | 0 | 0 | 39 | 358 | 0 | 37 | 3 | 0 | 0 |
 | guiltyGearVods | 0 | 0 | 0 | 0 | 2 | 0 | 5 | 0 | 0 | 0 |
 
 ## Slot order, per intake — both sides tallied
@@ -73,11 +73,11 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | chars-only | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel | handle-outside | 12340 | 0 | 0 | 0 | 102 (0.8%) | 12340 |
-| guiltyGearReplays | handle-outside | 6936 | 0 | 0 | 0 | 186 (2.7%) | 6936 |
-| ggstBattleCollection | chars-outside | 0 | 5012 | 0 | 0 | 146 (2.9%) | 5012 |
-| ggstHq | handle-first-bare | 146 | 5 | 5697 | 0 | 0 (0.0%) | 5848 |
-| ggstHighRank | chars-outside | 0 | 4182 | 0 | 0 | 131 (3.1%) | 4182 |
+| ggHighLevel | handle-outside | 12348 | 0 | 0 | 0 | 102 (0.8%) | 12348 |
+| guiltyGearReplays | handle-outside | 6942 | 0 | 0 | 0 | 187 (2.7%) | 6942 |
+| ggstBattleCollection | chars-outside | 0 | 5014 | 0 | 0 | 146 (2.9%) | 5014 |
+| ggstHq | handle-first-bare | 146 | 5 | 5699 | 0 | 0 (0.0%) | 5850 |
+| ggstHighRank | chars-outside | 0 | 4192 | 0 | 0 | 131 (3.1%) | 4192 |
 | yumegiwa | handle-outside | 2126 | 0 | 0 | 0 | 25 (1.2%) | 2126 |
 | guiltyGearVods | handle-outside | 376 | 0 | 0 | 0 | 10 (2.7%) | 376 |
 
@@ -94,19 +94,19 @@ and lab shorts everywhere below 120s except ggstHq, whose Shorts are titled matc
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ggHighLevel · records | 0 | 0 | 0 | 0 | 1 | 260 | 3464 | 2443 | 2 |
+| ggHighLevel · records | 0 | 0 | 0 | 0 | 1 | 260 | 3467 | 2444 | 2 |
 | ggHighLevel · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggHighLevel · other misses | 0 | 2 | 1 | 0 | 2 | 4 | 48 | 23 | 9 |
-| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2917 | 515 | 0 |
+| guiltyGearReplays · records | 0 | 0 | 0 | 0 | 0 | 36 | 2920 | 515 | 0 |
 | guiltyGearReplays · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | guiltyGearReplays · other misses | 0 | 13 | 16 | 6 | 0 | 25 | 148 | 16 | 0 |
-| ggstBattleCollection · records | 0 | 0 | 0 | 0 | 0 | 78 | 1136 | 1292 | 0 |
+| ggstBattleCollection · records | 0 | 0 | 0 | 0 | 0 | 78 | 1137 | 1292 | 0 |
 | ggstBattleCollection · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstBattleCollection · other misses | 0 | 101 | 21 | 0 | 2 | 4 | 36 | 40 | 120 |
-| ggstHq · records | 0 | 0 | 154 | 297 | 14 | 224 | 2059 | 176 | 0 |
+| ggstHq · records | 0 | 0 | 155 | 297 | 14 | 224 | 2059 | 176 | 0 |
 | ggstHq · match-shaped misses | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstHq · other misses | 1 | 0 | 13 | 124 | 3 | 9 | 110 | 55 | 26 |
-| ggstHighRank · records | 0 | 0 | 0 | 0 | 49 | 827 | 1173 | 42 | 0 |
+| ggstHighRank · records | 0 | 0 | 0 | 0 | 49 | 829 | 1176 | 42 | 0 |
 | ggstHighRank · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ggstHighRank · other misses | 0 | 0 | 0 | 0 | 1 | 12 | 27 | 0 | 0 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 0 | 25 | 654 | 383 | 1 |
@@ -118,8 +118,8 @@ and lab shorts everywhere below 120s except ggstHq, whose Shorts are titled matc
 
 ## Handles
 
-- word count per side: 1 → 33782 · 2 → 2511 · 3 → 446 · 4 → 73 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
-- 678 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
+- word count per side: 1 → 33808 · 2 → 2513 · 3 → 446 · 4 → 73 · 5 → 8 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS: measured 2026-09-09, the 4-word band is real and the 5-word band is where decoration leaks show first; CotW measured 4)
+- 679 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 145 on the channels, 0 in the catalogue
 
 ## Version tokens — counted, never a patch
@@ -133,12 +133,12 @@ they are Battle Versions; the columns test it against the date-derived patch, pe
 | intake | tokens | = battle version | = game version | = both | neither | no window |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | ggHighLevel | 2.00×181, 2.01×7 | 0 | 178 | 0 | 10 | 0 |
-| ggstBattleCollection | 2.0×540 | 0 | 69 | 0 | 458 | 0 |
-| ggstHq | 5.2×329, 2.0×250, 5.3×122, 2.1×111, 5.4×64, 5.1×21 | 455 | 288 | 0 | 124 | 0 |
+| ggstBattleCollection | 2.0×541 | 0 | 69 | 0 | 459 | 0 |
+| ggstHq | 5.2×329, 2.0×250, 5.3×122, 2.1×111, 5.4×65, 5.1×21 | 456 | 288 | 0 | 124 | 0 |
 
 ## Registry invariant — no player is a fighter
 
-Every handle in players.json was resolved through the roster matcher at parse time. 90 resolve to a fighter and are on the confirmed list (scripts/roster.ts): `f-elphelt`, `daru-i-no`, `leo`, `lasagna-slayer`, `may`, `futa-elphelt-67`, `ozai-sol`, `sol-mugi`, `zato-van`, `futa-elphelt`, `plugging-on-ram`, `lucy-the-lamia`, `johnny-red`, `johnny-black`, `dara-i-no`, `lasanga-slayer`, `dizzy`, `chris-chaos`, `sorede-i-no-ne-wwwwww`, `pot-noodle`, `johnny`, `aba-bottom-1`, `jam-s-thighs`, `薄い-紗夢`, `par-daru-ino`, `axl-the-grappler`, `par-daru-i-no`, `sol-hc`, `venom-snake`, `sabamiso-bedman`, `leo-whatsapp`, `ユニカ`, `pot`, `oscar-d-leo`, `jam-session`, `unika-8-deluxe`, `sol-low-tier`, `a-b-a`, `sdytko`, `zato-2`, `pedrito-ky`, `goldlewis`, `lucy`, `bald-pot`, `millia-hater`, `lasangna-slayer`, `oso-ragna`, `rip-potemkin`, `bbl-dizzy`, `baiken`, `ttv-pedrito-ky`, `baiken-hain`, `slayer`, `usui-slayer`, `asuka`, `光景-ヘットマン`, `shaking-chaos-eighth-region`, `nagoriyuki`, `usui-a-b-a`, `ky`, `the-jack-o-player`, `his-bridget`, `axl-low`, `bridget-hater`, `zato-bro`, `johnny-peperon`, `ragna`, `ibushigin-leo`, `gp-daru-i-no`, `mark-i-no`, `bridget-bussy`, `high-may`, `millia-hopium`, `myterious-i-no`, `i-no-s-tier`, `sandbag-ky`, `giovanna`, `life-jam`, `papa-leo`, `i-no`, `zoner-testament`, `johnny-volcano`, `millia-rage`, `may-gang`, `millia-thighs`, `leo-heart`, `sonic-sol`, `lotus-leo`, `こん-メイ`, `huawen-sol`.
+Every handle in players.json was resolved through the roster matcher at parse time. 90 resolve to a fighter and are on the confirmed list (scripts/roster.ts): `daru-i-no`, `f-elphelt`, `leo`, `lasagna-slayer`, `may`, `futa-elphelt-67`, `ozai-sol`, `sol-mugi`, `zato-van`, `futa-elphelt`, `plugging-on-ram`, `lucy-the-lamia`, `johnny-red`, `johnny-black`, `dara-i-no`, `lasanga-slayer`, `dizzy`, `chris-chaos`, `sorede-i-no-ne-wwwwww`, `pot-noodle`, `johnny`, `aba-bottom-1`, `jam-s-thighs`, `薄い-紗夢`, `par-daru-ino`, `axl-the-grappler`, `par-daru-i-no`, `sol-hc`, `venom-snake`, `sabamiso-bedman`, `leo-whatsapp`, `ユニカ`, `pot`, `oscar-d-leo`, `jam-session`, `unika-8-deluxe`, `sol-low-tier`, `a-b-a`, `sdytko`, `zato-2`, `pedrito-ky`, `goldlewis`, `lucy`, `bald-pot`, `millia-hater`, `lasangna-slayer`, `oso-ragna`, `rip-potemkin`, `bbl-dizzy`, `baiken`, `ttv-pedrito-ky`, `baiken-hain`, `slayer`, `usui-slayer`, `asuka`, `光景-ヘットマン`, `shaking-chaos-eighth-region`, `nagoriyuki`, `usui-a-b-a`, `ky`, `the-jack-o-player`, `his-bridget`, `axl-low`, `bridget-hater`, `zato-bro`, `johnny-peperon`, `ragna`, `ibushigin-leo`, `gp-daru-i-no`, `mark-i-no`, `bridget-bussy`, `high-may`, `millia-hopium`, `myterious-i-no`, `i-no-s-tier`, `sandbag-ky`, `giovanna`, `life-jam`, `papa-leo`, `i-no`, `zoner-testament`, `johnny-volcano`, `millia-rage`, `may-gang`, `millia-thighs`, `leo-heart`, `sonic-sol`, `lotus-leo`, `こん-メイ`, `huawen-sol`.
 Held for review — NEW records whose handle resolves to a fighter with no row, kept out of videos.json and the registry: `jam-sensei` (1).
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
@@ -380,4 +380,4 @@ guessing this module refuses.
 
 > ggstLowLevel: frozen since 2026-07-16, 19 record(s) carried.
 
-_Generated 2026-12-28T19:30:41.541Z_
+_Generated 2026-12-29T16:51:37.594Z_
