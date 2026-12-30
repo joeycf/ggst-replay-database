@@ -13344,6 +13344,10 @@
     "handle": "kaisen"
   },
   {
+    "id": "kaiser",
+    "handle": "Kaiser"
+  },
+  {
     "id": "kaiserd",
     "handle": "KaiserD"
   },
@@ -14594,7 +14598,12 @@
   },
   {
     "id": "kuni",
-    "handle": "Kuni"
+    "handle": "Kuni",
+    "extra": {
+      "aliases": [
+        "KUNI"
+      ]
+    }
   },
   {
     "id": "kur",
@@ -15937,6 +15946,10 @@
   {
     "id": "luismahboi",
     "handle": "LuisMahBoi"
+  },
+  {
+    "id": "luk",
+    "handle": "Luk"
   },
   {
     "id": "luka",
@@ -18797,6 +18810,10 @@
   {
     "id": "neoui-gieok",
     "handle": "neoui gieok"
+  },
+  {
+    "id": "nephi-lynn",
+    "handle": "Nephi_lynn"
   },
   {
     "id": "nerdjosh",
@@ -27764,6 +27781,10 @@
     }
   },
   {
+    "id": "thatsright",
+    "handle": "ThatsRight"
+  },
+  {
     "id": "thatwave",
     "handle": "ThatWave"
   },
@@ -27994,6 +28015,10 @@
   {
     "id": "thork",
     "handle": "Thork"
+  },
+  {
+    "id": "thorns",
+    "handle": "Thorns"
   },
   {
     "id": "thotbusterno1",
@@ -29173,6 +29198,10 @@
   {
     "id": "uberejho",
     "handle": "Uberejho"
+  },
+  {
+    "id": "uerudan-tanaka",
+    "handle": "uerudan tanaka"
   },
   {
     "id": "ufa-2023-losers-semifinals-sorani",
